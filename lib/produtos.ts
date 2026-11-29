@@ -41,7 +41,35 @@ function verificarResumos(produtos: Produto[]) {
   }
 }
 
+/**
+ * A base lida fica guardada em memória durante o build.
+ *
+ * Até 29/11/2026 cada chamada relia os JSON e, em `todosOsProdutos`, conferia
+ * no disco os 1.639 degraus de foto do manifesto — cerca de 100 ms. Parece
+ * pouco, mas `fotoDaBase` e `produtoDaBase` chamam isto uma vez por card: o
+ * sitemap sozinho fazia 624 chamadas, um milhão de `existsSync`, 56 segundos.
+ * O Next derruba a página que passa de 60, e o build local caía de forma
+ * intermitente em /, /sitemap.xml e /transparencia. Com a memória, 1,9 s.
+ *
+ * Só em produção: no `next dev` o JSON muda com o servidor no ar, e a ficha
+ * editada tem de aparecer sem reiniciar. Quem chama recebe uma cópia da
+ * lista, para que um `.sort()` de uma página não reordene a de outra.
+ */
+const GUARDAR = process.env.NODE_ENV === "production";
+const porCategoria = new Map<string, Produto[]>();
+let todosGuardados: Produto[] | undefined;
+
 export function produtosDaCategoria(categoria: string): Produto[] {
+  if (!GUARDAR) return lerCategoria(categoria);
+  let lista = porCategoria.get(categoria);
+  if (!lista) {
+    lista = lerCategoria(categoria);
+    porCategoria.set(categoria, lista);
+  }
+  return [...lista];
+}
+
+function lerCategoria(categoria: string): Produto[] {
   const arquivo = path.join(RAIZ, `${categoria}.json`);
   if (!fs.existsSync(arquivo)) return [];
   const bruto = JSON.parse(fs.readFileSync(arquivo, "utf8")) as Produto[];
@@ -60,6 +88,12 @@ export function produtosDaCategoria(categoria: string): Produto[] {
 }
 
 export function todosOsProdutos(): Produto[] {
+  if (!GUARDAR) return lerTodos();
+  todosGuardados ??= lerTodos();
+  return [...todosGuardados];
+}
+
+function lerTodos(): Produto[] {
   if (!fs.existsSync(RAIZ)) return [];
   const todos = fs
     .readdirSync(RAIZ)
