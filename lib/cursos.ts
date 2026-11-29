@@ -43,6 +43,12 @@ export type Curso = {
   /** Hotlink da Hotmart, copiado do painel de afiliado. Passa intacto. */
   hotmart: string;
   fonte: { titulo: string; url: string; consultadaEm: string };
+  /**
+   * Capa do produto, como o produtor a publica na Hotmart, em public/cursos/.
+   * É material de divulgação dele: a legenda diz isso, e o texto da capa não
+   * é afirmação do site.
+   */
+  capa: { src: string; largura: number; altura: number };
   /** Peças do site em que o curso aparece ou a que ele se liga. */
   aparece: { titulo: string; href: string }[];
 };
@@ -53,6 +59,7 @@ const CLAUDEMIR =
 export const CURSOS: Record<string, Curso> = {
   "guia-definitivo-cftv-v1": {
     id: "guia-definitivo-cftv-v1",
+    capa: { src: "/cursos/guia-definitivo-cftv-v1.webp", largura: 600, altura: 600 },
     nome: "Guia Definitivo do CFTV — Volume 1: Sistemas Analógicos",
     tituloBusca: "Guia Definitivo do CFTV vol. 1: o que a página publica",
     descricao:
@@ -88,6 +95,7 @@ export const CURSOS: Record<string, Curso> = {
   },
   "guia-definitivo-cftv-v3": {
     id: "guia-definitivo-cftv-v3",
+    capa: { src: "/cursos/guia-definitivo-cftv-v3.webp", largura: 600, altura: 600 },
     nome: "Guia Definitivo do CFTV — Volume 3: Sistemas IP",
     tituloBusca: "Guia Definitivo do CFTV vol. 3: o que a página publica",
     descricao:
@@ -125,6 +133,7 @@ export const CURSOS: Record<string, Curso> = {
   },
   "sua-casa-mais-inteligente": {
     id: "sua-casa-mais-inteligente",
+    capa: { src: "/cursos/sua-casa-mais-inteligente.webp", largura: 640, altura: 640 },
     nome: "Sua Casa Mais Inteligente 2.0 — Formação em Automação Residencial",
     tituloBusca: "Curso Sua Casa Mais Inteligente 2.0: o que a página publica",
     descricao:
@@ -167,6 +176,7 @@ export const CURSOS: Record<string, Curso> = {
   // falta em cada um está escrito na ficha, em `lacunas` e em `produtorQuem`.
   "guia-instalar-cameras-vigilancia": {
     id: "guia-instalar-cameras-vigilancia",
+    capa: { src: "/cursos/guia-instalar-cameras-vigilancia.webp", largura: 640, altura: 360 },
     nome: "Guia Completo para Instalar Câmeras de Vigilância",
     tituloBusca: "Guia para Instalar Câmeras de Vigilância: o que publica",
     descricao:
@@ -206,6 +216,7 @@ export const CURSOS: Record<string, Curso> = {
   },
   "design-canva-profissional": {
     id: "design-canva-profissional",
+    capa: { src: "/cursos/design-canva-profissional.webp", largura: 640, altura: 640 },
     nome: "Design Canva Profissional",
     tituloBusca: "Curso Design Canva Profissional: o que a página publica",
     descricao:

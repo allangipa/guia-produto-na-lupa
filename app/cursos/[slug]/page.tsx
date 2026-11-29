@@ -29,7 +29,11 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     title: tituloSeo(c.tituloBusca),
     description: c.descricao,
     alternates: { canonical: `/cursos/${c.id}` },
-    openGraph: { title: c.nome, description: c.descricao },
+    openGraph: {
+      title: c.nome,
+      description: c.descricao,
+      images: [{ url: c.capa.src, width: c.capa.largura, height: c.capa.altura }],
+    },
   };
 }
 
@@ -69,6 +73,21 @@ export default async function PaginaCurso({ params }: Params) {
           · Contém link de afiliado · Curso não recebe nota
         </p>
       </header>
+
+      <figure className="mt-8 max-w-[26rem]">
+        {/* <img> puro: o site é estático e não otimiza imagem. */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={c.capa.src}
+          alt={`Capa de ${c.nome}`}
+          width={c.capa.largura}
+          height={c.capa.altura}
+          className="h-auto w-full rounded border border-linha"
+        />
+        <figcaption className="mt-2 text-[0.78rem] text-tinta-suave">
+          Capa do produto, como o produtor a publica na Hotmart.
+        </figcaption>
+      </figure>
 
       <CursoHotmart curso={c} posicao="curso" titulo="O que a página de venda publica" />
 

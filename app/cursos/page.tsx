@@ -65,14 +65,26 @@ export default function ListaDeCursos() {
           const cat = c.categoria ? buscarCategoria(c.categoria) : undefined;
           return (
             <li key={c.id}>
-              <Link href={`/cursos/${c.id}`} className="group block py-6">
-                <span className="block font-titulo text-xl leading-snug group-hover:text-acao-forte">
-                  {c.nome}
-                </span>
-                <span className="mt-1 block max-w-[62ch] text-tinta-suave">{c.resumo}</span>
-                <span className="dados mt-2 block text-[0.8rem] text-tinta-suave">
-                  {c.formato} · de {c.produtor}
-                  {cat ? ` · ${cat.nome}` : ""}
+              <Link href={`/cursos/${c.id}`} className="group flex items-start gap-4 py-6 sm:gap-6">
+                {/* <img> puro: o site é estático e não otimiza imagem. */}
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={c.capa.src}
+                  alt=""
+                  width={c.capa.largura}
+                  height={c.capa.altura}
+                  loading="lazy"
+                  className="h-20 w-20 shrink-0 rounded border border-linha object-cover sm:h-28 sm:w-28"
+                />
+                <span className="block min-w-0">
+                  <span className="block font-titulo text-xl leading-snug group-hover:text-acao-forte">
+                    {c.nome}
+                  </span>
+                  <span className="mt-1 block max-w-[62ch] text-tinta-suave">{c.resumo}</span>
+                  <span className="dados mt-2 block text-[0.8rem] text-tinta-suave">
+                    {c.formato} · de {c.produtor}
+                    {cat ? ` · ${cat.nome}` : ""}
+                  </span>
                 </span>
               </Link>
             </li>
