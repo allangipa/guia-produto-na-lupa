@@ -70,6 +70,7 @@ export function SiteFooter() {
             <li><Link href="/comparativos" className={link}>Comparativos</Link></li>
             <li><Link href="/reviews" className={link}>Análises</Link></li>
             <li><Link href="/simulador" className={link}>Simulador</Link></li>
+            <li><Link href="/cursos" className={link}>Cursos e e-books</Link></li>
           </ul>
         </nav>
 

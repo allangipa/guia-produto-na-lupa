@@ -11,6 +11,7 @@ import {
 } from "@/lib/conteudo";
 import { categorias } from "@/lib/categorias";
 import { recortes } from "@/lib/recortes";
+import { todosOsCursos } from "@/lib/cursos";
 import { todosOsProdutos, produtosDaCategoria } from "@/lib/produtos";
 import { FOCOS, hrefDoFoco } from "@/lib/simulador";
 
@@ -44,6 +45,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/reviews",
     "/comparativos",
     "/listas",
+    "/cursos",
+    ...todosOsCursos().map((c) => `/cursos/${c.id}`),
     "/categorias",
     "/transparencia",
     "/simulador",

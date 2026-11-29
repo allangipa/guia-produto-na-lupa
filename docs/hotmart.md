@@ -260,3 +260,26 @@ horária, data de atualização nem prazo de garantia, e mostra só um selo
 "Bem Avaliado", sem nota. **Pelo critério acima, ele não entra.** A Hotmart
 mostra a comissão e as regras de divulgação de cada produto só na área de
 afiliado, com login; essas informações precisam ser conferidas lá.
+
+## Seção /cursos e vol. 3 (29/11/2026)
+
+O Allan pediu uma parte do site para infoproduto. Ficou assim: índice em
+`/cursos`, ficha em `/cursos/[id]`, só com curso de afiliação ativa.
+
+**Guia Definitivo do CFTV vol. 3 (Sistemas IP)** — afiliado pelo Allan em
+29/11/2026. Hotlink `https://go.hotmart.com/E108723124F` (página de venda);
+`?dp=1` abre a página do produto na Hotmart. Página de venda lida em
+29/11/2026: PDF, "mais de 200 páginas", cerca de vinte capítulos listados
+(rede, IP, switches, VLAN, codecs, ONVIF, RTSP, NVR, nuvem). **A garantia de
+7 dias está só na página do produto na Hotmart**, não na de venda. Não
+informa data, versão, marcas dos exemplos nem CNPJ. Alegações não repetidas:
+"o melhor material já criado", "será invejado por muitos profissionais".
+
+Fila para afiliação: Home Assistant (Leandro, LNPBR), se abrir programa;
+Instalador de Câmeras (ID 143939), se a página de venda voltar ao ar
+(continuava fora em 29/11). Descartado em 29/11: Eletricista Residencial
+Monofásica Avançado (produtor sem histórico de elétrica conferível).
+
+Mais vendidos do marketplace público em 29/11/2026 (sem números): manicure,
+sobrancelha, maquiagem, renda online, concursos. Quase nada liga com as
+categorias do site.

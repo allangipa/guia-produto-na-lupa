@@ -360,6 +360,12 @@ Console: quase toda busca que traz o site é "modelo + ficha técnica"):
   ferramentas do simulador, `WebPage` (WebApplication exige nota agregada). O
   Product da ficha volta quando houver preço da API com horário da consulta.
 - Divulgação de afiliado acima da dobra em toda página de conteúdo.
+- **Seção /cursos, desde 29/11/2026.** O Allan pediu uma parte do site para
+  infoproduto. `/cursos` é o índice e `/cursos/[id]` a ficha de cada curso,
+  com o mesmo bloco `CursoHotmart` do guia (um CTA só). Só entra curso com
+  afiliação ativa e hotlink em `lib/cursos.ts` — sem afiliação não há
+  comissão, e quem se afilia é o Allan. Sem nota, sem schema de Product ou
+  Course. O bloco dentro do guia e do simulador continua como antes.
 - **Curso de afiliado da Hotmart, desde 23/10/2026.** Decisão do Allan:
   "curso também é produto". Os cursos moram em `lib/cursos.ts` (não em
   `dados/`, que é só aparelho) e aparecem pelo `components/curso-hotmart.tsx`

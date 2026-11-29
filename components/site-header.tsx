@@ -72,6 +72,7 @@ export function SiteHeader() {
             <li className="shrink-0"><Link href="/guias" className="pilula">Guias de compra</Link></li>
             <li className="shrink-0"><Link href="/comparativos" className="pilula">Comparativos</Link></li>
             <li className="shrink-0"><Link href="/reviews" className="pilula">Análises</Link></li>
+            <li className="shrink-0"><Link href="/cursos" className="pilula">Cursos</Link></li>
             <li className="shrink-0"><Link href="/transparencia" className="pilula">Transparência</Link></li>
             <li className="shrink-0"><Link href="/metodologia" className="pilula">Como avaliamos</Link></li>
           </ul>

@@ -32,7 +32,7 @@ export function CursoHotmart({
   titulo = "Para instalar você mesmo",
 }: {
   curso: Curso;
-  posicao: "guia" | "simulador";
+  posicao: "guia" | "simulador" | "curso";
   titulo?: string;
 }) {
   const [ano, mes, dia] = c.fonte.consultadaEm.split("-");

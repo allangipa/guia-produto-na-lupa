@@ -103,9 +103,10 @@ export default function Metodologia() {
           isso, mesmo sendo o que mais renderia comissão.
         </p>
         <p>
-          Em alguns guias, para quem vai fazer a instalação sozinho, indicamos
-          também um curso ou e-book vendido pela Hotmart, com comissão de
-          afiliado. Ninguém aqui faz esses cursos: publicamos o que a página de
+          Em alguns guias e na seção{" "}
+          <Link href="/cursos" className="underline underline-offset-4">Cursos e e-books</Link>,
+          para quem vai fazer a instalação sozinho, indicamos também um curso
+          ou e-book vendido pela Hotmart, com comissão de afiliado. Ninguém aqui faz esses cursos: publicamos o que a página de
           venda declara (conteúdo, escopo, garantia) e o que ela deixa de fora,
           como fazemos com a ficha de um aparelho. Só entra produtor
           identificável pelo nome e com histórico que dá para conferir fora da
