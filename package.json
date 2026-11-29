@@ -15,6 +15,7 @@
     "contagens": "node scripts/contagens.mjs",
     "imagens": "node scripts/imagens.mjs",
     "carrossel": "node scripts/carrossel.mjs",
+    "pins": "node scripts/pins.mjs",
     "cartoes": "node scripts/cartoes.mjs"
   },
   "keywords": [],

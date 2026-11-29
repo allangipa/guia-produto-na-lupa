@@ -1,0 +1,116 @@
+# Pinterest — como o site anuncia lá
+
+Começado em 02/11/2026. Não há conector do Pinterest: a conta, a verificação e
+a publicação são do Allan, à mão. Daqui saem os pins e os textos
+(`npm run pins` → `social/pinterest/`).
+
+## O que vale pin
+
+- **Só análise (`/reviews/<slug>/`), por enquanto.** É onde o leitor chega
+  decidido e onde está o botão da Amazon. Guia e comparativo podem virar pin
+  depois, se os de análise trouxerem clique.
+- **Programa de afiliado em uso: só a Amazon** (752 de 752 produtos da base com
+  link, nenhum de outra loja). O curso da Hotmart (`lib/cursos.ts`) não vira pin
+  sozinho: ele aparece dentro do guia.
+- **Casa e cozinha primeiro.** É o que o público do Pinterest procura; celular e
+  informática entram para comparar resultado.
+
+## As regras que pesam
+
+| regra | de onde | o que fazemos |
+|---|---|---|
+| Link de afiliado é permitido, com transparência sobre o caráter comercial do link | Pinterest, Commercial and Branded Content Guidelines (abr/2025; nova versão vale a partir de 12/11/2026 — reler) | o pin leva à análise; a descrição termina com a divulgação; a peça diz "Contém link de afiliado" |
+| Pin de afiliado "em moderação", sem volume repetitivo; uma conta só | idem | poucos pins por dia, nunca o mesmo produto em série |
+| Encurtador de link pode ser bloqueado | idem | link direto do site, com UTM |
+| Imagem da Amazon só no Site | Licença do Programa de Associados | o pin não usa foto de produto |
+| Foto de fabricante sem licença para rede social | `docs/imagens-marcas.md` | o pin é tipográfico, como os Reels |
+| Sem preço em texto | CLAUDE.md, regras editoriais | nenhum pin cita preço |
+| Nunca afirmar uso ou teste | CLAUDE.md | "a marca declara", "a ficha não diz" |
+
+Por que **não** pôr o link da Amazon direto no pin: a divulgação e a fonte de
+cada número estão na página; o domínio verificado só ganha atribuição pelo
+próprio link; e a página é o fluxo do site inteiro. Se um dia valer testar o
+link direto, antes cadastre o perfil do Pinterest como site no painel de
+Associados.
+
+## Orgânico × anúncio pago
+
+- **Orgânico** (o que estes pins são): de graça, demora semanas para o
+  Pinterest distribuir, e um pin continua trazendo clique por meses.
+- **Anúncio** (Pinterest Ads, no gerenciador de anúncios da conta comercial):
+  impulsiona um pin que já existe; paga por clique ou impressão. Só depois de
+  4 a 6 semanas de orgânico, e só no pin que já teve clique — anúncio em pin
+  que ninguém salvou é dinheiro jogado. O pin pago continua precisando da
+  divulgação de afiliado.
+
+## Passo a passo do Allan
+
+### 1. Conta comercial (uma vez)
+1. Em pinterest.com.br, crie a conta com o e-mail do site (ou converta a
+   pessoal: Configurações → Configurações da conta → Converter em conta
+   comercial). Nome: **Guia Produto na Lupa**. Usuário: `guiaprodutonalupa`, se
+   estiver livre — o mesmo do Instagram.
+2. Foto do perfil: `public/marca/emblema-1080.png` (no ar em
+   guiaprodutonalupa.com.br/marca/emblema-1080.png).
+3. Bio sugerida: "Fichas técnicas oficiais lidas com lupa: o que o fabricante
+   declara e o que deixa de fora. Contém links de afiliado."
+
+### 2. Verificar o domínio (uma vez)
+Configurações → **Vincular ao Pinterest** → **Reivindicar** ao lado de
+Sites → escolha **Adicionar registro TXT**. Copie o texto e crie o registro
+TXT no DNS da **Hostinger** (zona do guiaprodutonalupa.com.br, Host `@`).
+Pode levar até 72 h; depois volte e clique **Verificar**.
+
+Por que TXT e não a tag HTML: o site sobe pelo GitHub Pages, e a tag exigiria
+mudar o `<head>` e publicar. O TXT não mexe no site. (Se preferir a tag, me
+peça e eu ponho no `app/layout.tsx`.)
+
+### 3. Criar as pastas
+As da coluna `pasta` da planilha: "Cozinha: air fryer e forno elétrico",
+"Café em casa: cafeteiras", "Confeitaria e pães: batedeiras",
+"Celulares: ficha técnica", "Casa e lavanderia: lava-louças".
+
+### 4. Publicar cada pin
+Criar → **Pin** → arraste o PNG de `social/pinterest/`. Da planilha
+`pins.csv`, cole **título**, **descrição**, **link** (o de destino, com UTM),
+escolha a **pasta** e, em "Mais opções", o **texto alternativo**. As
+palavras-chave da planilha já estão na descrição; se o Pinterest oferecer
+"tópicos marcados", escolha os que batem com elas.
+
+Um pin por dia, não os cinco de uma vez.
+
+### 5. Medir
+Em 30 dias: Analytics do Pinterest (impressões, salvamentos, cliques de saída)
+e, no site, as visitas com `utm_source=pinterest`. O que tiver clique vira
+modelo para a próxima leva e candidato a anúncio.
+
+## Para gerar mais pins
+
+Acrescente um item em `PINS` (`scripts/pins.mjs`) e rode `npm run pins`. O
+script para se um número do gancho, das pastilhas, do título ou da descrição
+não estiver no MDX da análise, e se o título passar de 100 caracteres ou a
+descrição de 500.
+
+## Pins de decoração (desde 29/11/2026)
+
+Outra linha, com regras próprias, em `scripts/pins-decoracao.mjs`: cena de
+ambiente gerada por IA (gpt_image_2_6 no Higgsfield, ~2 créditos cada) e um
+produto real do Mercado Livre, de loja oficial, no link do pin.
+
+- A peça diz "Imagem gerada por IA · ilustrativa" e "Item parecido"; na
+  publicação, "Marcar como modificado por IA" ligado e "Mostrar produtos
+  parecidos" desligado (senão o Pinterest oferece outras lojas em cima da
+  imagem).
+- Produto descrito pelo que a ficha do anúncio declara. Anúncio que se
+  contradiz (título "100% algodão", ficha "poliéster") não entra.
+- Link de afiliado gerado na barra de Afiliados do Mercado Livre (etiqueta
+  `allangipa2008`), intacto, e aberto uma vez para conferir o destino — o
+  `meli.la` leva ao perfil social do afiliado com o produto em destaque.
+- Pastas: "Ideias de decoração: sala", "Ideias de decoração: quarto",
+  "Decoração de Natal". Ritmo: 2 por dia, 12:00 e 20:00, agendados no
+  próprio Pinterest ("Publicar em outra data" + confirmar no aviso).
+
+Primeira leva: sala-01 (29/11), natal-01 e natal-02 (29/11), natal-03 e
+sala-02 (30/11), sala-03 e quarto-01 (01/12), quarto-02 e quarto-03 (02/12).
+Medir em meados de dezembro: cliques de saída no Pinterest e, no painel de
+Métricas do afiliado do Mercado Livre, cliques e vendas.
