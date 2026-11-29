@@ -175,6 +175,87 @@ const PINS = [
       "Ideia para a parede vazia acima da cama: três quadros lado a lado em tons de areia e bege, no estilo boho. O kit parecido do link tem 3 quadros abstratos de flores de 60 × 40 cm, com moldura de madeira e sem vidro, pelo anúncio.",
     alt: "Quarto boho com três quadros abstratos em tons de bege sobre a cama e roupa de cama creme. Imagem gerada por IA.",
   },
+
+  // Cozinha e banheiro (Allan, 29/11/2026). No Trends do Brasil, "cozinha" é a
+  // quarta busca de decoração em volume e "banheiro", a sexta.
+  {
+    id: "cozinha-01-potes",
+    chapeu: "Ideia de decoração · cozinha",
+    titulo: "Bancada organizada com potes de vidro e tampa de bambu",
+    item: "Kit 3 potes de vidro herméticos com tampa de bambu, 1,4 L cada",
+    anuncio: "https://www.mercadolivre.com.br/p/MLB64971437",
+    link: "https://meli.la/2H7ep1K",
+    pasta: "Ideias de decoração: cozinha",
+    tituloPin: "Cozinha organizada: potes de vidro com tampa de bambu na bancada",
+    descricao:
+      "Ideia para a bancada da cozinha: mantimentos à vista em potes de vidro iguais, com tampa de bambu. O kit parecido do link tem 3 potes redondos de vidro de 1,4 L, herméticos, que vão ao micro-ondas e à lava-louças, pelo anúncio.",
+    alt: "Bancada clara com três potes altos de vidro e tampa de bambu com macarrão, arroz e café. Imagem gerada por IA.",
+  },
+  {
+    id: "cozinha-02-utensilios",
+    chapeu: "Ideia de decoração · cozinha",
+    titulo: "Utensílios pretos com cabo de madeira ao lado do fogão",
+    item: "Kit 12 utensílios de silicone preto com cabo de madeira",
+    anuncio: "https://www.mercadolivre.com.br/p/MLB57714103",
+    link: "https://meli.la/1JAD4kp",
+    pasta: "Ideias de decoração: cozinha",
+    tituloPin: "Utensílios de silicone com cabo de madeira: cozinha bonita e prática",
+    descricao:
+      "Ideia para a cozinha ficar bonita até no fogão: utensílios do mesmo jogo num pote ao lado das panelas. O kit parecido do link tem 12 utensílios de silicone preto com cabo de madeira; o anúncio diz que não vão à lava-louças.",
+    alt: "Utensílios de silicone preto com cabo de madeira num pote de cerâmica ao lado do fogão. Imagem gerada por IA.",
+  },
+  {
+    id: "cozinha-03-temperos",
+    chapeu: "Ideia de decoração · cozinha",
+    titulo: "Temperos à mão num porta-temperos giratório",
+    item: "Porta-temperos giratório preto com 12 potes de vidro de 85 ml",
+    anuncio: "https://www.mercadolivre.com.br/p/MLB71570644",
+    link: "https://meli.la/222zXEp",
+    pasta: "Ideias de decoração: cozinha",
+    tituloPin: "Porta-temperos giratório com potes de vidro: cozinha organizada",
+    descricao:
+      "Ideia para os temperos não sumirem no armário: um porta-temperos giratório na bancada, perto do fogão. O parecido do link é preto, gira, tem estrutura de plástico e 12 potes de vidro de 85 ml, pelo anúncio.",
+    alt: "Porta-temperos giratório preto com doze potes de vidro de temperos coloridos na bancada. Imagem gerada por IA.",
+  },
+  {
+    id: "banheiro-01-toalhas",
+    chapeu: "Ideia de decoração · banheiro",
+    titulo: "Banheiro com cara de hotel: toalhas em creme e marrom",
+    item: "Jogo de 4 toalhas de algodão, banho 70 × 135 cm, vanilla e marrom",
+    anuncio: "https://www.mercadolivre.com.br/p/MLB54076558",
+    link: "https://meli.la/21msP1d",
+    pasta: "Ideias de decoração: banheiro",
+    tituloPin: "Banheiro com cara de hotel: jogo de toalhas em creme e marrom",
+    descricao:
+      "Ideia para o banheiro parecer de hotel: toalhas grossas em tons quentes, dobradas à vista num banquinho de madeira. O jogo parecido do link tem 4 toalhas de algodão nas cores vanilla e marrom, com toalha de banho de 70 × 135 cm, pelo anúncio.",
+    alt: "Banheiro claro com toalhas creme e marrom dobradas num banquinho de madeira e uma pendurada. Imagem gerada por IA.",
+  },
+  {
+    id: "banheiro-02-kit-bambu",
+    chapeu: "Ideia de decoração · banheiro",
+    titulo: "Pia combinando: kit branco com bambu",
+    item: "Kit banheiro 6 peças, branco com bambu (saboneteira, porta-escova, lixeira…)",
+    anuncio: "https://www.mercadolivre.com.br/p/MLB61425454",
+    link: "https://meli.la/1uNdqpV",
+    pasta: "Ideias de decoração: banheiro",
+    tituloPin: "Kit de banheiro branco com bambu: pia organizada e combinando",
+    descricao:
+      "Ideia para a pia do banheiro: todos os acessórios do mesmo jogo, em branco com detalhe de bambu. O kit parecido do link tem 6 peças, entre elas saboneteira, dispensador de sabonete líquido, porta-escova, copo e lixeira, pelo anúncio.",
+    alt: "Bancada de banheiro com acessórios brancos com tampa de bambu e espelho redondo. Imagem gerada por IA.",
+  },
+  {
+    id: "banheiro-03-tapetes",
+    chapeu: "Ideia de decoração · banheiro",
+    titulo: "Tapete macio na saída do box",
+    item: "Kit 2 tapetes de banheiro chenille cinza, 58 × 38 cm, antiderrapantes",
+    anuncio: "https://www.mercadolivre.com.br/p/MLB53221577",
+    link: "https://meli.la/1m2KwBj",
+    pasta: "Ideias de decoração: banheiro",
+    tituloPin: "Tapete de banheiro chenille cinza: macio na saída do box",
+    descricao:
+      "Ideia simples para o banheiro: um tapete fofo na saída do box e outro igual na frente da pia. O kit parecido do link tem 2 tapetes chenille cinza de 58 × 38 cm, antiderrapantes e laváveis na máquina, pelo anúncio.",
+    alt: "Tapete de banheiro cinza de chenille felpudo no piso claro em frente ao box. Imagem gerada por IA.",
+  },
 ];
 
 /* ---------------------------------------------------------------- fontes */

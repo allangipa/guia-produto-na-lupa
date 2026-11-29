@@ -114,3 +114,9 @@ Primeira leva: sala-01 (29/11), natal-01 e natal-02 (29/11), natal-03 e
 sala-02 (30/11), sala-03 e quarto-01 (01/12), quarto-02 e quarto-03 (02/12).
 Medir em meados de dezembro: cliques de saída no Pinterest e, no painel de
 Métricas do afiliado do Mercado Livre, cliques e vendas.
+
+Segunda leva (cozinha e banheiro, pastas "Ideias de decoração: cozinha" e
+"Ideias de decoração: banheiro"): cozinha-01 e banheiro-01 (03/12),
+cozinha-02 e banheiro-02 (04/12), cozinha-03 e banheiro-03 (05/12), sempre
+cozinha às 12:00 e banheiro às 20:00. Anúncio em "cores sortidas" não entra:
+a cena mostraria uma cor que talvez não chegue.
