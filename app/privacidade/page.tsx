@@ -1,3 +1,4 @@
+import { JsonLd, schemaBreadcrumb } from "@/lib/schema";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { site } from "@/lib/site";
@@ -24,6 +25,12 @@ export const metadata: Metadata = {
 export default function Privacidade() {
   return (
     <div className="mx-auto max-w-[var(--largura-prosa)] px-5 py-12">
+      <JsonLd
+        data={schemaBreadcrumb([
+          { nome: "Início", url: "/" },
+          { nome: "Privacidade", url: "/privacidade" },
+        ])}
+      />
       <h1 className="font-titulo text-3xl tracking-tight">Privacidade</h1>
       <p className="mt-3 max-w-[62ch] text-lg text-tinta-suave">
         Em resumo: este site não tem cadastro, não tem formulário, não tem

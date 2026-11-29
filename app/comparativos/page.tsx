@@ -1,3 +1,5 @@
+import { site, ogImagem } from "@/lib/site";
+import { JsonLd, schemaBreadcrumb } from "@/lib/schema";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { todosOsComparativos, fotoDaBase, dataLegivel } from "@/lib/conteudo";
@@ -5,7 +7,21 @@ import { Foto } from "@/components/foto";
 
 export const metadata: Metadata = {
   title: "Comparativos",
-  description: "Duelos diretos entre produtos, com vencedor definido por perfil.",
+  description:
+    "Comparativos de produtos lado a lado, campo a campo, pela ficha oficial de cada fabricante. Cada duelo diz qual serve para qual perfil de uso.",
+  // A capa e a foto do primeiro produto do comparativo mais recente: foto
+  // oficial que ja esta na pagina, e nao arte generica.
+  openGraph: {
+    type: "website",
+    locale: "pt_BR",
+    siteName: site.nome,
+    ...ogImagem(
+      todosOsComparativos()
+        .flatMap((c) => c.concorrentes)
+        .map((p) => p.imagem ?? fotoDaBase([p.lojas], [p.nome]))
+        .find(Boolean),
+    ),
+  },
   alternates: { canonical: "/comparativos" },
 };
 
@@ -27,6 +43,12 @@ export default function ListaComparativos() {
   const itens = todosOsComparativos();
   return (
     <div className="mx-auto max-w-[var(--largura-ferramenta)] px-5 py-12">
+      <JsonLd
+        data={schemaBreadcrumb([
+          { nome: "Início", url: "/" },
+          { nome: "Comparativos", url: "/comparativos" },
+        ])}
+      />
       <h1 className="font-titulo text-3xl tracking-tight">Comparativos</h1>
       <p className="mt-2 max-w-[62ch] text-tinta-suave">
         Ficha contra ficha, com vencedor por perfil de quem compra.{" "}

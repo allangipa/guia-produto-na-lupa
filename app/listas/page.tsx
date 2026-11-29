@@ -1,3 +1,4 @@
+import { JsonLd, schemaBreadcrumb } from "@/lib/schema";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { recortes, produtosDoRecorte } from "@/lib/recortes";
@@ -19,6 +20,12 @@ export default function ListaDeRecortes() {
   }));
   return (
     <div className="mx-auto max-w-[var(--largura-prosa)] px-5 py-12">
+      <JsonLd
+        data={schemaBreadcrumb([
+          { nome: "Início", url: "/" },
+          { nome: "Listas", url: "/listas" },
+        ])}
+      />
       <h1 className="font-titulo text-3xl tracking-tight">Listas por tamanho, marca e recurso</h1>
       <p className="mt-4 max-w-[62ch] text-lg text-tinta-suave">
         Quase ninguém procura por modelo. Procura por recorte — “batedeira

@@ -7,6 +7,12 @@ export type Categoria = {
   slug: string;
   nome: string;
   descricao: string;
+  /**
+   * Meta description, quando a `descricao` da pagina nao serve para o
+   * resultado de busca: curta demais (o Google completa com um trecho
+   * qualquer) ou acima de 160 caracteres (ele corta no meio). Opcional.
+   */
+  descricaoSeo?: string;
   /** Pergunta que o leitor faz antes de comprar. Guia o ângulo das análises. */
   dorPrincipal: string;
   /**
@@ -31,12 +37,16 @@ export const categorias: Categoria[] = [
     slug: "audio",
     nome: "Áudio",
     descricao: "Fones sem fio, fones com fio, caixas de som e microfones.",
+    descricaoSeo:
+      "Fones sem fio, fones com fio, caixas de som e microfones comparados pela ficha oficial: bateria, proteção contra água e o que a marca não publica.",
     dorPrincipal: "O cancelamento de ruído funciona no ônibus ou só no vídeo do fabricante?",
   },
   {
     slug: "perifericos",
     nome: "Periféricos",
     descricao: "Teclados, mouses, webcams e o que fica entre você e o computador.",
+    descricaoSeo:
+      "Teclados, mouses e webcams comparados pela ficha oficial do fabricante: conexão, DPI, pilha, peso e o que cada marca deixa de publicar.",
     dorPrincipal: "Aguenta oito horas por dia sem cansar a mão?",
     porQueParou:
       "Mousepad ficou de fora de propósito: ocupa um terço da lista de mais vendidos e não tem campo comparável além do tamanho. Do resto do ranking, Logitech e Multilaser são as que publicam ficha aberta, campo a campo. HP, Dell, Redragon, C3Tech e Fortrek aparecem bem colocadas e não têm página de produto com especificação legível — sem isso não há ficha, só o título do anúncio, que não é fonte.",
@@ -67,6 +77,8 @@ export const categorias: Categoria[] = [
     slug: "casa-conectada",
     nome: "Casa conectada",
     descricao: "Tomadas inteligentes, lâmpadas, câmeras e assistentes de voz.",
+    descricaoSeo:
+      "Tomadas inteligentes, lâmpadas, câmeras Wi-Fi e assistentes de voz comparados pela ficha oficial: aplicativo, nuvem, garantia e o que falta.",
     dorPrincipal: "Funciona com o aplicativo que você já usa ou obriga a instalar mais um?",
     porQueParou:
       "Casa inteligente não é uma lista de mais vendidos na Amazon Brasil: tomada e lâmpada aparecem em Elétrica e Iluminação, câmera em Proteção e Segurança. Em cada uma dessas listas, os aparelhos conectados são três a cinco entre vinte — o resto é extensão, adaptador e luva. Estes são os que sobraram com fabricante e ficha publicada.",
@@ -76,6 +88,8 @@ export const categorias: Categoria[] = [
     nome: "Câmeras e gravadores (CFTV)",
     descricao:
       "DVRs, câmeras cabeadas e o que o projeto pede junto — HD e cartão de vigilância, fonte 12 V —, com a resolução que o gravador grava de fato ao lado da que a caixa anuncia.",
+    descricaoSeo:
+      "DVRs, câmeras cabeadas, HD de vigilância e fonte 12 V, com a resolução que o gravador grava de fato ao lado da que a caixa anuncia.",
     dorPrincipal:
       "O DVR diz 1080p. Grava 1920 × 1080 ou 960 × 1080 — e o que ele desliga para gravar o cheio?",
     porQueParou:

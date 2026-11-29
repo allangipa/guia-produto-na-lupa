@@ -1,3 +1,4 @@
+import { JsonLd, schemaBreadcrumb } from "@/lib/schema";
 import type { Metadata } from "next";
 import { tituloSeo } from "@/lib/site";
 import Link from "next/link";
@@ -92,6 +93,12 @@ export default function Transparencia() {
 
   return (
     <div className="mx-auto max-w-[var(--largura-ferramenta)] px-5 pb-12">
+      <JsonLd
+        data={schemaBreadcrumb([
+          { nome: "Início", url: "/" },
+          { nome: "Ranking de transparência", url: "/transparencia" },
+        ])}
+      />
       <section className="banner mt-5 grid gap-6 p-6 md:grid-cols-[1.3fr_1fr] md:items-center md:p-8">
         <div>
           <span className="pastilha">Ranking de transparência</span>

@@ -1,3 +1,4 @@
+import { JsonLd, schemaBreadcrumb } from "@/lib/schema";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -11,6 +12,12 @@ export const metadata: Metadata = {
 export default function Metodologia() {
   return (
     <div className="mx-auto max-w-[var(--largura-prosa)] px-5 py-12">
+      <JsonLd
+        data={schemaBreadcrumb([
+          { nome: "Início", url: "/" },
+          { nome: "Metodologia", url: "/metodologia" },
+        ])}
+      />
       <h1 className="font-titulo text-3xl tracking-tight">Como avaliamos</h1>
       <div className="prosa mt-8">
         <p>

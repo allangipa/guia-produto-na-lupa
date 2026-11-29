@@ -1,3 +1,4 @@
+import { JsonLd, schemaBreadcrumb } from "@/lib/schema";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { site } from "@/lib/site";
@@ -20,6 +21,12 @@ export default function Contato() {
   const email = site.editor.contato;
   return (
     <div className="mx-auto max-w-[var(--largura-prosa)] px-5 py-12">
+      <JsonLd
+        data={schemaBreadcrumb([
+          { nome: "Início", url: "/" },
+          { nome: "Contato", url: "/contato" },
+        ])}
+      />
       <h1 className="font-titulo text-3xl tracking-tight">Contato</h1>
       <p className="mt-3 max-w-[62ch] text-lg text-tinta-suave">
         Correção, imagem de fabricante, pedido sobre dados ou sugestão: o

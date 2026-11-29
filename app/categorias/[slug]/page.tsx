@@ -28,13 +28,13 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     !produtosDaCategoria(c.slug).length;
   return {
     title: tituloSeo(c.nome),
-    description: c.descricao,
+    description: c.descricaoSeo ?? c.descricao,
     alternates: { canonical: `/categorias/${c.slug}` },
     // Categoria sem conteúdo é página fina: fica fora do índice até ter o que mostrar.
     robots: vazia ? { index: false, follow: true } : { index: true, follow: true },
     openGraph: {
       title: c.nome,
-      description: c.descricao,
+      description: c.descricaoSeo ?? c.descricao,
       ...ogImagem(produtosDaCategoria(c.slug).find((p) => p.imagem)?.imagem),
     },
   };

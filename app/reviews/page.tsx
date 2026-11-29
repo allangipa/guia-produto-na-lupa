@@ -1,3 +1,5 @@
+import { site, ogImagem } from "@/lib/site";
+import { JsonLd, schemaBreadcrumb } from "@/lib/schema";
 import Link from "next/link";
 import type { Metadata } from "next";
 import {
@@ -10,7 +12,19 @@ import { Foto } from "@/components/foto";
 
 export const metadata: Metadata = {
   title: "Análises",
-  description: "Todas as análises de tecnologia e acessórios publicadas.",
+  description:
+    "Análises de tecnologia e acessórios feitas pela documentação oficial do fabricante, com nota de 0 a 10 por critério e o que a ficha não responde.",
+  // A capa e a foto do produto da analise mais recente, a mesma do cartao.
+  openGraph: {
+    type: "website",
+    locale: "pt_BR",
+    siteName: site.nome,
+    ...ogImagem(
+      todosOsReviews()
+        .map((r) => r.produto.imagem ?? fotoDaBase([r.produto.lojas], [r.produto.nome]))
+        .find(Boolean),
+    ),
+  },
   alternates: { canonical: "/reviews" },
 };
 
@@ -35,6 +49,12 @@ export default function ListaReviews() {
   const reviews = todosOsReviews();
   return (
     <div className="mx-auto max-w-[var(--largura-ferramenta)] px-5 py-12">
+      <JsonLd
+        data={schemaBreadcrumb([
+          { nome: "Início", url: "/" },
+          { nome: "Análises", url: "/reviews" },
+        ])}
+      />
       <h1 className="font-titulo text-3xl tracking-tight">Análises</h1>
       <p className="mt-2 max-w-[62ch] text-tinta-suave">
         Nota de 0 a 10 por critério ponderado, a partir do que a documentação
