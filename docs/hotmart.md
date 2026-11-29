@@ -291,15 +291,20 @@ conteúdo; os 12 módulos, as 120+ aulas, o acesso de 12 meses e a garantia de
 7 dias estão na página do produto na Hotmart. Entrou em /cursos, ligado a
 Casa conectada.
 
-Mesma data, **aguardando decisão do Allan** (ele se afiliou aos dois):
+Mesma data: o Allan mandou **incluir os dois abaixo** ("Inclui os dois"),
+mesmo fora do critério. Entraram em /cursos com o que falta escrito na ficha;
+o painel de /cursos deixou de dizer "o que um curso precisa ter para entrar"
+e passou a dizer "o que a ficha confere em cada curso".
 
 - Guia Completo para Instalar Câmeras de Vigilância (Deucler Viana Junior,
   hotlink `go.hotmart.com/S108723178K`): sem página de venda própria, conteúdo
-  descrito em uma frase, bio do produtor "Tec ..ti", nenhuma avaliação. Falha
-  nos critérios 1 e 2.
+  descrito em uma frase, bio do produtor "Tec ..ti", nenhuma avaliação.
+  Fonte é a página do produto na Hotmart. Ligado a CFTV.
 - Design Canva Profissional (MR VIRTUS CURSOS ONLINE, hotlink
-  `go.hotmart.com/H71009715C`): 20 módulos listados, 4,8 (171), mas o
-  produtor é nome de fantasia sem pessoa identificada (critério 1), há módulo
-  e bônus de "faturar"/"ganhar dinheiro" com Canva, e o assunto não liga com
-  nenhuma categoria do site. Material de afiliado em afiliados.mrvirtus.com.br
-  e vídeo de divulgação youtube.com/watch?v=wgJBhjrLbpc.
+  `go.hotmart.com/H71009715C`, página de venda designercomferramentaweb.com.br):
+  17 módulos na página de venda (20 na do produto na Hotmart), CNPJ
+  34.215.398/0001-03 no rodapé, professor não identificado. Módulo 17 e bônus
+  3 e 5 são de ganhar dinheiro/afiliação: a ficha cita que existem e não
+  repete promessa. Sem categoria no site (`categoria` ausente, `aparece`
+  vazio). Material de afiliado em afiliados.mrvirtus.com.br e vídeo
+  youtube.com/watch?v=wgJBhjrLbpc, ainda não lidos.

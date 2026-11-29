@@ -28,8 +28,8 @@ export type Curso = {
   descricao: string;
   /** Uma ou duas frases para o índice e o topo da ficha. Sem preço. */
   resumo: string;
-  /** Slug de lib/categorias.ts a que o curso se liga. */
-  categoria: string;
+  /** Slug de lib/categorias.ts a que o curso se liga. Ausente quando não liga com nenhuma. */
+  categoria?: string;
   produtor: string;
   /** Quem é o produtor, conferível fora da página de venda. */
   produtorQuem: string;
@@ -161,6 +161,84 @@ export const CURSOS: Record<string, Curso> = {
       { titulo: "Casa conectada: fichas, guias e comparativos", href: "/categorias/casa-conectada" },
       { titulo: "Simulador de automação residencial", href: "/simulador/automacao-residencial" },
     ],
+  },
+  // Os dois abaixo entraram em 29/11/2026 por decisão do Allan, que já estava
+  // afiliado, mesmo sem cumprir o critério inteiro de docs/hotmart.md. O que
+  // falta em cada um está escrito na ficha, em `lacunas` e em `produtorQuem`.
+  "guia-instalar-cameras-vigilancia": {
+    id: "guia-instalar-cameras-vigilancia",
+    nome: "Guia Completo para Instalar Câmeras de Vigilância",
+    tituloBusca: "Guia para Instalar Câmeras de Vigilância: o que publica",
+    descricao:
+      "Guia Completo para Instalar Câmeras de Vigilância, e-book vendido na Hotmart: o que a página do produto publica, a garantia e o muito que ela não informa.",
+    resumo:
+      "E-book sobre instalação de câmeras com DVR. A página do produto o descreve em uma frase e não lista os capítulos: quase tudo sobre ele está na lista do que a página não informa.",
+    categoria: "cftv",
+    produtor: "Deucler José Pedroso Viana Junior",
+    produtorQuem:
+      "A página do produto traz o nome dele, a descrição \"Tec ..ti\" e a marca de 6 anos de venda na Hotmart. Não diz mais nada sobre quem ele é.",
+    tipo: "guia",
+    formato: "E-book",
+    publica: [
+      { campo: "Conteúdo", valor: "Conceitos de instalação de câmeras de vigilância e escolha de equipamento: DVR, câmera, fonte, conectores e cabos, com fórmulas e passo a passo. É a descrição inteira da página." },
+      { campo: "Garantia", valor: "7 dias" },
+      { campo: "Onde é vendido", valor: "Só na página do produto na Hotmart. Não há página de venda própria." },
+    ],
+    lacunas: [
+      "O sumário. A página não lista capítulos.",
+      "Quantas páginas o e-book tem e em que formato de arquivo ele vem.",
+      "Se cobre câmera IP e NVR. A descrição só cita DVR.",
+      "A data e a versão do material.",
+      "A formação e a experiência do autor.",
+      "Avaliações de compradores. A página não exibe nenhuma.",
+      "CNPJ ou razão social do vendedor.",
+    ],
+    hotmart: "https://go.hotmart.com/S108723178K",
+    fonte: {
+      titulo: "Página do produto na Hotmart",
+      url: "https://hotmart.com/pt-br/marketplace/produtos/conceitos-basicos-de-como-saber-que-camera-de-vigilancia-usar-e-como-instalar/P86795341S",
+      consultadaEm: "2026-11-29",
+    },
+    aparece: [
+      { titulo: "Câmeras e gravadores: fichas, guias e comparativos", href: "/categorias/cftv" },
+      { titulo: "Simulador de câmeras de segurança", href: "/simulador/cameras-de-seguranca" },
+    ],
+  },
+  "design-canva-profissional": {
+    id: "design-canva-profissional",
+    nome: "Design Canva Profissional",
+    tituloBusca: "Curso Design Canva Profissional: o que a página publica",
+    descricao:
+      "Design Canva Profissional, curso em vídeo da MR Virtus: os 17 módulos, o certificado, o acesso, a garantia e o que a página de venda não informa.",
+    resumo:
+      "Curso em vídeo sobre o Canva, do cadastro às artes para redes sociais, logo, e-book e vídeo. A página lista as aulas uma a uma, mas não diz quem é o professor.",
+    produtor: "MR Virtus Cursos Online",
+    produtorQuem:
+      "É nome de fantasia. A página de venda traz o CNPJ 34.215.398/0001-03 e um e-mail de contato, e não diz quem dá as aulas.",
+    tipo: "curso",
+    formato: "Curso online em vídeo",
+    publica: [
+      { campo: "Para quem", valor: "Iniciantes em design, empreendedores e autônomos que fazem a própria divulgação, e quem trabalha com marketing, vendas ou comunicação." },
+      { campo: "Conteúdo", valor: "17 módulos, com as aulas listadas uma a uma: fotos e imagens, mockups, elementos, vídeos e animações, logo, e-book, artes para YouTube, Facebook e Instagram, feed organizado, material para empresa (panfleto, cardápio, cartão de visita, proposta), cartão virtual, figurinhas de WhatsApp, Canva no celular e as funções do Canva Pro." },
+      { campo: "Bônus", valor: "WhatsApp Business, Facebook Ads, um pacote de imagens PNG, modelos de post e suporte para dúvidas. O módulo 17 e dois dos bônus tratam de ganhar dinheiro com design e com a revenda do próprio curso; promessa de renda não é repetida aqui." },
+      { campo: "Canva", valor: "A assinatura do Canva Pro não faz parte do curso. A página diz que as aulas servem à versão gratuita e à paga." },
+      { campo: "Certificado", valor: "De conclusão, com carga horária e CNPJ, segundo a página" },
+      { campo: "Acesso", valor: "Por tempo ilimitado, segundo a página" },
+      { campo: "Garantia", valor: "7 dias" },
+    ],
+    lacunas: [
+      "Quem é o professor. A página não traz nome nem currículo.",
+      "A carga horária em horas. A página diz que o certificado a informa, sem dar o número.",
+      "A data da última atualização. A página diz que inclui aulas novas, sem dizer quando.",
+      "O número de módulos não bate: 17 na página de venda, 20 na página do produto na Hotmart, consultada no mesmo dia.",
+    ],
+    hotmart: "https://go.hotmart.com/H71009715C",
+    fonte: {
+      titulo: "Página de venda do Curso de Canva Profissional (designercomferramentaweb.com.br)",
+      url: "https://designercomferramentaweb.com.br/",
+      consultadaEm: "2026-11-29",
+    },
+    aparece: [],
   },
 };
 

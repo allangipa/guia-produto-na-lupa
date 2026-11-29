@@ -37,7 +37,7 @@ export default async function PaginaCurso({ params }: Params) {
   const { slug } = await params;
   const c = buscar(slug);
   if (!c) notFound();
-  const cat = buscarCategoria(c.categoria);
+  const cat = c.categoria ? buscarCategoria(c.categoria) : undefined;
 
   return (
     <div className="mx-auto max-w-[var(--largura-prosa)] px-5 py-12">

@@ -24,12 +24,15 @@ export const metadata: Metadata = {
   alternates: { canonical: "/cursos" },
 };
 
+// Até 29/11/2026 isto era critério de entrada. Nessa data o Allan incluiu dois
+// cursos que não cumprem todos os itens; a lista passou a ser o que a ficha
+// confere, e o que falta fica escrito na ficha de cada curso.
 const CRITERIOS = [
-  "Produtor identificável pelo nome, com histórico que dá para conferir fora da página de venda.",
-  "Conteúdo publicado: módulos, capítulos ou aulas listados. Promessa de resultado não conta.",
-  "Prazo de garantia escrito na página.",
-  "Norma técnica citada quando o assunto pede, como a NBR 5410 em elétrica.",
-  "Nenhuma promessa de renda ou alegação de mercado é repetida aqui.",
+  "Quem é o produtor, pelo nome, e se há histórico dele fora da página de venda.",
+  "Se o conteúdo está publicado: módulos, capítulos ou aulas listados. Promessa de resultado não conta.",
+  "O prazo de garantia escrito na página.",
+  "A norma técnica citada, quando o assunto pede, como a NBR 5410 em elétrica.",
+  "Promessa de renda e alegação de mercado não são repetidas aqui.",
 ];
 
 export default function ListaDeCursos() {
@@ -44,7 +47,7 @@ export default function ListaDeCursos() {
       />
       <h1 className="font-titulo text-3xl tracking-tight">Cursos e e-books</h1>
       <p className="mt-4 max-w-[62ch] text-lg text-tinta-suave">
-        Para quem comprou o aparelho e vai instalar ou configurar sozinho. Cada
+        Para quem vai instalar, configurar ou aprender uma ferramenta sozinho. Cada
         curso é lido como uma ficha: o que a página de venda publica, com a data
         da consulta, e o que ela deixa de fora.
       </p>
@@ -59,7 +62,7 @@ export default function ListaDeCursos() {
 
       <ul className="mt-8 divide-y divide-linha border-t border-linha">
         {cursos.map((c) => {
-          const cat = buscarCategoria(c.categoria);
+          const cat = c.categoria ? buscarCategoria(c.categoria) : undefined;
           return (
             <li key={c.id}>
               <Link href={`/cursos/${c.id}`} className="group block py-6">
@@ -78,15 +81,16 @@ export default function ListaDeCursos() {
       </ul>
 
       <section className="painel mt-10 max-w-[62ch] p-5">
-        <h2 className="titulo-ui text-[1.05rem]">O que um curso precisa ter para entrar</h2>
+        <h2 className="titulo-ui text-[1.05rem]">O que a ficha confere em cada curso</h2>
         <ul className="mt-3 space-y-2 text-[0.92rem] text-tinta-suave">
           {CRITERIOS.map((t) => (
             <li key={t}>{t}</li>
           ))}
         </ul>
         <p className="mt-4 text-[0.85rem] text-tinta-suave">
-          A lista é curta de propósito: a maioria dos cursos consultados não
-          publica o conteúdo, o prazo de garantia ou quem é o produtor.
+          Nem todo curso daqui entrega os cinco. Quando a página de venda não
+          diz quem é o produtor ou não lista o conteúdo, a ficha escreve isso
+          na lista do que a página não informa.
         </p>
       </section>
     </div>
