@@ -283,3 +283,23 @@ Monofásica Avançado (produtor sem histórico de elétrica conferível).
 Mais vendidos do marketplace público em 29/11/2026 (sem números): manicure,
 sobrancelha, maquiagem, renda online, concursos. Quase nada liga com as
 categorias do site.
+
+**Sua Casa Mais Inteligente 2.0** (Guilherme Oliveira, Gui Casa Inteligente) —
+afiliado pelo Allan em 29/11/2026. Hotlink `https://go.hotmart.com/R108723152J`.
+Página de venda (guicasainteligente.com.br/curso) descreve quatro blocos de
+conteúdo; os 12 módulos, as 120+ aulas, o acesso de 12 meses e a garantia de
+7 dias estão na página do produto na Hotmart. Entrou em /cursos, ligado a
+Casa conectada.
+
+Mesma data, **aguardando decisão do Allan** (ele se afiliou aos dois):
+
+- Guia Completo para Instalar Câmeras de Vigilância (Deucler Viana Junior,
+  hotlink `go.hotmart.com/S108723178K`): sem página de venda própria, conteúdo
+  descrito em uma frase, bio do produtor "Tec ..ti", nenhuma avaliação. Falha
+  nos critérios 1 e 2.
+- Design Canva Profissional (MR VIRTUS CURSOS ONLINE, hotlink
+  `go.hotmart.com/H71009715C`): 20 módulos listados, 4,8 (171), mas o
+  produtor é nome de fantasia sem pessoa identificada (critério 1), há módulo
+  e bônus de "faturar"/"ganhar dinheiro" com Canva, e o assunto não liga com
+  nenhuma categoria do site. Material de afiliado em afiliados.mrvirtus.com.br
+  e vídeo de divulgação youtube.com/watch?v=wgJBhjrLbpc.

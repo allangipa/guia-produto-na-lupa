@@ -123,6 +123,45 @@ export const CURSOS: Record<string, Curso> = {
       { titulo: "Simulador de câmeras", href: "/simulador/cameras-de-seguranca" },
     ],
   },
+  "sua-casa-mais-inteligente": {
+    id: "sua-casa-mais-inteligente",
+    nome: "Sua Casa Mais Inteligente 2.0 — Formação em Automação Residencial",
+    tituloBusca: "Curso Sua Casa Mais Inteligente 2.0: o que a página publica",
+    descricao:
+      "Sua Casa Mais Inteligente 2.0, curso de automação residencial de Guilherme Oliveira: módulos, acesso, garantia e o que a página de venda não informa.",
+    resumo:
+      "Curso em vídeo sobre automação residencial: planejamento, rede Wi-Fi, Zigbee e Matter, dispositivos Tuya e Sonoff, Alexa, cenas e rotinas. A página o dirige a quem vai automatizar a própria casa e a quem quer trabalhar com isso.",
+    categoria: "casa-conectada",
+    produtor: "Guilherme Oliveira",
+    produtorQuem:
+      "Apresenta-se como criador do canal Gui Casa Inteligente e diz atuar em projetos de automação, de apartamentos a casas de grande porte. Vende pela Hotmart há 3 anos, pela página do produto.",
+    tipo: "curso",
+    formato: "Curso online em vídeo",
+    publica: [
+      { campo: "Para quem", valor: "Quem quer automatizar a própria casa e quem quer trabalhar com automação: a página de venda cita os dois públicos. A página do produto na Hotmart lista proprietários, eletricistas e instaladores." },
+      { campo: "Conteúdo", valor: "Fundamentos e planejamento, rede Wi-Fi e infraestrutura, Zigbee, Wi-Fi e Matter, dispositivos Tuya, Smart Life e Sonoff, interruptores, relés, sensores, iluminação e fechaduras, integração com Alexa, cenas e automações, casas prontas, obras e reformas, e um projeto real." },
+      { campo: "Tamanho", valor: "12 módulos e \"mais de 120 aulas\", pela página do produto na Hotmart" },
+      { campo: "Acesso", valor: "12 meses a partir da compra, com pagamento único e sem renovação automática" },
+      { campo: "Garantia", valor: "7 dias, pela página do produto na Hotmart. A página de venda não cita o prazo." },
+    ],
+    lacunas: [
+      "A carga horária em horas. A página dá o número de módulos e de aulas.",
+      "A lista de aulas, módulo a módulo. A página de venda descreve quatro blocos de conteúdo.",
+      "A data da última atualização. O nome traz \"2.0\", sem dizer de quando é a versão.",
+      "Se há certificado.",
+      "CNPJ ou razão social do vendedor.",
+    ],
+    hotmart: "https://go.hotmart.com/R108723152J",
+    fonte: {
+      titulo: "Página de venda do curso Sua Casa + Inteligente (guicasainteligente.com.br)",
+      url: "https://www.guicasainteligente.com.br/curso",
+      consultadaEm: "2026-11-29",
+    },
+    aparece: [
+      { titulo: "Casa conectada: fichas, guias e comparativos", href: "/categorias/casa-conectada" },
+      { titulo: "Simulador de automação residencial", href: "/simulador/automacao-residencial" },
+    ],
+  },
 };
 
 export function curso(id: string): Curso | undefined {
