@@ -160,15 +160,10 @@ export const PAGINAS: Record<Foco, PaginaFerramenta> = {
       "Quantas horas a bateria segura a casa depende de três números: a energia que ela guarda, quanto dessa energia pode ser usado e quanto os aparelhos puxam em média. O simulador faz a conta com os watts que você digita e devolve a bateria, o inversor e as placas que o projeto pede.",
       "A bateria sai da carga média — cada aparelho conta pelo tempo em que fica ligado — multiplicada pelas horas sem rede e dividida pela profundidade de descarga e pela eficiência do inversor. O inversor sai de outra soma: tudo ligado ao mesmo tempo, mais a partida do maior motor.",
       "As placas entram sempre, pela energia de um dia: a carga média em 24 horas, dividida pelo que cada placa gera, que é a potência dela em Wp vezes as horas de sol pleno do lugar. Sem esses dois números, a lista mostra uma grade com valores redondos. É o teto da geração, sem perda nenhuma descontada, e a soma das placas vira a entrada mínima do inversor.",
+      "No fim, a lista indica bateria e inversor entre as fichas do site. A bateria só é indicada quando a ficha escreve a tensão nominal, porque a energia em watt-hora é conta nossa, de tensão vezes ampère-hora. O inversor é o menor que cobre a soma dos aparelhos e sai na tensão da sua casa. Placa solar ainda não tem ficha aqui. Nenhum valor típico vem preenchido: os números de entrada são os seus, o resultado é o mínimo que a conta dá, sem folga, e não substitui o projeto de um profissional habilitado.",
     ],
-    guia: { slug: "nobreak-para-casa", nome: "Guia de nobreak para casa" },
-    categoria: { slug: "nobreaks", nome: "Nobreaks" },
-    semProdutos: {
-      atualizadoEm: "2026-12-01",
-      linha: "Conta com os seus números",
-      texto:
-        "Esta ferramenta não indica modelo: o site ainda não tem ficha de bateria estacionária, de inversor híbrido nem de placa solar. Nenhum valor típico vem preenchido, porque não há fonte para ele; todo número da conta é o que você digita, da etiqueta ou da ficha do que vai comprar. O resultado é o mínimo que a aritmética dá, sem folga, e não substitui o projeto de um profissional habilitado.",
-    },
+    guia: { slug: "inversores", nome: "Guia de inversores híbridos e off-grid" },
+    categoria: { slug: "baterias-estacionarias", nome: "Baterias estacionárias" },
   },
   eletricista: {
     seo: "Calculadora de cabo e disjuntor: seção e queda de tensão",

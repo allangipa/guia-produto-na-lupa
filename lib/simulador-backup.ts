@@ -1,4 +1,5 @@
 import type { Item } from "./simulador-lista";
+import type { Produto } from "./specs";
 
 /**
  * O projeto de backup residencial do /simulador, desde 01/12/2026: bateria,
@@ -95,7 +96,11 @@ export type RespostasBackup = {
   placaWp: number;
   /** Horas de sol pleno do lugar, em kWh/m² por dia. */
   hsp: number;
+  /** Em que tensão estão os aparelhos do backup. Decide quais inversores da base servem. */
+  tensaoCasa: TensaoCasa;
 };
+
+export type TensaoCasa = "127" | "220" | "ambas";
 
 const carga = (nome: string, qtd = 0): Carga => ({ nome, qtd, potenciaW: 0, usoPct: 100, picoMult: 1 });
 
@@ -108,6 +113,7 @@ export const RESPOSTAS_BACKUP: RespostasBackup = {
   solar: false,
   placaWp: 0,
   hsp: 0,
+  tensaoCasa: "220",
 };
 
 export const GRUPOS_BACKUP = [
@@ -141,7 +147,97 @@ export function energiaNominalWh(r: RespostasBackup): number {
 
 export type ProjetoBackup = { titulo: string; motivos: string[]; avisos: string[]; itens: Item[] };
 
-export function montarProjetoBackup(r: RespostasBackup): ProjetoBackup {
+/**
+ * INDICAÇÃO DE MODELO, desde 01/12/2026, quando abriram as categorias de
+ * baterias estacionárias e de inversores (pedido do Allan: "ter indicações ao
+ * final do projeto").
+ *
+ * Bateria: só entra a que escreve a tensão nominal e uma capacidade — a
+ * energia em Wh é conta nossa, tensão × ampère-hora, e sem a tensão escrita
+ * não há conta. Os quatro cartões da Freedom não escrevem a tensão nominal e
+ * ficam fora da indicação, com aviso. Entre as que cabem, a que pede menos
+ * unidades; no empate, a de menor energia total.
+ *
+ * Inversor: potência contínua declarada maior ou igual à soma de tudo ligado,
+ * e saída na tensão da casa. "230 V" e "220/230 V" atendem 220; "120 V"
+ * atende a casa de 127 com aviso, porque nenhum documento fala em 127; só a
+ * saída em fase dividida atende as duas. Entre os que cabem, o menor.
+ */
+const num = (v: unknown) => (typeof v === "number" ? v : null);
+const txt = (v: unknown) => (typeof v === "string" ? v : "");
+
+/** Energia de uma bateria, em Wh, quando a ficha escreve tensão e capacidade. */
+export function energiaDaBateriaWh(p: Produto): { wh: number; conta: string } | null {
+  const v = num(p.specs.tensaoNominalV);
+  const c20 = num(p.specs.capacidadeC20Ah);
+  const nominal = num(p.specs.capacidadeNominalAh);
+  const ah = c20 ?? nominal;
+  if (v == null || ah == null) return null;
+  return { wh: v * ah, conta: `${n(v)} V × ${n(ah)} Ah${c20 != null ? " em C20" : ""}` };
+}
+
+/** Quais tensões de casa a saída do inversor atende, pela frase da ficha. */
+export function saidasDoInversor(p: Produto): { v127: boolean; v220: boolean } {
+  const s = txt(p.specs.tensaoSaida);
+  const baixa = /\b(110|120|127)\b/.test(s);
+  const alta = /\b(220|230|240)\b/.test(s);
+  return { v127: baixa, v220: alta };
+}
+
+function indicarBateria(nominalWh: number, base: Produto[]): Partial<Item> & { aviso?: string } {
+  const todas = base.filter((p) => p.categoria === "baterias-estacionarias");
+  if (!todas.length || nominalWh <= 0) return {};
+  const com = todas
+    .map((p) => ({ p, e: energiaDaBateriaWh(p) }))
+    .filter((x): x is { p: Produto; e: { wh: number; conta: string } } => x.e != null)
+    .map((x) => ({ ...x, qtd: Math.ceil(nominalWh / x.e.wh) }))
+    .sort((a, b) => a.qtd - b.qtd || a.qtd * a.e.wh - b.qtd * b.e.wh);
+  const sem = todas.length - com.length;
+  const aviso = sem
+    ? `${sem} das ${todas.length} baterias da base não escrevem a tensão nominal na ficha oficial, e o simulador não as converte em watt-hora. A capacidade delas, em C20, está na categoria de baterias estacionárias.`
+    : undefined;
+  if (!com.length) return { aviso };
+  const frase = (x: (typeof com)[number]) => `${n(x.qtd)} × ${x.p.nome}: ${x.e.conta} = ${n(x.e.wh)} Wh cada, ${n(x.qtd * x.e.wh)} Wh ao todo`;
+  const [a, ...resto] = com;
+  return {
+    aviso,
+    produto: a.p.slug,
+    qtd: a.qtd,
+    porque: `Para ${n(nominalWh)} Wh nominais: ${frase(a)}. A energia em Wh é conta nossa, da tensão e da capacidade que a ficha escreve.`,
+    alternativa: resto[0] ? { produto: resto[0].p.slug, motivo: frase(resto[0]) } : undefined,
+  };
+}
+
+function indicarInversor(simultaneaW: number, casa: TensaoCasa, base: Produto[]): Partial<Item> & { aviso?: string } {
+  const todos = base.filter((p) => p.categoria === "inversores");
+  if (!todos.length || simultaneaW <= 0) return {};
+  const serve = (p: Produto) => {
+    const s = saidasDoInversor(p);
+    return casa === "ambas" ? s.v127 && s.v220 : casa === "127" ? s.v127 : s.v220;
+  };
+  const cabem = todos
+    .filter((p) => (num(p.specs.potenciaW) ?? 0) >= simultaneaW && serve(p))
+    .sort((a, b) => (num(a.specs.potenciaW) ?? 0) - (num(b.specs.potenciaW) ?? 0) || (num(a.specs.pesoKg) ?? 999) - (num(b.specs.pesoKg) ?? 999));
+  const rotuloCasa = casa === "ambas" ? "110/127 V e 220 V" : `${casa} V`;
+  if (!cabem.length) {
+    return { aviso: `Nenhum dos ${todos.length} inversores da base declara ${n(simultaneaW)} W contínuos com saída para ${rotuloCasa}.` };
+  }
+  const frase = (p: Produto) =>
+    [`${n(num(p.specs.potenciaW) ?? 0)} W contínuos`, `saída de ${txt(p.specs.tensaoSaida)}`, txt(p.specs.pico) ? `pico de ${txt(p.specs.pico)}` : null, txt(p.specs.tensaoBateria) ? `bateria de ${txt(p.specs.tensaoBateria)}` : null]
+      .filter(Boolean)
+      .join(", ");
+  const [a, ...resto] = cabem;
+  return {
+    aviso: casa === "127" ? "Nenhum documento de fabricante da base fala em 127 V. Os inversores indicados para casa de 127 V declaram saída de 110 ou 120 V." : undefined,
+    produto: a.slug,
+    porque: `Para ${n(simultaneaW)} W com tudo ligado, em ${rotuloCasa}, o menor da base que cabe é o ${a.nome}: ${frase(a)}.`,
+    alternativa: resto[0] ? { produto: resto[0].slug, motivo: frase(resto[0]) } : undefined,
+    outras: resto.slice(1, 2).map((o) => ({ produto: o.slug, motivo: frase(o) })),
+  };
+}
+
+export function montarProjetoBackup(r: RespostasBackup, baseTodas: Record<string, Produto> = {}): ProjetoBackup {
+  const base = Object.values(baseTodas);
   const c = contaDoBackup(r);
   const usadas = r.cargas.filter((x) => x.qtd > 0 && x.potenciaW > 0);
   const nominal = energiaNominalWh(r);
@@ -169,18 +265,32 @@ export function montarProjetoBackup(r: RespostasBackup): ProjetoBackup {
     "É aritmética com os números que você digitou, e não medição nem promessa de fabricante. O projeto elétrico, a proteção e a ligação com a rede da distribuidora são trabalho de profissional habilitado.",
   );
 
+  const bat = indicarBateria(nominal, base);
+  const invIndicado = indicarInversor(c.simultaneaW, r.tensaoCasa, base);
+  if (bat.aviso) avisos.push(bat.aviso);
+  if (invIndicado.aviso) avisos.push(invIndicado.aviso);
+  const requisitoBateria = `Pelo menos ${n(nominal)} Wh nominais (${n(nominal / 1000, 2)} kWh): ${TENSOES_BANCO.map((v) => `${n(nominal / v)} Ah em ${v} V`).join(", ")}.`;
+
   const itens: Item[] = [
     {
       id: "bateria",
       grupo: "bateria",
       papel: "Banco de baterias",
-      qtd: 1,
+      qtd: bat.qtd ?? 1,
+      produto: bat.produto,
+      alternativa: bat.alternativa,
       especificacao: `Bateria com pelo menos ${n(nominal)} Wh nominais (${n(nominal / 1000, 2)} kWh). Em ampère-hora: ${TENSOES_BANCO.map((v) => `${n(nominal / v)} Ah em ${v} V`).join(", ")}.`,
       porque: semDesconto
-        ? `${n(util)} Wh de consumo nas ${n(r.horas)} h, sem desconto de profundidade de descarga nem de eficiência.`
-        : `${n(util)} Wh de consumo nas ${n(r.horas)} h, divididos por ${n(r.dod)}% de profundidade de descarga e ${n(r.eficiencia)}% de eficiência do inversor.`,
-      regra: "Energia nominal = carga média × horas ÷ (profundidade de descarga × eficiência). Sem folga: é o mínimo que a conta dá.",
+        ? `${n(util)} Wh de consumo nas ${n(r.horas)} h, sem desconto de profundidade de descarga nem de eficiência.${bat.porque ? ` ${bat.porque}` : ""}`
+        : `${n(util)} Wh de consumo nas ${n(r.horas)} h, divididos por ${n(r.dod)}% de profundidade de descarga e ${n(r.eficiencia)}% de eficiência do inversor.${bat.porque ? ` ${bat.porque}` : ""}`,
+      regra: `Energia nominal = carga média × horas ÷ (profundidade de descarga × eficiência). Sem folga: é o mínimo que a conta dá.${bat.produto ? " Entre as baterias da base que escrevem a tensão nominal, a que pede menos unidades." : ""}`,
       confira: [
+        ...(bat.produto
+          ? [
+              requisitoBateria,
+              "A tensão do banco precisa ser a do inversor: baterias de 12 V vão em série, e o número de unidades tem de fechar em 2 para 24 V ou em 4 para 48 V.",
+            ]
+          : []),
         "A profundidade de descarga que o fabricante da bateria declara, e com quantos ciclos.",
         "A corrente máxima de descarga da bateria, que precisa atender ao inversor.",
       ],
@@ -190,13 +300,18 @@ export function montarProjetoBackup(r: RespostasBackup): ProjetoBackup {
       grupo: "inversor",
       papel: "Inversor híbrido",
       qtd: 1,
+      produto: invIndicado.produto,
+      alternativa: invIndicado.alternativa,
+      outras: invIndicado.outras,
       especificacao: `Inversor híbrido com potência contínua de pelo menos ${n(c.simultaneaW)} W${c.picoW > c.simultaneaW ? ` e pico de pelo menos ${n(c.picoW)} W` : ""}, na tensão do banco de baterias.`,
       porque:
-        c.picoW > c.simultaneaW
+        (c.picoW > c.simultaneaW
           ? `${n(c.simultaneaW)} W com tudo ligado ao mesmo tempo; no pior caso, tudo ligado e o maior motor dando partida, ${n(c.picoW)} W.`
-          : `${n(c.simultaneaW)} W com tudo ligado ao mesmo tempo. Nenhum aparelho foi marcado com partida de motor.`,
-      regra: "A potência contínua é a soma de tudo ligado; o pico soma a partida do maior motor. Compare com os watts que o inversor declara, não com o VA.",
+          : `${n(c.simultaneaW)} W com tudo ligado ao mesmo tempo. Nenhum aparelho foi marcado com partida de motor.`) + (invIndicado.porque ? ` ${invIndicado.porque}` : ""),
+      regra: `A potência contínua é a soma de tudo ligado; o pico soma a partida do maior motor. Compare com os watts que o inversor declara, não com o VA.${invIndicado.produto ? " Entre os inversores da base com saída na tensão da casa, o de menor potência que cabe." : ""}`,
       confira: [
+        ...(invIndicado.produto && c.picoW > c.simultaneaW ? [`O pico de ${n(c.picoW)} W do seu projeto contra o pico que a ficha do inversor declara: a comparação é sua, porque as fichas misturam W e VA.`] : []),
+        ...(invIndicado.produto ? ["A garantia no Brasil: nenhum documento dos inversores da base declara."] : []),
         "A potência de pico do inversor e por quantos segundos ele a sustenta.",
         "O consumo do inversor sem carga, que entra na conta da bateria.",
         "As tensões de bateria e a potência de placas que o inversor aceita.",
@@ -211,6 +326,7 @@ export function montarProjetoBackup(r: RespostasBackup): ProjetoBackup {
       const placas = Math.ceil(dia / porPlaca);
       const inv = itens.find((i) => i.id === "inversor")!;
       inv.especificacao = `${inv.especificacao!.replace(/\.$/, "")}, e entrada de placas de pelo menos ${n(placas * r.placaWp)} Wp.`;
+      inv.confira = [`A entrada de placas do inversor, que precisa aceitar os ${n(placas * r.placaWp)} Wp do projeto e a tensão da fileira.`, ...(inv.confira ?? [])];
       motivos.push(`Em 24 horas a mesma carga consome ${n(dia)} Wh. Cada placa de ${n(r.placaWp)} Wp, com ${n(r.hsp, 2)} horas de sol pleno, gera no máximo ${n(porPlaca)} Wh por dia.`);
       itens.push({
         id: "placas",

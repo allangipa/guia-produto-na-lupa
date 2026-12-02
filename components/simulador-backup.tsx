@@ -11,6 +11,7 @@ import {
   montarProjetoBackup,
   type Carga,
   type RespostasBackup,
+  type TensaoCasa,
 } from "@/lib/simulador-backup";
 import { Numero, Opcoes } from "@/components/simulador-campos";
 import { ListaDeCompras } from "@/components/simulador-lista";
@@ -39,7 +40,7 @@ export function SimuladorBackup({
   const [pronto, setPronto] = useState(false);
   const titulo = useRef<HTMLHeadingElement>(null);
   const interagiu = useRef(false);
-  const projeto = useMemo(() => (pronto ? montarProjetoBackup(r) : null), [pronto, r]);
+  const projeto = useMemo(() => (pronto ? montarProjetoBackup(r, base) : null), [pronto, r, base]);
   const conta = contaDoBackup(r);
   const n = (v: number) => v.toLocaleString("pt-BR", { maximumFractionDigits: 0 });
 
@@ -59,7 +60,7 @@ export function SimuladorBackup({
         avisos={projeto.avisos}
         itens={projeto.itens}
         grupos={GRUPOS_BACKUP}
-        nota="Todos os números de entrada são os que você informou. O site ainda não tem ficha de bateria, inversor híbrido nem placa, e por isso a lista não indica modelo."
+        nota="Todos os números de entrada são os que você informou. Bateria e inversor são indicados entre as fichas do site; placa solar ainda não tem ficha, e sai só com a especificação."
         base={base}
         tituloRef={titulo}
         aoAjustar={() => {
@@ -150,6 +151,18 @@ export function SimuladorBackup({
           <Numero titulo="Eficiência do inversor" valor={r.eficiencia} min={1} max={100} unidade="%" aoMudar={muda("eficiencia")} />
           <Numero titulo="Consumo do inversor sem carga" valor={r.consumoInversorW} max={500} passo={5} unidade="W" aoMudar={muda("consumoInversorW")} />
         </fieldset>
+
+        <Opcoes<TensaoCasa>
+          titulo="Em que tensão estão os aparelhos do backup?"
+          ajuda="Decide quais inversores servem. A maioria sai numa tensão só."
+          valor={r.tensaoCasa}
+          opcoes={[
+            { valor: "127", rotulo: "110 ou 127 V" },
+            { valor: "220", rotulo: "220 V" },
+            { valor: "ambas", rotulo: "As duas", detalhe: "Tomadas em 127 V e algum circuito em 220 V" },
+          ]}
+          aoMudar={muda("tensaoCasa")}
+        />
 
         <Opcoes
           titulo="Já sabe a potência da placa e o sol do seu endereço?"

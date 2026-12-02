@@ -360,6 +360,26 @@ Console: quase toda busca que traz o site é "modelo + ficha técnica"):
   ferramentas do simulador, `WebPage` (WebApplication exige nota agregada). O
   Product da ficha volta quando houver preço da API com horário da consulta.
 - Divulgação de afiliado acima da dobra em toda página de conteúdo.
+- **Baterias estacionárias e inversores abriram em 01/12/2026, com 6 fichas
+  cada, e painéis solares NÃO abriu.** Pedido do Allan, para o simulador de
+  backup indicar modelo. **A Amazon Brasil não tem lista de mais vendidos para
+  nenhum dos três**; a escolha foi por modelo à venda lá com documentação do
+  fabricante, e a regra está escrita no `porQueParou` de cada categoria.
+  *Baterias*: Freedom DF2000/2500/3000/4100, Intelbras EB 1260 e SecPower
+  LiFePO4 48 V. O eixo é o regime da capacidade (o anúncio usa o C100, o
+  maior); ciclos e profundidade de descarga, 0 de 6; os quatro cartões da
+  Freedom não escrevem a tensão nominal. A Moura 12MN105 ficou de fora: o
+  código do anúncio não está no catálogo atual. *Inversores*: Deye
+  SUN-6K-OG03LP1, Anenji ANJ-5KW-48V, Anern AN-SCI-ES-1500, PowMr SP5K e
+  RELAB 5KU-SPLIT, Victron MultiPlus-II 24/3000 120 V. O eixo é a tensão de
+  saída (três só 230 V, dois só 120 V, um 110 e 220 V; nenhum fala em 127);
+  garantia no Brasil e Inmetro, 0 de 6; três anúncios divergem do manual.
+  *Painéis*: na Amazon só um módulo com ficha estava em estoque (Callsun 100 W,
+  importado); Canadian, Resun, Znshine e ERA tinham anúncio sem oferta. Abrir
+  pede escolher pelo Mercado Livre, com link gerado pela barra de afiliados.
+  O simulador de backup indica bateria (só a que escreve tensão nominal; Wh é
+  conta nossa) e inversor (menor que cabe, na tensão da casa); regra em
+  `lib/simulador-backup.ts`.
 - **TVs abriu em 01/12/2026, com 8 fichas de quatro marcas.** Samsung 3, LG 2,
   TCL 2, Philco 1 — oito das dez mais vendidas da Amazon naquele dia. Abriu a
   pedido do Allan, para o simulador de backup ter o consumo declarado de TV.

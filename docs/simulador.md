@@ -372,3 +372,15 @@ só conta física ou também tabela, respondeu "Com fio e disjuntor".
   branco, com a quantidade do exemplo. **Micro-ondas ficou de fora**: a
   ajuda do próprio campo diz que as fichas não distinguem potência da tomada
   e potência no alimento. Para preencher a TV é preciso abrir a categoria.
+
+### Backup: indicação de bateria e inversor (01/12/2026)
+
+Com as categorias `baterias-estacionarias` e `inversores` abertas, a lista do
+backup passou a indicar modelo. Nova pergunta: a tensão dos aparelhos (110 ou
+127 V, 220 V, as duas). Bateria: só a ficha que escreve tensão nominal e
+capacidade entra, porque Wh = V × Ah é conta nossa; menos unidades primeiro,
+depois menor energia total. As quatro Freedom ficam fora, com aviso. Inversor:
+potência contínua ≥ soma de tudo ligado e saída na tensão da casa; 120 V atende
+a casa de 127 com aviso. O pico não entra no filtro: as fichas misturam W e VA
+e só uma dá a duração, e a comparação fica em "confira". Placa continua sem
+ficha. A página deixou de usar `semProdutos`.
