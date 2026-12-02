@@ -6253,7 +6253,73 @@ export const camposNobreak: Campo[] = [
   },
 ];
 
+/**
+ * TVs, desde 01/12/2026. A categoria abriu para o simulador de backup ter o
+ * consumo declarado de uma TV, e o achado é esse campo: das oito fichas, quatro
+ * publicam o consumo em operação — e nenhuma delas na ficha da página; três
+ * estão no guia do usuário em PDF e uma num campo chamado só "Potência".
+ */
+export const camposTv: Campo[] = [
+  { chave: "telaPol", rotulo: "Tela", grupo: "Tela", tipo: "numero", unidade: "pol", melhor: "maior", filtro: "faixa", contaTransparencia: true },
+  { chave: "resolucao", rotulo: "Resolução", grupo: "Tela", tipo: "texto", filtro: "opcoes", contaTransparencia: true },
+  {
+    chave: "painel",
+    rotulo: "Painel",
+    grupo: "Tela",
+    tipo: "texto",
+    filtro: "opcoes",
+    ajuda: "Como a ficha escreve. \"Mini LED\" e \"QLED\" vão no nome do produto; no campo da ficha, uma TV vendida como Mini LED aparece como \"LED\".",
+    contaTransparencia: true,
+  },
+  {
+    chave: "taxaHz",
+    rotulo: "Taxa nativa",
+    grupo: "Tela",
+    tipo: "numero",
+    unidade: "Hz",
+    melhor: "maior",
+    filtro: "faixa",
+    ajuda: "A frequência do painel. Número maior no anúncio costuma ser recurso de processamento, e a ficha diz qual é o nativo.",
+    contaTransparencia: true,
+  },
+  { chave: "hdr", rotulo: "HDR", grupo: "Tela", tipo: "texto", contaTransparencia: true },
+  { chave: "sistema", rotulo: "Sistema", grupo: "Smart", tipo: "texto", filtro: "opcoes", contaTransparencia: true },
+  { chave: "hdmi", rotulo: "Entradas HDMI", grupo: "Conexões", tipo: "numero", melhor: "maior", filtro: "faixa", contaTransparencia: true },
+  { chave: "usb", rotulo: "Entradas USB", grupo: "Conexões", tipo: "numero", melhor: "maior", contaTransparencia: true },
+  { chave: "wifi", rotulo: "Wi-Fi", grupo: "Conexões", tipo: "texto", contaTransparencia: true },
+  { chave: "bluetooth", rotulo: "Bluetooth", grupo: "Conexões", tipo: "texto", contaTransparencia: true },
+  { chave: "audioW", rotulo: "Potência de áudio", grupo: "Som", tipo: "numero", unidade: "W", melhor: "maior", filtro: "faixa", contaTransparencia: true },
+  {
+    chave: "consumoW",
+    rotulo: "Consumo em operação",
+    grupo: "Energia",
+    tipo: "numero",
+    unidade: "W",
+    melhor: "menor",
+    filtro: "faixa",
+    ajuda:
+      "Quanto a TV puxa da tomada ligada. Metade das fichas desta categoria não publica: a página manda conferir a etiqueta colada atrás do aparelho. Onde há número, ele vem do guia do usuário, e a mesma marca chama o mesmo valor de \"máximo\" na página e de \"operação normal\" no guia.",
+    contaTransparencia: true,
+  },
+  { chave: "consumoStandby", rotulo: "Consumo em espera", grupo: "Energia", tipo: "texto", contaTransparencia: true },
+  { chave: "tensao", rotulo: "Tensão", grupo: "Energia", tipo: "texto", contaTransparencia: true },
+  { chave: "vesa", rotulo: "Furação VESA", grupo: "Corpo", tipo: "texto", unidade: "mm", contaTransparencia: true },
+  {
+    chave: "pesoKg",
+    rotulo: "Peso sem base",
+    grupo: "Corpo",
+    tipo: "numero",
+    unidade: "kg",
+    melhor: "menor",
+    ajuda: "É o peso que o suporte de parede segura. Onde a ficha dá o mesmo número com e sem base, o campo fica vazio.",
+    contaTransparencia: true,
+  },
+  { chave: "dimensoesMm", rotulo: "Dimensões sem base", grupo: "Corpo", tipo: "texto", unidade: "mm", contaTransparencia: true },
+  { chave: "garantiaMeses", rotulo: "Garantia", grupo: "Corpo", tipo: "numero", unidade: "meses", melhor: "maior", contaTransparencia: true },
+];
+
 export const camposPorCategoria: Record<string, Campo[]> = {
+  tvs: camposTv,
   cftv: camposCftv,
   nobreaks: camposNobreak,
   sanduicheiras: camposSanduicheira,
@@ -6565,6 +6631,7 @@ export function iconeDo(chave: string): string {
 
 /** Ícone de cada categoria — trilho de navegação, mídia sem foto, cards. */
 const ICONE_POR_CATEGORIA: Record<string, string> = {
+  tvs: "display",
   batedeiras: "panela",
   secadores: "raio",
   "lavadoras-alta-pressao": "gota",
@@ -6833,6 +6900,7 @@ const DESTAQUES_POR_CATEGORIA: Record<string, string[]> = {
   celular: ["telaPol", "horasVideo", "pesoG"],
   tablets: ["telaPol", "bateriaMah", "canetaInclusa"],
   monitores: ["telaPol", "taxaHz", "painel"],
+  tvs: ["telaPol", "resolucao", "consumoW"],
   liquidificadores: ["capacidadeUtilL", "potenciaW", "velocidades"],
   cafeteiras: ["capacidadeL", "xicaras", "materialJarra"],
   sanduicheiras: ["sanduichesPorVez", "potenciaW", "abertura180"],

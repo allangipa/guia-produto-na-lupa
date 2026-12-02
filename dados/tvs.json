@@ -1,0 +1,514 @@
+[
+  {
+    "slug": "samsung-u8000h-65",
+    "nome": "Samsung Crystal UHD U8000H 65\"",
+    "marca": "Samsung",
+    "modelo": "UN65U8000HGXZD",
+    "categoria": "tvs",
+    "resumo": "A página do produto não tem linha de consumo nem de peso. Os 175 W em operação estão no guia do usuário em PDF, e o painel é de 60 Hz nativos.",
+    "atualizadoEm": "2026-12-01",
+    "specs": {
+      "telaPol": 65,
+      "resolucao": "3840 × 2160 (4K)",
+      "painel": "LED",
+      "taxaHz": 60,
+      "hdr": "HDR10+",
+      "sistema": "Tizen",
+      "hdmi": 3,
+      "usb": 1,
+      "wifi": "Wi-Fi 5",
+      "bluetooth": "5.3",
+      "audioW": 20,
+      "consumoW": 175,
+      "consumoStandby": null,
+      "tensao": "100–240 V",
+      "vesa": "200 × 200",
+      "pesoKg": null,
+      "dimensoesMm": "1444,1 × 831,2 × 76,8 (L × A × P)",
+      "garantiaMeses": null
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0HBYBB54N"
+    },
+    "fontes": [
+      {
+        "id": "samsung-u8000h-65-oficial",
+        "titulo": "Samsung U8000H 65\" — página oficial da Samsung",
+        "url": "https://www.samsung.com/br/tvs/uhd-4k-tv/u8000h-65-inch-crystal-uhd-4k-smart-tv-un65u8000hgxzd/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Tela de 65 polegadas, 3840 × 2160, campo Produto \"LED\", frequência de painel de 60 Hz (a página lista também \"DLG: 120 Hz\", que é recurso de processamento), HDR10+, Tizen, 3 HDMI, 1 USB-A, Wi-Fi 5, Bluetooth 5.3, 20 W RMS em 2 canais, alimentação de 100 a 240 V, VESA 200 × 200 e 1444,1 × 831,2 × 76,8 mm sem suporte. **A página não tem linha de consumo de energia nem de peso**, e não informa garantia.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "samsung-u8000h-65-guia",
+        "titulo": "Guia simples do usuário (PDF BN68-25211A-00), suporte da Samsung",
+        "url": "https://www.samsung.com/br/support/model/UN65U8000HGXZD/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Consumo de energia em **operação normal: 175 W** para o UN65U8000HG. É a única fonte oficial do consumo deste modelo. Consumo em espera, kWh por mês e classe do Inmetro não aparecem: o guia manda conferir a etiqueta do produto.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "amazon-B0HBYBB54N",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0HBYBB54N",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma o modelo vendido e a posição na lista de TVs mais vendidas em 01/12/2026. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-01"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/samsung-u8000h-65.webp",
+      "alt": "Smart TV Samsung Crystal UHD U8000H de 65 polegadas, vista de frente",
+      "credito": "Imagem: Samsung",
+      "origem": "https://www.samsung.com/br/tvs/uhd-4k-tv/u8000h-65-inch-crystal-uhd-4k-smart-tv-un65u8000hgxzd/"
+    }
+  },
+  {
+    "slug": "samsung-h5000f-32",
+    "nome": "Samsung H5000F 32\"",
+    "marca": "Samsung",
+    "modelo": "LS32H5000FGXZD",
+    "categoria": "tvs",
+    "resumo": "A Samsung vende o mesmo aparelho com dois códigos, um na seção de monitores e outro na de TVs. Os 60 W são \"máximo\" na página e \"operação normal\" no guia.",
+    "atualizadoEm": "2026-12-01",
+    "specs": {
+      "telaPol": 32,
+      "resolucao": "1366 × 768 (HD)",
+      "painel": "LED",
+      "taxaHz": 60,
+      "hdr": "HDR10+",
+      "sistema": "Tizen",
+      "hdmi": 2,
+      "usb": 1,
+      "wifi": "Wi-Fi 4",
+      "bluetooth": null,
+      "audioW": 10,
+      "consumoW": 60,
+      "consumoStandby": null,
+      "tensao": "100–240 V",
+      "vesa": "200 × 200",
+      "pesoKg": null,
+      "dimensoesMm": "733,2 × 438,9 × 72,2 (L × A × P)",
+      "garantiaMeses": null
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0FF6FZF9Y"
+    },
+    "fontes": [
+      {
+        "id": "samsung-h5000f-32-oficial",
+        "titulo": "Samsung Smart Monitor TV 32\" H5000F (LS32H5000FGXZD) — página oficial",
+        "url": "https://www.samsung.com/br/monitors/flat/h5000-32-inch-ls32h5000fgxzd/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "É o código do anúncio da Amazon, e a Samsung o lista em Monitores. HD 1366 × 768, até 60 Hz, HDR10+, Tizen, 2 HDMI, 1 USB, Wi-Fi 4, alto-falante de 10 W, **consumo de energia (máximo) de 60 W**, 100 a 240 V, VESA 200 × 200 e 733,2 × 438,9 × 72,2 mm sem base. **A página dá 3,8 kg com base e 3,8 kg sem base**, e por isso o peso ficou vazio. Não há linha de Bluetooth.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "samsung-h5000f-32-tv",
+        "titulo": "Samsung Smart TV 32\" H5000F (UN32H5000FGXZD) — página oficial e guia do usuário",
+        "url": "https://www.samsung.com/br/tvs/hd-tv/h5000-32-inch-un32h5000fgxzd/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "O mesmo aparelho com o código de TV. Daqui saiu o campo Produto \"LED\", que a página do código LS32 não traz. O guia do usuário deste código (PDF BN68-21457A-00) lista **operação normal: 60 W** — o mesmo número que as duas páginas chamam de máximo.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "amazon-B0FF6FZF9Y",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0FF6FZF9Y",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma o modelo vendido e a posição na lista de TVs mais vendidas em 01/12/2026. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-01"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/samsung-h5000f-32.webp",
+      "alt": "Smart TV Samsung H5000F de 32 polegadas, vista de frente",
+      "credito": "Imagem: Samsung",
+      "origem": "https://www.samsung.com/br/tvs/hd-tv/h5000-32-inch-un32h5000fgxzd/"
+    }
+  },
+  {
+    "slug": "samsung-m75h-55",
+    "nome": "Samsung Mini LED M75H 55\"",
+    "marca": "Samsung",
+    "modelo": "UN55M75HAGXZD",
+    "categoria": "tvs",
+    "resumo": "Vendida como Mini LED, tem o campo Produto preenchido com \"LED\". Os 130 W aparecem como máximo na página e como operação normal no guia.",
+    "atualizadoEm": "2026-12-01",
+    "specs": {
+      "telaPol": 55,
+      "resolucao": "3840 × 2160 (4K)",
+      "painel": "Mini LED no nome; \"LED\" no campo Produto",
+      "taxaHz": 60,
+      "hdr": "HDR10+",
+      "sistema": "Tizen",
+      "hdmi": 3,
+      "usb": 1,
+      "wifi": "Wi-Fi 5",
+      "bluetooth": "5.3",
+      "audioW": 20,
+      "consumoW": 130,
+      "consumoStandby": null,
+      "tensao": "100–240 V",
+      "vesa": "200 × 200",
+      "pesoKg": 10,
+      "dimensoesMm": "1224,6 × 707,8 × 76,6 (L × A × P)",
+      "garantiaMeses": null
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0H7Z2YW38"
+    },
+    "fontes": [
+      {
+        "id": "samsung-m75h-55-oficial",
+        "titulo": "Samsung M75H 55\" — página oficial da Samsung",
+        "url": "https://www.samsung.com/br/tvs/mini-led-tv/m75h-55-inch-4k-smart-tv-un55m75hagxzd/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Tela de 55 polegadas, 3840 × 2160, frequência de painel de 60 Hz (\"DLG: 120 Hz\" à parte), HDR10+, Tizen, 3 HDMI, 1 USB-A, Wi-Fi 5, Bluetooth 5.3, 20 W RMS, **consumo de energia (máximo) de 130 W**, 100 a 240 V, VESA 200 × 200, 10,0 kg sem base e 10,3 kg com base, 1224,6 × 707,8 × 76,6 mm. **O campo Produto diz \"LED\"**; \"Mini LED\" está no nome e nas linhas de contraste e de dimming. Não informa garantia.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "samsung-m75h-55-guia",
+        "titulo": "Guia simples do usuário (PDF BN68-26265A-00), suporte da Samsung",
+        "url": "https://www.samsung.com/br/support/model/UN55M75HAGXZD/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Consumo de energia em **operação normal: 130 W** para o UN55M75HAG — o mesmo valor que a página do produto chama de máximo. Sem consumo em espera, kWh por mês ou classe do Inmetro.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "amazon-B0H7Z2YW38",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0H7Z2YW38",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma o modelo vendido e a posição na lista de TVs mais vendidas em 01/12/2026. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-01"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/samsung-m75h-55.webp",
+      "alt": "Smart TV Samsung Mini LED M75H de 55 polegadas, vista de frente",
+      "credito": "Imagem: Samsung",
+      "origem": "https://www.samsung.com/br/tvs/mini-led-tv/m75h-55-inch-4k-smart-tv-un55m75hagxzd/"
+    }
+  },
+  {
+    "slug": "lg-nu850-55",
+    "nome": "LG NANO UHD NU850 55\"",
+    "marca": "LG",
+    "modelo": "55NU850BPSA",
+    "categoria": "tvs",
+    "resumo": "Ficha longa, com portas, peso e medidas, e sem o consumo em operação: a seção de alimentação traz só a tensão e o consumo em espera.",
+    "atualizadoEm": "2026-12-01",
+    "specs": {
+      "telaPol": 55,
+      "resolucao": "3840 × 2160 (4K)",
+      "painel": "LED de iluminação direta",
+      "taxaHz": 60,
+      "hdr": "HDR10 e HLG",
+      "sistema": "webOS 26",
+      "hdmi": 3,
+      "usb": 1,
+      "wifi": "Wi-Fi 5",
+      "bluetooth": "5.3",
+      "audioW": 20,
+      "consumoW": null,
+      "consumoStandby": "Abaixo de 0,5 W",
+      "tensao": "100–240 V",
+      "vesa": "300 × 200",
+      "pesoKg": 9.5,
+      "dimensoesMm": "1228 × 715 × 70,8 (L × A × P)",
+      "garantiaMeses": 12
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0H5FY21W9"
+    },
+    "fontes": [
+      {
+        "id": "lg-nu850-55-oficial",
+        "titulo": "LG NU850 55\" (55NU850BPSA) — página oficial da LG",
+        "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/55nu850bpsa/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "4K 3840 × 2160, tipo de painel \"4K UHD\" com iluminação \"Direto\", 60 Hz nativos, HDR10 e HLG, webOS 26, 3 HDMI com eARC, 1 USB 2.0, Wi-Fi 5, Bluetooth 5.3, saída de áudio de 20 W em 2.0 canais, 100 a 240 V, **consumo em espera abaixo de 0,5 W**, VESA 300 × 200, 9,5 kg sem base e 9,6 kg com base, 1228 × 715 × 70,8 mm. **A seção de alimentação não publica consumo em operação, kWh por mês nem classe do Inmetro.**",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "lg-nu850-55-manual",
+        "titulo": "Manual do usuário (MFL05814122), suporte da LG",
+        "url": "https://www.lg.com/br/suporte/suporte-ao-producto/cs-55NU850BPSA.BWZ/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Garantia de 1 ano, incluída a garantia legal de 90 dias. Sobre o consumo, o manual manda consultar a etiqueta fixada no produto.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "amazon-B0H5FY21W9",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0H5FY21W9",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma o modelo vendido e a posição na lista de TVs mais vendidas em 01/12/2026. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-01"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/lg-nu850-55.webp",
+      "alt": "Smart TV LG NANO UHD NU850 de 55 polegadas, vista de frente",
+      "credito": "Imagem: LG",
+      "origem": "https://www.lg.com/br/tvs-e-soundbars/nanocell/55nu850bpsa/"
+    }
+  },
+  {
+    "slug": "lg-qned70-65",
+    "nome": "LG QNED70 Mini LED 65\"",
+    "marca": "LG",
+    "modelo": "65QNED70BSA",
+    "categoria": "tvs",
+    "resumo": "Mini LED de 60 Hz nativos, com a mesma lacuna da outra LG: a ficha dá o consumo em espera e não o consumo ligada.",
+    "atualizadoEm": "2026-12-01",
+    "specs": {
+      "telaPol": 65,
+      "resolucao": "3840 × 2160 (4K)",
+      "painel": "Mini LED (QNED)",
+      "taxaHz": 60,
+      "hdr": "HDR10 e HLG",
+      "sistema": "webOS 26",
+      "hdmi": 3,
+      "usb": 1,
+      "wifi": "Wi-Fi 5",
+      "bluetooth": "5.3",
+      "audioW": 20,
+      "consumoW": null,
+      "consumoStandby": "Abaixo de 0,5 W",
+      "tensao": "100–240 V",
+      "vesa": "300 × 200",
+      "pesoKg": 13.9,
+      "dimensoesMm": "1447 × 838 × 70,8 (L × A × P)",
+      "garantiaMeses": 12
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0H4HHB3HY"
+    },
+    "fontes": [
+      {
+        "id": "lg-qned70-65-oficial",
+        "titulo": "LG QNED70 65\" (65QNED70BSA) — página oficial da LG",
+        "url": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned70bsa/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "4K 3840 × 2160, painel \"4K QNED MiniLED\" com iluminação Mini LED, 60 Hz nativos, HDR10 e HLG, webOS 26, 3 HDMI com eARC, 1 USB 2.0, Wi-Fi 5, Bluetooth 5.3, 20 W em 2.0 canais, 100 a 240 V, **consumo em espera abaixo de 0,5 W**, VESA 300 × 200, 13,9 kg sem base e 14,1 kg com base, 1447 × 838 × 70,8 mm. **Não publica consumo em operação, kWh por mês nem classe do Inmetro.**",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "lg-qned70-65-manual",
+        "titulo": "Manual do usuário (MFL05814122), suporte da LG",
+        "url": "https://www.lg.com/br/suporte/suporte-ao-producto/cs-65QNED70BSA.BWZ/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Garantia de 1 ano, incluída a garantia legal de 90 dias. Sobre o consumo, o manual manda consultar a etiqueta fixada no produto.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "amazon-B0H4HHB3HY",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0H4HHB3HY",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma o modelo vendido e a posição na lista de TVs mais vendidas em 01/12/2026. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-01"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/lg-qned70-65.webp",
+      "alt": "Smart TV LG QNED70 Mini LED de 65 polegadas, vista de frente",
+      "credito": "Imagem: LG",
+      "origem": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned70bsa/"
+    }
+  },
+  {
+    "slug": "tcl-43s5k",
+    "nome": "TCL S5K QLED 43\"",
+    "marca": "TCL",
+    "modelo": "43S5K",
+    "categoria": "tvs",
+    "resumo": "Full HD com painel QLED. O manual tem uma linha chamada Consumo, e ela manda verificar a etiqueta na tampa traseira.",
+    "atualizadoEm": "2026-12-01",
+    "specs": {
+      "telaPol": 43,
+      "resolucao": "1920 × 1080 (Full HD)",
+      "painel": "QLED",
+      "taxaHz": 60,
+      "hdr": "HDR10 e HLG",
+      "sistema": "Google TV",
+      "hdmi": 2,
+      "usb": 1,
+      "wifi": "Sim, sem padrão declarado",
+      "bluetooth": "5.0",
+      "audioW": 20,
+      "consumoW": null,
+      "consumoStandby": "Menor que 0,5 W",
+      "tensao": "127–220 V",
+      "vesa": "100 × 100",
+      "pesoKg": null,
+      "dimensoesMm": "955 × 555 × 80 (L × A × P)",
+      "garantiaMeses": 12
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0FTGK5XK2"
+    },
+    "fontes": [
+      {
+        "id": "tcl-43s5k-oficial",
+        "titulo": "TCL S5K (43S5K) — página oficial da TCL",
+        "url": "https://www.tcl.com/br/pt/tvs/s5k",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Seletor de tamanho em 43 polegadas: resolução do painel 1920 × 1080, tipo de tecnologia QLED, 60 Hz, HDR10 e HLG (HDR10+ e Dolby Vision: não), Google TV, Wi-Fi e Bluetooth 5.0, áudio de 20 W em 2 canais, VESA 100 × 100 e 955 × 555 × 80 mm sem pedestal. **A página dá peso líquido de 5,2 kg sem dizer se é com a base**, e por isso o peso sem base ficou vazio. Não traz a quantidade de portas.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "tcl-43s5k-manual",
+        "titulo": "Manual da TV S5K (32S5K, 40S5K e 43S5K), versão 01, TCL Semp",
+        "url": "https://blobmarketingsemp.blob.core.windows.net/website/manuais/MANUAL_TCL_S5K_V01_WEB.pdf",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Entradas HDMI 1 e HDMI 2 (ARC) e uma USB 2.0, numa lista da série que avisa que alguns modelos podem não ter todas as portas; tensão de 127 a 220 V automática; **consumo em espera menor que 0,5 W**; 5,3 kg com pedestal; garantia de 365 dias, incluídos os 90 da garantia legal. **Na linha Consumo, o manual escreve \"verificar etiqueta na tampa traseira do televisor\".**",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "amazon-B0FTGK5XK2",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0FTGK5XK2",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma o modelo vendido e a posição na lista de TVs mais vendidas em 01/12/2026. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-01"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/tcl-43s5k.webp",
+      "alt": "Smart TV TCL S5K QLED de 43 polegadas, vista de frente",
+      "credito": "Imagem: TCL",
+      "origem": "https://www.tcl.com/br/pt/tvs/s5k"
+    }
+  },
+  {
+    "slug": "tcl-32s5k",
+    "nome": "TCL S5K QLED 32\"",
+    "marca": "TCL",
+    "modelo": "32S5K",
+    "categoria": "tvs",
+    "resumo": "Full HD com painel QLED. O manual tem uma linha chamada Consumo, e ela manda verificar a etiqueta na tampa traseira.",
+    "atualizadoEm": "2026-12-01",
+    "specs": {
+      "telaPol": 32,
+      "resolucao": "1920 × 1080 (Full HD)",
+      "painel": "QLED",
+      "taxaHz": 60,
+      "hdr": "HDR10 e HLG",
+      "sistema": "Google TV",
+      "hdmi": 2,
+      "usb": 1,
+      "wifi": "Sim, sem padrão declarado",
+      "bluetooth": "5.0",
+      "audioW": 16,
+      "consumoW": null,
+      "consumoStandby": "Menor que 0,5 W",
+      "tensao": "127–220 V",
+      "vesa": "100 × 100",
+      "pesoKg": null,
+      "dimensoesMm": "716 × 423 × 76 (L × A × P)",
+      "garantiaMeses": 12
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0FTGL2XBC"
+    },
+    "fontes": [
+      {
+        "id": "tcl-32s5k-oficial",
+        "titulo": "TCL S5K (32S5K) — página oficial da TCL",
+        "url": "https://www.tcl.com/br/pt/tvs/s5k",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Seletor de tamanho em 32 polegadas: resolução do painel 1920 × 1080, tipo de tecnologia QLED, 60 Hz, HDR10 e HLG (HDR10+ e Dolby Vision: não), Google TV, Wi-Fi e Bluetooth 5.0, áudio de 16 W em 2 canais, VESA 100 × 100 e 716 × 423 × 76 mm sem pedestal. **A página dá peso líquido de 3,4 kg sem dizer se é com a base**, e por isso o peso sem base ficou vazio. Não traz a quantidade de portas.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "tcl-32s5k-manual",
+        "titulo": "Manual da TV S5K (32S5K, 40S5K e 43S5K), versão 01, TCL Semp",
+        "url": "https://blobmarketingsemp.blob.core.windows.net/website/manuais/MANUAL_TCL_S5K_V01_WEB.pdf",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Entradas HDMI 1 e HDMI 2 (ARC) e uma USB 2.0, numa lista da série que avisa que alguns modelos podem não ter todas as portas; tensão de 127 a 220 V automática; **consumo em espera menor que 0,5 W**; 3,3 kg com pedestal; garantia de 365 dias, incluídos os 90 da garantia legal. **Na linha Consumo, o manual escreve \"verificar etiqueta na tampa traseira do televisor\".**",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "amazon-B0FTGL2XBC",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0FTGL2XBC",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma o modelo vendido e a posição na lista de TVs mais vendidas em 01/12/2026. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-01"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/tcl-32s5k.webp",
+      "alt": "Smart TV TCL S5K QLED de 32 polegadas, vista de frente",
+      "credito": "Imagem: TCL",
+      "origem": "https://www.tcl.com/br/pt/tvs/s5k"
+    }
+  },
+  {
+    "slug": "philco-p32crb",
+    "nome": "Philco Roku TV P32CRB 32\"",
+    "marca": "Philco",
+    "modelo": "P32CRB",
+    "categoria": "tvs",
+    "resumo": "A única das oito com um número de energia na página do produto: 28,4 W, num campo chamado só \"Potência\". Não publica peso, medidas nem VESA.",
+    "atualizadoEm": "2026-12-01",
+    "specs": {
+      "telaPol": 32,
+      "resolucao": "HD, sem os pixels declarados",
+      "painel": "DLED",
+      "taxaHz": 60,
+      "hdr": "HDR10",
+      "sistema": "Roku TV",
+      "hdmi": 2,
+      "usb": 1,
+      "wifi": "Dual band",
+      "bluetooth": "Não tem",
+      "audioW": 20,
+      "consumoW": 28.4,
+      "consumoStandby": null,
+      "tensao": "Bivolt",
+      "vesa": null,
+      "pesoKg": null,
+      "dimensoesMm": null,
+      "garantiaMeses": 12
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0GH34KFLR"
+    },
+    "fontes": [
+      {
+        "id": "philco-p32crb-oficial",
+        "titulo": "Philco P32CRB — página oficial da Philco",
+        "url": "https://www.philco.com.br/smart-tv-32-philco-roku-tv-dolby-audio-hdr10-p32crb/p",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Tela de 32 polegadas, resolução \"HD TV\" sem os pixels, painel DLED, 60 Hz, HDR10 (Dolby Vision: não), Roku TV, 2 HDMI, 1 USB, Wi-Fi dual band, sem Bluetooth, 2 × 10 W RMS, bivolt e garantia de 360 dias, que a ficha do site registra como 12 meses. **\"Potência (W)\": 28,4 W**, sem dizer se é consumo típico ou máximo. Há ainda um campo \"Consumo médio (kW/h)\" com 3,59, numa unidade que não existe e sem dizer se é por mês; não entrou na ficha. Peso, medidas e VESA não são publicados.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "amazon-B0GH34KFLR",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0GH34KFLR",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma o modelo vendido e a posição na lista de TVs mais vendidas em 01/12/2026. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-01"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/philco-p32crb.webp",
+      "alt": "Smart TV Philco Roku TV P32CRB de 32 polegadas, vista de frente",
+      "credito": "Imagem: Philco",
+      "origem": "https://www.philco.com.br/smart-tv-32-philco-roku-tv-dolby-audio-hdr10-p32crb/p"
+    }
+  }
+]

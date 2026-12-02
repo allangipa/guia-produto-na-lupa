@@ -2808,6 +2808,20 @@
     ],
     "original": 450
   },
+  "/produtos/lg-nu850-55.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1200
+  },
+  "/produtos/lg-qned70-65.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1200
+  },
   "/produtos/logitech-g203.webp": {
     "larguras": [
       240,
@@ -3969,6 +3983,13 @@
     ],
     "original": 1200
   },
+  "/produtos/philco-p32crb.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1200
+  },
   "/produtos/philco-paf15c.webp": {
     "larguras": [
       240,
@@ -4857,6 +4878,20 @@
     ],
     "original": 1000
   },
+  "/produtos/samsung-h5000f-32.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 650
+  },
+  "/produtos/samsung-m75h-55.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 650
+  },
   "/produtos/samsung-odyssey-g5-27.webp": {
     "larguras": [
       240,
@@ -4926,6 +4961,13 @@
       480
     ],
     "original": 1000
+  },
+  "/produtos/samsung-u8000h-65.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 650
   },
   "/produtos/sandisk-cruzer-blade-64gb.webp": {
     "larguras": [
@@ -5101,6 +5143,20 @@
       480
     ],
     "original": 1000
+  },
+  "/produtos/tcl-32s5k.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1200
+  },
+  "/produtos/tcl-43s5k.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1200
   },
   "/produtos/tcl-tab-11-fe.webp": {
     "larguras": [

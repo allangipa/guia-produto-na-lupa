@@ -38,9 +38,9 @@ export const departamentos: Departamento[] = [
   },
   {
     slug: "audio",
-    nome: "Áudio",
-    descricao: "Fones, caixas de som e microfones.",
-    categorias: ["audio"],
+    nome: "Áudio e TV",
+    descricao: "Fones, caixas de som, microfones e televisores.",
+    categorias: ["audio", "tvs"],
   },
   {
     slug: "casa-e-redes",

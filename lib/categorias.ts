@@ -103,6 +103,17 @@ export const categorias: Categoria[] = [
     dorPrincipal: "\"600 VA\" são quantos watts — e o meu computador pode ligar nele?",
   },
   {
+    slug: "tvs",
+    nome: "TVs",
+    descricao:
+      "Smart TVs, com o consumo em operação ao lado da polegada — quando o fabricante publica o número fora da etiqueta colada atrás do aparelho.",
+    descricaoSeo:
+      "Smart TVs comparadas pela ficha oficial: tela, painel, taxa nativa, entradas e o consumo em watts, que metade das marcas não publica na página.",
+    dorPrincipal: "Quanto a TV consome ligada? Quatro fichas em oito respondem, e nenhuma na página do produto.",
+    porQueParou:
+      "Abriu com oito das dez TVs mais vendidas da Amazon em 01/12/2026. Ficaram de fora a AOC 32S5155, que não tem ficha técnica no site da AOC — só um cartão com seis palavras —, e a LG 55UN85C, que a LG cataloga como TV de hotel e cuja lista de especificações está vazia. Samsung, LG, TCL e Philco entraram.",
+  },
+  {
     slug: "smartwatches",
     nome: "Smartwatches",
     descricao:
@@ -375,6 +386,7 @@ export const ORDEM_NA_HOME: string[] = [
   "espremedores",
   "lavaloucas",
   "smartwatches",
+  "tvs",
   "cooktops",
   "furadeiras",
   "purificadores",

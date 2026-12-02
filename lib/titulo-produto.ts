@@ -37,6 +37,7 @@ const TERMOS: Record<string, string[]> = {
   microondas: ["litros", "potência", "grill"],
   mixers: ["potência", "velocidades", "copo"],
   monitores: ["Hz", "resposta", "painel"],
+  tvs: ["tela", "resolução", "consumo"],
   nobreaks: ["potência", "autonomia", "PFC"],
   perifericos: ["conexão", "garantia"],
   processadores: ["potência", "jarra", "peças"],

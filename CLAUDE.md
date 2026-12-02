@@ -360,6 +360,19 @@ Console: quase toda busca que traz o site é "modelo + ficha técnica"):
   ferramentas do simulador, `WebPage` (WebApplication exige nota agregada). O
   Product da ficha volta quando houver preço da API com horário da consulta.
 - Divulgação de afiliado acima da dobra em toda página de conteúdo.
+- **TVs abriu em 01/12/2026, com 8 fichas de quatro marcas.** Samsung 3, LG 2,
+  TCL 2, Philco 1 — oito das dez mais vendidas da Amazon naquele dia. Abriu a
+  pedido do Allan, para o simulador de backup ter o consumo declarado de TV.
+  **O achado é o consumo em operação: 4 de 8 publicam, e nenhuma na página do
+  produto como tal.** As três Samsung o trazem no guia do usuário em PDF
+  (175, 60 e 130 W), e duas delas chamam o mesmo valor de "máximo" na página
+  e de "operação normal" no guia; a Philco publica 28,4 W num campo chamado
+  só "Potência". LG e TCL mandam olhar a etiqueta na traseira e publicam só
+  o consumo em espera. kWh/mês e classe do Inmetro: zero de oito. Ficaram de
+  fora a AOC 32S5155 (o site da AOC não tem ficha técnica) e a LG 55UN85C
+  (TV de hotel, especificações vazias). As oito declaram 60 Hz nativos. Só
+  link da Amazon por enquanto; os do Mercado Livre são gerados pela barra de
+  afiliados. Departamento "Áudio" virou "Áudio e TV".
 - **Simulador sem produto, desde 01/12/2026.** Dois projetos do /simulador
   não indicam modelo, porque a base não tem ficha: o backup residencial
   (bateria, inversor híbrido e placas; todo número é digitado pelo leitor,

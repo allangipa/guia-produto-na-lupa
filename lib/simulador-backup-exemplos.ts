@@ -11,8 +11,9 @@ import { RESPOSTAS_BACKUP, montarProjetoBackup, contaDoBackup, energiaNominalWh,
  * potência, o monitor, o gravador, as câmeras e o HD pelo consumo em watts.
  * "Pequena", "média" e "grande" são o tamanho da lista, e o texto diz isso.
  *
- * O que fica de fora por falta de número: iluminação, roteador e TV (nenhuma
- * ficha do site declara consumo deles), a potência do compressor ligado e a
+ * O que fica de fora por falta de número: iluminação e roteador (nenhuma
+ * ficha do site declara consumo deles; a TV entrou em 01/12/2026, com a
+ * categoria de TVs), a potência do compressor ligado e a
  * partida da geladeira. As linhas vão em branco para o leitor digitar.
  *
  * Se uma ficha sair da base ou perder o campo, o build para.
@@ -26,25 +27,24 @@ import { RESPOSTAS_BACKUP, montarProjetoBackup, contaDoBackup, energiaNominalWh,
  */
 type Peca = { slug: string; papel: string; qtd: number; usoPct?: number };
 
-const EXEMPLOS: { id: string; titulo: string; descricao: string; tvs: number; pecas: Peca[] }[] = [
+const EXEMPLOS: { id: string; titulo: string; descricao: string; pecas: Peca[] }[] = [
   {
     id: "pequena",
     titulo: "Casa pequena",
-    descricao: "Uma geladeira de uma porta, um purificador, uma cafeteira, um ventilador de torre e um monitor, mais uma TV para você preencher.",
-    tvs: 1,
+    descricao: "Uma geladeira de uma porta, um purificador, uma cafeteira, um ventilador de torre, um monitor e uma TV de 32 polegadas.",
     pecas: [
       { slug: "electrolux-re31", papel: "Geladeira", qtd: 1 },
       { slug: "midea-slimpure-comp", papel: "Purificador", qtd: 1 },
       { slug: "oster-ocaf300", papel: "Cafeteira", qtd: 1, usoPct: 1 },
       { slug: "mondial-vtr-01-b", papel: "Ventilador", qtd: 1 },
       { slug: "lg-24ms500", papel: "Monitor", qtd: 1 },
+      { slug: "philco-p32crb", papel: "TV", qtd: 1 },
     ],
   },
   {
     id: "media",
     titulo: "Casa média",
-    descricao: "Geladeira duplex, purificador, cafeteira, air fryer, dois ventiladores de coluna, um monitor e quatro câmeras com gravador e HD, mais duas TVs para você preencher.",
-    tvs: 2,
+    descricao: "Geladeira duplex, purificador, cafeteira, air fryer, dois ventiladores de coluna, um monitor, duas TVs (32 e 55 polegadas) e quatro câmeras com gravador e HD.",
     pecas: [
       { slug: "consul-crm44mb", papel: "Geladeira", qtd: 1 },
       { slug: "midea-slimpure", papel: "Purificador", qtd: 1 },
@@ -52,6 +52,8 @@ const EXEMPLOS: { id: string; titulo: string; descricao: string; tvs: number; pe
       { slug: "philco-paf40a", papel: "Air fryer", qtd: 1, usoPct: 2 },
       { slug: "mallory-eolo", papel: "Ventilador", qtd: 2 },
       { slug: "lg-27ms500", papel: "Monitor", qtd: 1 },
+      { slug: "samsung-m75h-55", papel: "TV", qtd: 1 },
+      { slug: "samsung-h5000f-32", papel: "TV", qtd: 1 },
       { slug: "intelbras-mhdx-1004-c", papel: "Gravador", qtd: 1 },
       { slug: "wd-purple-1tb", papel: "HD do gravador", qtd: 1 },
       { slug: "intelbras-vhl-1220-b-g8", papel: "Câmera", qtd: 4 },
@@ -60,8 +62,7 @@ const EXEMPLOS: { id: string; titulo: string; descricao: string; tvs: number; pe
   {
     id: "grande",
     titulo: "Casa grande",
-    descricao: "Geladeira French Door, purificador, cafeteira, air fryer, três ventiladores de coluna, dois monitores e oito câmeras com gravador e HD, mais três TVs para você preencher.",
-    tvs: 3,
+    descricao: "Geladeira French Door, purificador, cafeteira, air fryer, três ventiladores de coluna, dois monitores, três TVs (65, 55 e 32 polegadas) e oito câmeras com gravador e HD.",
     pecas: [
       { slug: "brastemp-bro85mk", papel: "Geladeira", qtd: 1 },
       { slug: "ibbl-e-due", papel: "Purificador", qtd: 1 },
@@ -69,6 +70,9 @@ const EXEMPLOS: { id: string; titulo: string; descricao: string; tvs: number; pe
       { slug: "philips-walita-na341", papel: "Air fryer", qtd: 1, usoPct: 2 },
       { slug: "arno-x-treme-7", papel: "Ventilador", qtd: 3 },
       { slug: "aoc-u27b3a", papel: "Monitor", qtd: 2 },
+      { slug: "samsung-u8000h-65", papel: "TV", qtd: 1 },
+      { slug: "samsung-m75h-55", papel: "TV", qtd: 1 },
+      { slug: "philco-p32crb", papel: "TV", qtd: 1 },
       { slug: "intelbras-mhdx-1008-c", papel: "Gravador", qtd: 1 },
       { slug: "wd-purple-2tb", papel: "HD do gravador", qtd: 1 },
       { slug: "intelbras-vhl-1220-b-g8", papel: "Câmera", qtd: 8 },
@@ -80,7 +84,7 @@ const EXEMPLOS: { id: string; titulo: string; descricao: string; tvs: number; pe
 const KWH_MES_PARA_W = 0.72;
 
 export const NOTA_DOS_EXEMPLOS =
-  "A geladeira e o purificador entram pela média do consumo mensal declarado (kWh por mês ÷ 0,72). A ficha não publica a potência do compressor ligado nem a partida dele, e o inversor precisa dos dois: confira na etiqueta. O ventilador entra na potência máxima declarada. Cafeteira e air fryer entram na potência declarada e num tempo de uso que é hipótese do exemplo (1% do dia são cerca de 15 minutos; 2%, cerca de 30): ajuste, ou tire da lista o que não vai ligar na queda de luz. TV, iluminação e roteador não têm consumo em ficha no site, e as linhas ficam em branco para você digitar. O micro-ondas ficou de fora: as fichas não dizem se a potência declarada é a da tomada ou a que chega ao alimento.";
+  "A geladeira e o purificador entram pela média do consumo mensal declarado (kWh por mês ÷ 0,72). A ficha não publica a potência do compressor ligado nem a partida dele, e o inversor precisa dos dois: confira na etiqueta. O ventilador entra na potência máxima declarada. Cafeteira e air fryer entram na potência declarada e num tempo de uso que é hipótese do exemplo (1% do dia são cerca de 15 minutos; 2%, cerca de 30): ajuste, ou tire da lista o que não vai ligar na queda de luz. A TV entra no consumo em operação que o fabricante declara, e só há quatro fichas de TV com esse número: três Samsung e uma Philco. Iluminação e roteador não têm consumo em ficha no site, e as linhas ficam em branco para você digitar. O micro-ondas ficou de fora: as fichas não dizem se a potência declarada é a da tomada ou a que chega ao alimento.";
 
 const n = (v: number, casas = 1) => v.toLocaleString("pt-BR", { maximumFractionDigits: casas });
 
@@ -120,8 +124,7 @@ function linha(p: Peca): LinhaExemplo {
   return { slug: p.slug, nome, papel: p.papel, qtd: p.qtd, declarado, watts: Math.round(watts * 10) / 10, usoPct: p.usoPct ?? 100, hipotese: p.usoPct != null };
 }
 
-const emBranco = (tvs: number): Carga[] => [
-  { nome: "TV", qtd: tvs, potenciaW: 0, usoPct: 100, picoMult: 1 },
+const emBranco = (): Carga[] => [
   { nome: "Iluminação", qtd: 1, potenciaW: 0, usoPct: 100, picoMult: 1 },
   { nome: "Roteador e modem", qtd: 1, potenciaW: 0, usoPct: 100, picoMult: 1 },
   { nome: "Outro aparelho", qtd: 0, potenciaW: 0, usoPct: 100, picoMult: 1 },
@@ -132,7 +135,7 @@ export function exemplosDeBackup(): ExemploBackup[] {
     const linhas = e.pecas.map(linha);
     const cargas: Carga[] = [
       ...linhas.map((l) => ({ nome: `${l.papel} ${l.nome}`, slug: l.slug, qtd: l.qtd, potenciaW: l.watts, usoPct: l.usoPct, picoMult: 1 })),
-      ...emBranco(e.tvs),
+      ...emBranco(),
     ];
     const r = { ...RESPOSTAS_BACKUP, cargas };
     montarProjetoBackup(r); // se o motor quebrar com o exemplo, quebra no build
