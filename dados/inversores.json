@@ -104,7 +104,8 @@
     },
     "naoSeAplica": [],
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0HDDMX3XK"
+      "amazon": "https://www.amazon.com.br/dp/B0HDDMX3XK",
+      "mercadolivre": "https://meli.la/133tFZC"
     },
     "fontes": [
       {

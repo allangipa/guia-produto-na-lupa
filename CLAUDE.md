@@ -415,9 +415,16 @@ Console: quase toda busca que traz o site é "modelo + ficha técnica"):
   só "Potência". LG e TCL mandam olhar a etiqueta na traseira e publicam só
   o consumo em espera. kWh/mês e classe do Inmetro: zero de oito. Ficaram de
   fora a AOC 32S5155 (o site da AOC não tem ficha técnica) e a LG 55UN85C
-  (TV de hotel, especificações vazias). As oito declaram 60 Hz nativos. Só
-  link da Amazon por enquanto; os do Mercado Livre são gerados pela barra de
-  afiliados. Departamento "Áudio" virou "Áudio e TV".
+  (TV de hotel, especificações vazias). As oito declaram 60 Hz nativos.
+  Departamento "Áudio" virou "Áudio e TV". **Mercado Livre nas três
+  categorias de 01/12, desde 02/12/2026: 11 de 20 fichas.** Sete TVs (falta a
+  Samsung H5000F de 32", que a busca não devolveu), Intelbras EB 1260,
+  SecPower R19, Freedom DF4100 e Anenji. Sem link: Freedom DF3000, DF2500 e
+  DF2000 (a busca cai em bateria automotiva), Anern, os dois PowMr e o Victron
+  24/3000 de 120 V (só há o 24/5000). O Deye foi descartado: o anúncio é da
+  revisão AM1, com 3.600 W no campo de potência, e a ficha é da AM2. No
+  catálogo da Intelbras o campo de modelo diz "EB1236" num anúncio de EB1260;
+  o link usado é o de outro anúncio, com "EB 1260" no campo.
 - **Simulador sem produto, desde 01/12/2026.** Dois projetos do /simulador
   não indicam modelo, porque a base não tem ficha: o backup residencial
   (bateria, inversor híbrido e placas; todo número é digitado pelo leitor,

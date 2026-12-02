@@ -32,7 +32,8 @@
       "capacidadeNominalAh"
     ],
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B07C84Y6CK"
+      "amazon": "https://www.amazon.com.br/dp/B07C84Y6CK",
+      "mercadolivre": "https://meli.la/2HuqAhc"
     },
     "fontes": [
       {
@@ -272,7 +273,8 @@
       "capacidadeNominalAh"
     ],
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0BFFZ4TPQ"
+      "amazon": "https://www.amazon.com.br/dp/B0BFFZ4TPQ",
+      "mercadolivre": "https://meli.la/1HabKRq"
     },
     "fontes": [
       {
@@ -341,7 +343,8 @@
       "tensaoFlutuacao"
     ],
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0GMK27YKP"
+      "amazon": "https://www.amazon.com.br/dp/B0GMK27YKP",
+      "mercadolivre": "https://meli.la/2Ezq8gD"
     },
     "fontes": [
       {
