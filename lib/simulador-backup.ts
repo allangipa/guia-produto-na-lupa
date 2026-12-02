@@ -26,6 +26,8 @@ import type { Item } from "./simulador-lista";
 
 export type Carga = {
   nome: string;
+  /** Ficha do site de onde o número veio, nos projetos de exemplo. */
+  slug?: string;
   qtd: number;
   /** Potência com o aparelho ligado. */
   potenciaW: number;
@@ -140,7 +142,7 @@ export function montarProjetoBackup(r: RespostasBackup): ProjetoBackup {
 
   const motivos = [
     `Os aparelhos somam ${n(c.simultaneaW)} W com tudo ligado e ${n(c.mediaW)} W na média, contando o tempo em que cada um funciona: ${usadas
-      .map((x) => `${x.qtd > 1 ? `${n(x.qtd)} × ` : ""}${x.nome.toLowerCase()} de ${n(x.potenciaW)} W${x.usoPct < 100 ? ` em ${n(x.usoPct)}% do tempo` : ""}`)
+      .map((x) => `${x.qtd > 1 ? `${n(x.qtd)} × ` : ""}${x.slug ? x.nome : x.nome.toLowerCase()} de ${n(x.potenciaW, 1)} W${x.usoPct < 100 ? ` em ${n(x.usoPct)}% do tempo` : ""}`)
       .join(", ")}.`,
     `Para ${n(r.horas)} ${r.horas === 1 ? "hora" : "horas"} sem rede, a carga média${r.consumoInversorW > 0 ? `, mais os ${n(r.consumoInversorW)} W do próprio inversor,` : ""} consome ${n(util)} Wh.`,
   ];

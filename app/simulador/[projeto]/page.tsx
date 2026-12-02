@@ -18,6 +18,7 @@ import { SimuladorAirfryer } from "@/components/simulador-airfryer";
 import { SimuladorRefil } from "@/components/simulador-refil";
 import { SimuladorCooktop } from "@/components/simulador-cooktop";
 import { SimuladorBackup } from "@/components/simulador-backup";
+import { NOTA_DOS_EXEMPLOS, exemplosDeBackup } from "@/lib/simulador-backup-exemplos";
 
 type Params = { params: Promise<{ projeto: string }> };
 
@@ -84,7 +85,13 @@ function Ferramenta({ foco, base }: { foco: Foco; base: Record<string, Produto> 
     case "cooktop":
       return <SimuladorCooktop base={base} />;
     case "backup":
-      return <SimuladorBackup base={base} />;
+      return (
+        <SimuladorBackup
+          base={base}
+          nota={NOTA_DOS_EXEMPLOS}
+          exemplos={exemplosDeBackup().map(({ id, titulo, descricao, cargas }) => ({ id, titulo, descricao, cargas }))}
+        />
+      );
   }
 }
 

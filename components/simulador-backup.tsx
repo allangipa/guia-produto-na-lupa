@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
 import type { Produto } from "@/lib/specs";
 import {
   GRUPOS_BACKUP,
@@ -20,8 +21,21 @@ import { ListaDeCompras } from "@/components/simulador-lista";
  * número é digitado pela pessoa — o site não tem ficha nem valor típico de
  * bateria, inversor ou placa —, e a lista sai só com especificação.
  */
-export function SimuladorBackup({ base }: { base: Record<string, Produto> }) {
+type Exemplo = { id: string; titulo: string; descricao: string; cargas: Carga[] };
+
+export function SimuladorBackup({
+  base,
+  exemplos = [],
+  nota,
+}: {
+  base: Record<string, Produto>;
+  /** Projetos de exemplo montados no build, com fichas do site. */
+  exemplos?: Exemplo[];
+  nota?: string;
+}) {
   const [r, setR] = useState<RespostasBackup>(RESPOSTAS_BACKUP);
+  const [exemplo, setExemplo] = useState("");
+  const escolhido = exemplos.find((e) => e.id === exemplo);
   const [pronto, setPronto] = useState(false);
   const titulo = useRef<HTMLHeadingElement>(null);
   const interagiu = useRef(false);
@@ -55,6 +69,7 @@ export function SimuladorBackup({ base }: { base: Record<string, Produto> }) {
         aoRefazer={() => {
           interagiu.current = true;
           setR(RESPOSTAS_BACKUP);
+          setExemplo("");
           setPronto(false);
         }}
       />
@@ -74,10 +89,41 @@ export function SimuladorBackup({ base }: { base: Record<string, Produto> }) {
         vezes a potência o motor puxa ao ligar; sem motor, fica em 1.
       </p>
 
+      {exemplos.length > 0 && (
+        <div className="mt-5 rounded-lg border border-linha p-4">
+          <Opcoes<string>
+            titulo="Quer começar por um projeto de exemplo?"
+            ajuda="Cada exemplo preenche a lista com aparelhos que têm ficha no site e o consumo que o fabricante declara. Depois é só ajustar."
+            valor={exemplo}
+            opcoes={[{ valor: "", rotulo: "Em branco" }, ...exemplos.map((e) => ({ valor: e.id, rotulo: e.titulo }))]}
+            aoMudar={(v) => {
+              setExemplo(v);
+              const e = exemplos.find((x) => x.id === v);
+              setR((a) => ({ ...a, cargas: e ? e.cargas : RESPOSTAS_BACKUP.cargas }));
+            }}
+          />
+          {escolhido && (
+            <p className="mt-3 max-w-[70ch] text-[0.85rem] text-tinta-suave">
+              {escolhido.descricao} É um exemplo, e não uma medida do consumo de casa nenhuma. {nota}
+            </p>
+          )}
+        </div>
+      )}
+
       <div className="mt-5 space-y-6">
         {r.cargas.map((c, i) => (
           <fieldset key={c.nome} className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            <legend className="mb-2 text-[0.95rem] font-medium">{c.nome}</legend>
+            <legend className="mb-2 text-[0.95rem] font-medium">
+              {c.nome}
+              {c.slug && (
+                <>
+                  {" · "}
+                  <Link href={`/produtos/${c.slug}`} className="font-normal underline underline-offset-4">
+                    ver a ficha
+                  </Link>
+                </>
+              )}
+            </legend>
             <Numero titulo="Quantos" valor={c.qtd} max={50} aoMudar={mudaCarga(i, "qtd")} />
             <Numero titulo="Watts de cada um" valor={c.potenciaW} max={10000} passo={10} unidade="W" aoMudar={mudaCarga(i, "potenciaW")} />
             <Numero titulo="Tempo ligado" valor={c.usoPct} max={100} passo={10} unidade="%" aoMudar={mudaCarga(i, "usoPct")} />

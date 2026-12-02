@@ -4,6 +4,7 @@ import { calcularBtu, RESPOSTAS_AR } from "./simulador-ar";
 import { mesesNaCasa } from "./simulador-refil";
 import { COBERTURA, KIT_VENDIDO } from "./simulador-wifi";
 import { calcularAutonomia } from "./simulador-backup";
+import { NOTA_DOS_EXEMPLOS, exemplosDeBackup } from "./simulador-backup-exemplos";
 
 /**
  * O texto e a tabela de cada página do simulador, desde 29/09/2026. Só roda
@@ -200,6 +201,12 @@ export function tabelasDoFoco(foco: Foco, base: Record<string, Produto>): Tabela
       const horas = (wh: number, w: number) =>
         calcularAutonomia({ energiaKwh: wh / 1000, dod: 100, eficiencia: 100, cargas: [{ nome: "", qtd: 1, potenciaW: w, usoPct: 100, picoMult: 1 }] }).horas!;
       return [
+        ...exemplosDeBackup().map((e) => ({
+          titulo: `${e.titulo}: um projeto de exemplo`,
+          nota: `${e.descricao} Só com esses aparelhos, a carga média é de ${n(e.resultado.mediaW)} W e a bateria para ${n(e.resultado.horas)} horas pede ${n(e.resultado.bateriaWh, 0)} Wh, sem desconto de profundidade de descarga nem de eficiência. É um exemplo montado com fichas do site, e não uma medida do consumo de casa nenhuma. ${NOTA_DOS_EXEMPLOS}`,
+          cabecalho: ["Aparelho", "Quantos", "O que a ficha declara", "Na conta, cada um"],
+          linhas: e.linhas.map((l) => ({ slug: l.slug, celulas: [`${l.papel} ${l.nome}`, String(l.qtd), l.declarado, `${n(l.watts)} W`] })),
+        })),
         {
           titulo: "Horas de autonomia por energia útil e carga média",
           nota: "Horas = energia útil ÷ carga média. Energia útil é a nominal da bateria multiplicada pela profundidade de descarga e pela eficiência do inversor que as fichas declaram; a tabela parte dela já descontada.",

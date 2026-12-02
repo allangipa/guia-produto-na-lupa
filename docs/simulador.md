@@ -320,3 +320,12 @@ não escreve preço e não tem ficha de bateria).
   parágrafo "só recomenda produto com ficha", que ali seriam falsos.
 - Quando entrar ficha de bateria ou inversor, o motor passa a escolher da
   base, como o nobreak faz.
+- **Projetos de exemplo (mesmo dia).** O Allan pediu "projetos sugeridos com
+  exemplos de consumo de residência pequena, média e grande". Não há fonte
+  para o consumo de uma casa típica, então cada exemplo é uma lista de
+  aparelhos com ficha no site e o consumo declarado
+  (`lib/simulador-backup-exemplos.ts`): geladeira por kWh/mês ÷ 0,72,
+  ventilador pela potência, monitor, DVR, HD e câmeras pelo consumo em W.
+  "Pequena", "média" e "grande" são o tamanho da lista, e a página diz que é
+  exemplo, não medida. Iluminação, roteador e TV ficam em branco: nenhuma
+  ficha declara. Slug que sair da base quebra o build.
