@@ -38,6 +38,7 @@ const TERMOS: Record<string, string[]> = {
   mixers: ["potência", "velocidades", "copo"],
   monitores: ["Hz", "resposta", "painel"],
   tvs: ["tela", "resolução", "consumo"],
+  inversores: ["potência", "tensão de saída", "bateria"],
   "baterias-estacionarias": ["capacidade", "tensão", "garantia"],
   nobreaks: ["potência", "autonomia", "PFC"],
   perifericos: ["conexão", "garantia"],

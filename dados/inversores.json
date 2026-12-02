@@ -1,0 +1,389 @@
+[
+  {
+    "slug": "deye-sun-6k-og03lp1",
+    "nome": "Deye SUN-6K-OG03LP1 6 kW",
+    "marca": "Deye",
+    "modelo": "SUN-6K-OG03LP1-EU-AM2",
+    "categoria": "inversores",
+    "resumo": "Off-grid de 6.000 W com dois rastreadores MPPT e IP65. Sai só em 230 V, e o datasheet lido traz a marca d'água de preliminar.",
+    "atualizadoEm": "2026-12-01",
+    "specs": {
+      "tipo": "Off-grid",
+      "potenciaW": 6000,
+      "pico": "2 vezes a nominal, por 10 s",
+      "tensaoSaida": "230 V",
+      "formaOnda": "Senoidal pura",
+      "eficiencia": "97,6% máxima; 96,5% europeia",
+      "consumoSemCargaW": null,
+      "transferencia": "4 ms",
+      "tensaoBateria": "40 a 60 V (faixa; a nominal não é impressa)",
+      "correnteCargaMaxA": 135,
+      "correnteCargaRedeA": null,
+      "baterias": "Chumbo-ácido ou íon-lítio",
+      "semBateria": null,
+      "potenciaFvMaxW": 9600,
+      "tensaoFvMaxV": 500,
+      "faixaMppt": "150 a 425 V, em 2 rastreadores",
+      "correnteCargaSolarA": null,
+      "comunicacao": "Wi-Fi, RS485 e CAN",
+      "paralelo": "Até 16 unidades",
+      "grauProtecao": "IP65",
+      "pesoKg": 8.6,
+      "dimensoesMm": "323 × 424 × 176 (L × A × P)",
+      "garantia": "5 anos no datasheet global, sem menção ao Brasil"
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0HTD43R19"
+    },
+    "fontes": [
+      {
+        "id": "deye-sun-6k-og03lp1-datasheet",
+        "titulo": "Datasheet Deye SUN-3.6/6K-OG03LP1-EU-AM2",
+        "url": "https://deye.com/wp-content/uploads/2026/07/sun-3-6.6k-og03lp1-eu-am2.pdf",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Coluna SUN-6K-OG03LP1-EU-AM2: 6.000 VA/W de saída nominal, pico de 2 vezes a nominal por 10 s, 230 V em L+N+PE, 50/60 Hz, senoidal pura, eficiência máxima de 97,6% e europeia de 96,5%, bateria de 40 a 60 V, chumbo-ácido ou íon-lítio, corrente máxima de carga e descarga de 135 A, entrada de placas de 9.600 W com até 500 V, MPPT de 150 a 425 V em 2 rastreadores, Wi-Fi, RS485 e CAN, IP65, 323 × 424 × 176 mm e 8,6 kg — o mesmo peso para a série inteira, de 3 a 6,6 kW. Garantia padrão de 5 anos, sem menção ao Brasil. **O documento traz a marca d'água \"Preliminary\"**, e a edição mais nova da série não lista o modelo de 6 kW. Não publica consumo sem carga.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "deye-sun-6k-og03lp1-oficial",
+        "titulo": "Deye SUN-3.6/6K-OG03LP1-EU-AM2 — página oficial",
+        "url": "https://deye.com/product/sun-3-6-6k-og03lp1-eu-am2/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Transferência em 4 ms e até 16 unidades em paralelo, nos destaques da página.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "amazon-B0HTD43R19",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0HTD43R19",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 01/12/2026. Nenhum número da ficha saiu daqui. O título do anúncio usa o código \"SG03LP1\", de outra série da Deye; o campo de modelo e a descrição batem com o OG03LP1 off-grid.",
+        "consultadaEm": "2026-12-01"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/deye-sun-6k-og03lp1.webp",
+      "alt": "Inversor off-grid Deye SUN-6K-OG03LP1",
+      "credito": "Imagem: Deye",
+      "origem": "https://deye.com/product/sun-3-6-6k-og03lp1-eu-am2/"
+    }
+  },
+  {
+    "slug": "anenji-anj-5kw-48v",
+    "nome": "Anenji ANJ-5KW-48V-WIFI 5 kW",
+    "marca": "Anenji",
+    "modelo": "ANJ-5KW-48V-WIFI",
+    "categoria": "inversores",
+    "resumo": "5.000 W em 220/230 V com entrada de placas de até 500 V. A página do fabricante e o manual discordam em eficiência, peso e medidas.",
+    "atualizadoEm": "2026-12-01",
+    "specs": {
+      "tipo": "Híbrido on-grid e off-grid, pelo nome do produto",
+      "potenciaW": 5000,
+      "pico": "10.000 VA",
+      "tensaoSaida": "220/230 V",
+      "formaOnda": "Senoidal pura",
+      "eficiencia": "96% de pico, das placas ao inversor",
+      "consumoSemCargaW": null,
+      "transferencia": "10 ms para computador; 20 ms para eletrodomésticos",
+      "tensaoBateria": "48 V",
+      "correnteCargaMaxA": 100,
+      "correnteCargaRedeA": 60,
+      "baterias": "Lítio, com comunicação RS485",
+      "semBateria": null,
+      "potenciaFvMaxW": 5000,
+      "tensaoFvMaxV": 500,
+      "faixaMppt": "60 a 500 V",
+      "correnteCargaSolarA": 100,
+      "comunicacao": "RS485; Wi-Fi no nome",
+      "paralelo": "Não permite",
+      "grauProtecao": null,
+      "pesoKg": 8.5,
+      "dimensoesMm": "312,4 × 350 × 114,5 (P × L × A)",
+      "garantia": null
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0HDDMX3XK"
+    },
+    "fontes": [
+      {
+        "id": "anenji-anj-5kw-48v-oficial",
+        "titulo": "Anenji ANJ-5KW-48V-WIFI — página oficial",
+        "url": "https://anenji.com/products/anenji-5kw-48v-hybrid-solar-inverter-on-grid-off-grid-inverter-with-wifi-100a-mppt-dual-outputs",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Saída principal de 5.000 VA/5.000 W, pico de 10.000 VA, 220/230 V, senoidal pura, eficiência de pico de 96% das placas ao inversor, transferência de 10 ou 20 ms, bateria de 48 V, MPPT com até 5.000 W de placas, 500 V de circuito aberto e faixa de 60 a 500 V, carga solar de até 100 A e pela rede de até 60 A, RS485, sem paralelo, 8,5 kg e 312,4 × 350 × 114,5 mm. A página está marcada como pré-venda. **O manual ligado à mesma página parece dar outros números** — 94% de eficiência e 9,3 kg —, e na ficha ficaram os da página. Sem grau de proteção, consumo sem carga ou garantia.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "amazon-B0HDDMX3XK",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0HDDMX3XK",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 01/12/2026. Nenhum número da ficha saiu daqui. O código do anúncio confere com o da página oficial.",
+        "consultadaEm": "2026-12-01"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/anenji-anj-5kw-48v.webp",
+      "alt": "Inversor solar Anenji ANJ-5KW-48V-WIFI",
+      "credito": "Imagem: Anenji",
+      "origem": "https://anenji.com/products/anenji-5kw-48v-hybrid-solar-inverter-on-grid-off-grid-inverter-with-wifi-100a-mppt-dual-outputs"
+    }
+  },
+  {
+    "slug": "anern-an-sci-es-1500",
+    "nome": "Anern AN-SCI-ES-1500 1,5 kW",
+    "marca": "Anern",
+    "modelo": "AN-SCI-ES-1500",
+    "categoria": "inversores",
+    "resumo": "O menor da base: 1.500 W em 24 V, com saída de 230 V. O datasheet tem um erro na linha da tensão máxima das placas, e o campo ficou vazio.",
+    "atualizadoEm": "2026-12-01",
+    "specs": {
+      "tipo": "Off-grid",
+      "potenciaW": 1500,
+      "pico": "3.000 VA",
+      "tensaoSaida": "230 V",
+      "formaOnda": "Senoidal pura",
+      "eficiencia": "98% das placas ao inversor; 94% da bateria ao inversor",
+      "consumoSemCargaW": null,
+      "transferencia": "10 ms para computador; 20 ms para eletrodomésticos",
+      "tensaoBateria": "24 V",
+      "correnteCargaMaxA": 80,
+      "correnteCargaRedeA": 40,
+      "baterias": null,
+      "semBateria": null,
+      "potenciaFvMaxW": 1080,
+      "tensaoFvMaxV": null,
+      "faixaMppt": "30 a 150 V",
+      "correnteCargaSolarA": 40,
+      "comunicacao": null,
+      "paralelo": null,
+      "grauProtecao": null,
+      "pesoKg": 3.5,
+      "dimensoesMm": "286 × 240 × 91 (P × L × A)",
+      "garantia": null
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0FQTQJGFQ"
+    },
+    "fontes": [
+      {
+        "id": "anern-an-sci-es-1500-datasheet",
+        "titulo": "Datasheet Anern AN-SCI-ES Series",
+        "url": "https://www.anern.com/uploads/file/an-sci-es-series-off-grid-solar-inverter.pdf",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Coluna AN-SCI-ES-1500: 1.500 W/1.500 VA, pico de 3.000 VA, bateria de 24 V, saída de 230 V, senoidal pura, eficiência de pico de 98% das placas ao inversor e 94% da bateria ao inversor, transferência de 10 ou 20 ms, MPPT de 40 A com até 1.080 W de placas e faixa de 30 a 150 V, carga pela rede de até 40 A e total de 80 A, 286 × 240 × 91 mm e 3,5 kg. **Na linha da tensão máxima de circuito aberto das placas, a coluna deste modelo traz \"3400W\"**, e por isso o campo ficou vazio. Sem grau de proteção, temperatura, consumo sem carga, tipos de bateria ou comunicação.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "amazon-B0FQTQJGFQ",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0FQTQJGFQ",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 01/12/2026. Nenhum número da ficha saiu daqui. O anúncio usa o mesmo código e cita 1.000 W num dos campos, contra 1.500 W do datasheet.",
+        "consultadaEm": "2026-12-01"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/anern-an-sci-es-1500.webp",
+      "alt": "Inversor solar off-grid Anern AN-SCI-ES",
+      "credito": "Imagem: Anern",
+      "origem": "https://www.anern.com/products/an-sci-es-series-solar-inverter-an-sci-es1000-an-sci-es1500/"
+    }
+  },
+  {
+    "slug": "powmr-sunsmart-sp5k",
+    "nome": "PowMr POW-SunSmart SP5K 5 kW",
+    "marca": "PowMr",
+    "modelo": "POW-SunSmart SP5K",
+    "categoria": "inversores",
+    "resumo": "5.000 W com saída de 120 V: uma unidade sozinha não entrega 220 V. O manual declara que funciona sem bateria e aceita de 1 a 6 unidades em paralelo.",
+    "atualizadoEm": "2026-12-01",
+    "specs": {
+      "tipo": "Off-grid com carregador solar",
+      "potenciaW": 5000,
+      "pico": "10.000 VA",
+      "tensaoSaida": "120 V (ajustável para 100, 105 ou 110 V)",
+      "formaOnda": "Senoidal pura",
+      "eficiencia": "Acima de 92% no modo inversor",
+      "consumoSemCargaW": null,
+      "transferencia": "10 ms, típico",
+      "tensaoBateria": "48 V",
+      "correnteCargaMaxA": 100,
+      "correnteCargaRedeA": 40,
+      "baterias": "Chumbo-ácido ou lítio",
+      "semBateria": "Sim, pelo manual",
+      "potenciaFvMaxW": 5500,
+      "tensaoFvMaxV": 500,
+      "faixaMppt": "120 a 450 V",
+      "correnteCargaSolarA": 100,
+      "comunicacao": "USB, RS485 e contato seco",
+      "paralelo": "1 a 6 unidades",
+      "grauProtecao": null,
+      "pesoKg": 14,
+      "dimensoesMm": "446,9 × 350 × 133 (C × L × P)",
+      "garantia": null
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0BX67RKMW"
+    },
+    "fontes": [
+      {
+        "id": "powmr-sunsmart-sp5k-manual",
+        "titulo": "Manual do usuário POW-SunSmart SP5K, versão 1.7",
+        "url": "https://cdn.shopify.com/s/files/1/0746/0415/1079/files/POW-SunSmart_SP5K_User_Manual_V1.7.0419.pdf?v=1745050787",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "5.000 W/5.000 VA, pico de 10.000 VA, saída nominal de 120 Vac ajustável para 100, 105 ou 110, 50 ou 60 Hz, senoidal pura, eficiência máxima acima de 92% no modo inversor, transferência típica de 10 ms, bateria de 48 V com partida mínima em 44 V, chumbo-ácido ou lítio, placas de até 5.500 W e 500 V de circuito aberto, MPPT de 120 a 450 V, carga solar de até 100 A e pela rede de 0 a 40 A, USB, RS485 e contato seco, de 1 a 6 unidades em paralelo, uso sem bateria, 446,9 × 350 × 133 mm e 14 kg. **O modelo não tem mais página de produto no site da PowMr**: só o manual, e por isso não há foto oficial. Sem grau de proteção nem consumo sem carga.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "amazon-B0BX67RKMW",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0BX67RKMW",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 01/12/2026. Nenhum número da ficha saiu daqui. O anúncio o chama de \"bifásico\" porque duas unidades em paralelo formam fase dividida.",
+        "consultadaEm": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "slug": "powmr-relab-5ku-split",
+    "nome": "PowMr POW-RELAB 5KU-SPLIT 5 kW",
+    "marca": "PowMr",
+    "modelo": "POW-RELAB 5KU-SPLIT",
+    "categoria": "inversores",
+    "resumo": "O único dos seis que entrega 110 V e 220 V numa unidade só. É de baixa frequência, pesa 27,4 kg, e a entrada da rede é só em 110 V.",
+    "atualizadoEm": "2026-12-01",
+    "specs": {
+      "tipo": "Baixa frequência, com carregador solar",
+      "potenciaW": 5000,
+      "pico": "15.000 W",
+      "tensaoSaida": "110 V e 220 V (fase dividida)",
+      "formaOnda": "Senoidal pura",
+      "eficiencia": "Acima de 98%, no modo inversor",
+      "consumoSemCargaW": null,
+      "transferencia": "Menos de 8 ms",
+      "tensaoBateria": "48 V",
+      "correnteCargaMaxA": null,
+      "correnteCargaRedeA": 50,
+      "baterias": "Chumbo (selada, gel, ventilada e AGM) e lítio",
+      "semBateria": null,
+      "potenciaFvMaxW": 5400,
+      "tensaoFvMaxV": 245,
+      "faixaMppt": "60 a 245 V",
+      "correnteCargaSolarA": 100,
+      "comunicacao": "RS232 ou RS485, com BMS",
+      "paralelo": null,
+      "grauProtecao": null,
+      "pesoKg": 27.4,
+      "dimensoesMm": "545 × 400 × 200 (C × L × A)",
+      "garantia": null
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0FCFFHZRM"
+    },
+    "fontes": [
+      {
+        "id": "powmr-relab-5ku-split-manual",
+        "titulo": "Manual do usuário POW-RELAB SPLIT Series, versão 2.1",
+        "url": "https://cdn.shopify.com/s/files/1/0746/0415/1079/files/POW-RELAB-SPLIT_SERIES_User_Manual_V2.1.0403.pdf?v=1775184478",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Coluna POW-RELAB 5KU-SPLIT: 5.000 W, pico de 15.000 W, bateria de 48 V, saída de 110 Vac entre neutro e cada fase e 220 Vac entre as fases, 50 ou 60 Hz, senoidal pura, eficiência acima de 98% no modo inversor, transferência menor que 8 ms, placas de até 5.400 W e 245 V de circuito aberto, MPPT de 60 a 245 V, carga solar de até 100 A e pela rede de até 50 A, baterias de chumbo e de lítio, RS232 ou RS485 com BMS, 545 × 400 × 200 mm e 27,4 kg. **A entrada de rede é de 110 Vac nominais, de 77 a 132 V**: não aceita rede de 220 V. Sem grau de proteção, consumo sem carga ou potência em VA.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "powmr-relab-5ku-split-oficial",
+        "titulo": "PowMr 5KW 48V split phase — página oficial",
+        "url": "https://powmr.com/products/low-frequency-inverter-5kw-48v-110-240vac-split-phase",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "A página do produto, de onde veio a foto. O título dela fala em 110/240 Vac; o manual, em 110/220.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "amazon-B0FCFFHZRM",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0FCFFHZRM",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 01/12/2026. Nenhum número da ficha saiu daqui. O anúncio cita MPPT de 120 A, 6.400 W de placas e faixa de 60 a 150 V; o manual atual diz 100 A, 5.400 W e 60 a 245 V.",
+        "consultadaEm": "2026-12-01"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/powmr-relab-5ku-split.webp",
+      "alt": "Inversor de baixa frequência PowMr POW-RELAB 5KU-SPLIT",
+      "credito": "Imagem: PowMr",
+      "origem": "https://powmr.com/products/low-frequency-inverter-5kw-48v-110-240vac-split-phase"
+    }
+  },
+  {
+    "slug": "victron-multiplus-ii-24-3000-120v",
+    "nome": "Victron MultiPlus-II 24/3000/70-50 120 V",
+    "marca": "Victron Energy",
+    "modelo": "MultiPlus-II 24/3000/70-50 120V",
+    "categoria": "inversores",
+    "resumo": "Inversor e carregador sem entrada de placas, com 3.000 VA e 2.400 W em 120 V. É a única das seis fichas que publica o consumo sem carga: 13 W.",
+    "atualizadoEm": "2026-12-01",
+    "specs": {
+      "tipo": "Inversor/carregador, sem entrada de placas",
+      "potenciaW": 2400,
+      "pico": "5.500 W",
+      "tensaoSaida": "120 V",
+      "formaOnda": null,
+      "eficiencia": "94% máxima",
+      "consumoSemCargaW": 13,
+      "transferencia": "Menos de 20 ms",
+      "tensaoBateria": "24 V (19 a 33 V)",
+      "correnteCargaMaxA": 70,
+      "correnteCargaRedeA": 70,
+      "baterias": "Lítio com comunicação, pela nota do datasheet",
+      "semBateria": null,
+      "potenciaFvMaxW": null,
+      "tensaoFvMaxV": null,
+      "faixaMppt": null,
+      "correnteCargaSolarA": null,
+      "comunicacao": "VE.Bus",
+      "paralelo": "Até 6 unidades; duas para 240 V em fase dividida",
+      "grauProtecao": "IP22",
+      "pesoKg": 19,
+      "dimensoesMm": "536 × 277 × 147 (A × L × P)",
+      "garantia": null
+    },
+    "naoSeAplica": [
+      "potenciaFvMaxW",
+      "tensaoFvMaxV",
+      "faixaMppt",
+      "correnteCargaSolarA"
+    ],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0BZV81FTL"
+    },
+    "fontes": [
+      {
+        "id": "victron-multiplus-ii-24-3000-120v-datasheet",
+        "titulo": "Datasheet Victron MultiPlus-II Inverter/Charger 120 V",
+        "url": "https://www.victronenergy.com/upload/documents/Datasheet-MultiPlus-II-120V-EN-.pdf",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Coluna 24/3000/70-50: 3.000 VA e 2.400 W contínuos a 25 °C, caindo para 2.200 W a 40 °C e 1.700 W a 65 °C; pico de 5.500 W; entrada de bateria de 19 a 33 V; saída de 120 Vac em 60 Hz; eficiência máxima de 94%; **consumo sem carga de 13 W, de 9 W no modo AES e de 3 W no modo de busca**; carga de bateria de até 70 A; transferência em menos de 20 ms; até 6 unidades em paralelo; IP22; 536 × 277 × 147 mm e 19 kg. **Não tem entrada de placas**: o datasheet diz que trabalha com controlador de carga solar à parte. A forma de onda não está na tabela, e a garantia também não.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "amazon-B0BZV81FTL",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0BZV81FTL",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 01/12/2026. Nenhum número da ficha saiu daqui. A correspondência com o anúncio é pelo nome do modelo; o datasheet não imprime o código de peça.",
+        "consultadaEm": "2026-12-01"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/victron-multiplus-ii-24-3000-120v.webp",
+      "alt": "Inversor e carregador Victron MultiPlus-II de 24 V e 3 kVA",
+      "credito": "Imagem: Victron Energy",
+      "origem": "https://www.victronenergy.com/inverters-chargers/multiplus-ii"
+    }
+  }
+]

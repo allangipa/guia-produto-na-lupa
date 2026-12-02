@@ -75,6 +75,20 @@
     ],
     "original": 1200
   },
+  "/produtos/anenji-anj-5kw-48v.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 750
+  },
+  "/produtos/anern-an-sci-es-1500.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 500
+  },
   "/produtos/anker-nano-a1653.webp": {
     "larguras": [
       240,
@@ -1102,6 +1116,13 @@
       480
     ],
     "original": 900
+  },
+  "/produtos/deye-sun-6k-og03lp1.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1000
   },
   "/produtos/ekaza-ekac-t217.webp": {
     "larguras": [
@@ -4770,6 +4791,13 @@
     ],
     "original": 1000
   },
+  "/produtos/powmr-relab-5ku-split.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 800
+  },
   "/produtos/ppa-contatto-wifi.webp": {
     "larguras": [
       240
@@ -5433,6 +5461,13 @@
       480
     ],
     "original": 1024
+  },
+  "/produtos/victron-multiplus-ii-24-3000-120v.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 700
   },
   "/produtos/walita-hd9350.webp": {
     "larguras": [

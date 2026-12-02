@@ -103,6 +103,17 @@ export const categorias: Categoria[] = [
     dorPrincipal: "\"600 VA\" são quantos watts — e o meu computador pode ligar nele?",
   },
   {
+    slug: "inversores",
+    nome: "Inversores híbridos e off-grid",
+    descricao:
+      "Inversores com carregador de bateria e entrada de placas, com a tensão de saída ao lado da potência — o campo que decide se o aparelho serve na sua casa.",
+    descricaoSeo:
+      "Inversores híbridos e off-grid pela ficha oficial: potência, pico, tensão de saída, entrada de placas, carga de bateria e o que falta para o Brasil.",
+    dorPrincipal: "O inversor de 5.000 W sai em 230 V, em 120 V ou nos dois? Um em seis entrega 110 e 220 V, e nenhum fala em 127.",
+    porQueParou:
+      "Abriu com seis. A Amazon Brasil não tem lista de mais vendidos para este produto, e a escolha foi por modelo à venda lá em 01/12/2026 com manual ou datasheet do fabricante: Deye, Anenji, Anern, dois PowMr e Victron. Growatt, Intelbras, WEG, Must, SRNE e Epever têm documentação e não tinham inversor híbrido ou off-grid anunciado. Sumry e vários anúncios genéricos ficaram de fora porque o código do anúncio não existe no catálogo do fabricante.",
+  },
+  {
     slug: "baterias-estacionarias",
     nome: "Baterias estacionárias",
     descricao:
@@ -399,6 +410,7 @@ export const ORDEM_NA_HOME: string[] = [
   "smartwatches",
   "tvs",
   "baterias-estacionarias",
+  "inversores",
   "cooktops",
   "furadeiras",
   "purificadores",

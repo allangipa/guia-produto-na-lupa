@@ -6404,7 +6404,40 @@ export const camposBateriaEstacionaria: Campo[] = [
   { chave: "certificacao", rotulo: "Certificação declarada", grupo: "Corpo", tipo: "texto" },
 ];
 
+/**
+ * Inversores híbridos e off-grid, desde 01/12/2026, para o simulador de backup
+ * ter o que indicar. O eixo é a tensão de saída: são aparelhos de catálogo
+ * global, em 230 V ou em 120 V, e só um dos seis entrega 110 e 220 V. Garantia
+ * no Brasil e Inmetro: nenhum documento declara.
+ */
+export const camposInversor: Campo[] = [
+  { chave: "tipo", rotulo: "Tipo", grupo: "O que é", tipo: "texto", filtro: "opcoes", contaTransparencia: true },
+  { chave: "potenciaW", rotulo: "Potência contínua", grupo: "Saída", tipo: "numero", unidade: "W", melhor: "maior", filtro: "faixa", ajuda: "O que o inversor sustenta o tempo todo. É com ela que se compara a soma dos aparelhos ligados.", contaTransparencia: true },
+  { chave: "pico", rotulo: "Potência de pico", grupo: "Saída", tipo: "texto", ajuda: "O que ele aguenta por instantes, na partida de um motor. Só uma das seis fichas diz por quantos segundos.", contaTransparencia: true },
+  { chave: "tensaoSaida", rotulo: "Tensão de saída", grupo: "Saída", tipo: "texto", filtro: "opcoes", ajuda: "O campo que mais pesa no Brasil. Três dos seis só entregam 230 V, dois só 120 V, e um entrega 110 e 220 V. Nenhum documento fala em 127 V.", contaTransparencia: true },
+  { chave: "formaOnda", rotulo: "Forma de onda", grupo: "Saída", tipo: "texto", contaTransparencia: true },
+  { chave: "eficiencia", rotulo: "Eficiência", grupo: "Saída", tipo: "texto", ajuda: "Cada ficha mede num ponto diferente: das placas ao inversor, da bateria ao inversor ou o máximo, sem dizer qual. Os números não se comparam entre marcas.", contaTransparencia: true },
+  { chave: "consumoSemCargaW", rotulo: "Consumo sem carga", grupo: "Saída", tipo: "numero", unidade: "W", melhor: "menor", ajuda: "O que o inversor gasta ligado, sem nada na saída. Sai da bateria a noite inteira, e uma ficha em seis publica.", contaTransparencia: true },
+  { chave: "transferencia", rotulo: "Tempo de transferência", grupo: "Saída", tipo: "texto", contaTransparencia: true },
+  { chave: "tensaoBateria", rotulo: "Tensão da bateria", grupo: "Bateria", tipo: "texto", filtro: "opcoes", contaTransparencia: true },
+  { chave: "correnteCargaMaxA", rotulo: "Corrente máxima de carga", grupo: "Bateria", tipo: "numero", unidade: "A", melhor: "maior", contaTransparencia: true },
+  { chave: "correnteCargaRedeA", rotulo: "Carga pela rede", grupo: "Bateria", tipo: "numero", unidade: "A", melhor: "maior", contaTransparencia: true },
+  { chave: "baterias", rotulo: "Baterias compatíveis", grupo: "Bateria", tipo: "texto", contaTransparencia: true },
+  { chave: "semBateria", rotulo: "Funciona sem bateria", grupo: "Bateria", tipo: "texto" },
+  { chave: "potenciaFvMaxW", rotulo: "Potência máxima de placas", grupo: "Placas", tipo: "numero", unidade: "W", melhor: "maior", filtro: "faixa", ajuda: "A soma dos Wp das placas que a entrada aceita.", contaTransparencia: true },
+  { chave: "tensaoFvMaxV", rotulo: "Tensão máxima das placas", grupo: "Placas", tipo: "numero", unidade: "V", melhor: "maior", ajuda: "A tensão de circuito aberto da fileira de placas não pode passar disso.", contaTransparencia: true },
+  { chave: "faixaMppt", rotulo: "Faixa do MPPT", grupo: "Placas", tipo: "texto", contaTransparencia: true },
+  { chave: "correnteCargaSolarA", rotulo: "Carga pelas placas", grupo: "Placas", tipo: "numero", unidade: "A", melhor: "maior", contaTransparencia: true },
+  { chave: "comunicacao", rotulo: "Comunicação", grupo: "Instalação", tipo: "texto", contaTransparencia: true },
+  { chave: "paralelo", rotulo: "Unidades em paralelo", grupo: "Instalação", tipo: "texto", contaTransparencia: true },
+  { chave: "grauProtecao", rotulo: "Grau de proteção", grupo: "Instalação", tipo: "texto", contaTransparencia: true },
+  { chave: "pesoKg", rotulo: "Peso", grupo: "Instalação", tipo: "numero", unidade: "kg", melhor: "menor", contaTransparencia: true },
+  { chave: "dimensoesMm", rotulo: "Dimensões", grupo: "Instalação", tipo: "texto", unidade: "mm", contaTransparencia: true },
+  { chave: "garantia", rotulo: "Garantia declarada", grupo: "Instalação", tipo: "texto", ajuda: "Nenhum dos seis documentos declara garantia no Brasil nem registro no Inmetro.", contaTransparencia: true },
+];
+
 export const camposPorCategoria: Record<string, Campo[]> = {
+  inversores: camposInversor,
   "baterias-estacionarias": camposBateriaEstacionaria,
   tvs: camposTv,
   cftv: camposCftv,
@@ -6718,6 +6751,7 @@ export function iconeDo(chave: string): string {
 
 /** Ícone de cada categoria — trilho de navegação, mídia sem foto, cards. */
 const ICONE_POR_CATEGORIA: Record<string, string> = {
+  inversores: "raio",
   "baterias-estacionarias": "bateria",
   tvs: "display",
   batedeiras: "panela",
@@ -6989,6 +7023,7 @@ const DESTAQUES_POR_CATEGORIA: Record<string, string[]> = {
   tablets: ["telaPol", "bateriaMah", "canetaInclusa"],
   monitores: ["telaPol", "taxaHz", "painel"],
   tvs: ["telaPol", "resolucao", "consumoW"],
+  inversores: ["potenciaW", "tensaoSaida", "tensaoBateria"],
   "baterias-estacionarias": ["capacidadeC20Ah", "tensaoNominalV", "garantiaMeses"],
   liquidificadores: ["capacidadeUtilL", "potenciaW", "velocidades"],
   cafeteiras: ["capacidadeL", "xicaras", "materialJarra"],
