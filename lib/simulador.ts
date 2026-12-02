@@ -87,4 +87,5 @@ export const FOCO_DA_CATEGORIA: Record<string, Foco> = {
   "casa-conectada": "automacao",
   "baterias-estacionarias": "backup",
   inversores: "backup",
+  "paineis-solares": "backup",
 };

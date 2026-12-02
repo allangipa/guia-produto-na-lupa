@@ -20,7 +20,7 @@ export const CATEGORIAS_DO_FOCO: Record<Foco, string[]> = {
   purificador: ["purificadores"],
   cooktop: ["cooktops"],
   // Bateria e inversor saem da base desde 01/12/2026; a placa continua só com especificação.
-  backup: ["baterias-estacionarias", "inversores"],
+  backup: ["baterias-estacionarias", "inversores", "paineis-solares"],
   eletricista: [],
 };
 

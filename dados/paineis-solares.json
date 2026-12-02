@@ -1,0 +1,562 @@
+[
+  {
+    "slug": "sgv-solar-sf-m16-144-450",
+    "nome": "SGV Solar SF-M16/144 450 W",
+    "marca": "SGV Solar",
+    "modelo": "SF-M16/144 450W",
+    "categoria": "paineis-solares",
+    "resumo": "Módulo de 450 Wp com 144 meias células e Voc de 50 V. A garantia de produto que a marca publica é de 12 meses, e a ficha não traz garantia de potência.",
+    "atualizadoEm": "2026-12-02",
+    "specs": {
+      "potenciaW": 450,
+      "tolerancia": "0 a +5 W",
+      "eficienciaPct": 20.7,
+      "tecnologia": "Monocristalino, meia célula de 166 × 83 mm",
+      "celulas": 144,
+      "bifacial": null,
+      "vocV": 50.0,
+      "vmpV": 41.4,
+      "iscA": 11.19,
+      "impA": 10.87,
+      "tensaoSistemaV": 1500,
+      "fusivelSerieA": 20,
+      "coefPmax": "−0,37%/°C",
+      "coefVoc": "−0,30%/°C",
+      "noct": "NOCT 45 ± 2 °C",
+      "dimensoesMm": "2094 × 1038 × 35",
+      "pesoKg": 24,
+      "vidro": "3,2 mm",
+      "caixaJuncao": "IP68, com 3 diodos",
+      "conector": "Compatível com MC4",
+      "cabo": "4 mm², 300 mm",
+      "cargaMecanica": "2.400 Pa de vento e 5.400 Pa de neve",
+      "garantiaProduto": "12 meses contra defeitos de fabricação, na página do produto",
+      "garantiaPotencia": null,
+      "degradacao": null,
+      "inmetro": null
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "mercadolivre": "https://meli.la/1YGJkEW"
+    },
+    "fontes": [
+      {
+        "id": "sgv-sf-m16-144-datasheet",
+        "titulo": "Datasheet SGV Solar SF-M16/144 430-460W",
+        "url": "https://suporte.sgvsolar.com.br/data/knowledge/338/files/Datasheet%20SGV%20Solar%20SF-M16-144%20430-460W.pdf",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Coluna de 450 W: Vmp de 41,40 V, Imp de 10,87 A, Voc de 50,00 V, Isc de 11,19 A, eficiência de 20,70%, tolerância de 0 a +5 W, 144 meias células de 166 × 83 mm, 1.500 V de tensão máxima do sistema, fusível de 20 A, coeficientes de −0,37%/°C na potência e −0,30%/°C na Voc, NOCT de 45 ± 2 °C, 2094 × 1038 × 35 mm, 24 kg, vidro de 3,2 mm, caixa IP68, cabo de 4 mm² com 300 mm e 2.400/5.400 Pa. A ficha repete 11,19 A de Isc em cinco potências diferentes, e os rótulos da tabela mecânica estão deslocados uma linha.",
+        "consultadaEm": "2026-12-02"
+      },
+      {
+        "id": "sgv-450-oficial",
+        "titulo": "Painel Solar Mono 450W — página oficial da SGV Solar",
+        "url": "https://sgvsolar.com.br/painel-solar-mono-450w",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "A garantia de 12 meses contra defeitos de fabricação e a leitura certa da tabela mecânica (caixa IP68, cabo de 4 mm², moldura de alumínio).",
+        "consultadaEm": "2026-12-02"
+      },
+      {
+        "id": "mercadolivre-sgv-solar-sf-m16-144-450",
+        "titulo": "Anúncio no Mercado Livre",
+        "url": "https://www.mercadolivre.com.br/painel-solar-fotovoltaico-sgv-monocristalino-450w-alta-eficiencia-207/p/MLB33653354",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 02/12/2026. Nenhum número da ficha saiu daqui. O anúncio traz o código SF-M16/144450 e os mesmos 20,7% e 24 kg da ficha.",
+        "consultadaEm": "2026-12-02"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/sgv-solar-sf-m16-144-450.webp",
+      "alt": "Módulo fotovoltaico SGV Solar de 450 W",
+      "credito": "Imagem: SGV Solar",
+      "origem": "https://sgvsolar.com.br/painel-solar-mono-450w"
+    }
+  },
+  {
+    "slug": "ronma-rm-585w-182m-144tb",
+    "nome": "Ronma RM-585W-182M/144TB 585 W",
+    "marca": "Ronma Solar",
+    "modelo": "RM-585W-182M/144TB",
+    "categoria": "paineis-solares",
+    "resumo": "Bifacial N-TOPCon de 585 Wp, vidro nos dois lados e 32 kg. A ficha declara 15 anos de produto e 30 de potência; o site brasileiro anuncia para ele a eficiência do modelo de 595 W.",
+    "atualizadoEm": "2026-12-02",
+    "specs": {
+      "potenciaW": 585,
+      "tolerancia": "0 a +3%",
+      "eficienciaPct": 22.6,
+      "tecnologia": "N-TOPCon monocristalino, célula de 182 × 91 mm",
+      "celulas": 144,
+      "bifacial": "Sim, fator de 80 ± 5%",
+      "vocV": 51.5,
+      "vmpV": 43.27,
+      "iscA": 14.36,
+      "impA": 13.52,
+      "tensaoSistemaV": 1500,
+      "fusivelSerieA": 30,
+      "coefPmax": "−0,29%/°C",
+      "coefVoc": "−0,25%/°C",
+      "noct": "NOCT 45 ± 2 °C",
+      "dimensoesMm": "2278 × 1134 × 30",
+      "pesoKg": 32,
+      "vidro": "2,0 mm",
+      "caixaJuncao": "IP68, com 3 diodos",
+      "conector": "Compatível com MC4",
+      "cabo": "4 mm², 1.200 mm",
+      "cargaMecanica": null,
+      "garantiaProduto": "15 anos",
+      "garantiaPotencia": "30 anos, linear; 87,4% ao final, pelo gráfico da ficha",
+      "degradacao": "0,40% ao ano",
+      "inmetro": null
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "mercadolivre": "https://meli.la/15Me4mF"
+    },
+    "fontes": [
+      {
+        "id": "ronma-skymax-datasheet",
+        "titulo": "Datasheet Ronma série SKYMAX 560-595Wp, N-TOPCon bifacial",
+        "url": "https://drive.google.com/file/d/1BbdYD75nPMbVWqThD52STKvbx89QSii9/view",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Coluna de 585 W: Voc de 51,50 V, Isc de 14,36 A, Vmpp de 43,27 V, Impp de 13,52 A, eficiência de 22,6%, tolerância de 0 a +3%, 144 células N-TOPCon de 182 × 91 mm, fator bifacial de 80 ± 5%, 1.500 V, fusível de 30 A, coeficientes de −0,29%/°C e −0,25%/°C, NOCT de 45 ± 2 °C, 2278 × 1134 × 30 mm, 32 kg, vidro de 2,0 mm, caixa IP68, cabo de 1.200 mm, 15 anos de produto e 30 de potência com 0,40% ao ano. O arquivo fica no Google Drive, aberto pelo botão de datasheet do site da Ronma no Brasil.",
+        "consultadaEm": "2026-12-02"
+      },
+      {
+        "id": "ronma-br-oficial",
+        "titulo": "Ronma Solar Brasil — produtos",
+        "url": "https://ronmasolar.com.br/#produtos",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "O botão que leva ao datasheet. O cartão do módulo de 585 W anuncia 23,02% de eficiência; na ficha, esse número é o do modelo de 595 W.",
+        "consultadaEm": "2026-12-02"
+      },
+      {
+        "id": "mercadolivre-ronma-rm-585w-182m-144tb",
+        "titulo": "Anúncio no Mercado Livre",
+        "url": "https://www.mercadolivre.com.br/painel-placa-solar-ronma-585w-bifacial-n-type-topcon-preto/up/MLBU5844565353",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 02/12/2026. Nenhum número da ficha saiu daqui. O anúncio traz o código RM-585W-182M/144TB e os mesmos 43,27 V, 51,5 V e 32 kg da ficha.",
+        "consultadaEm": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "slug": "trina-tsm-565deg19rc20",
+    "nome": "Trina Solar Vertex TSM-565DEG19RC.20 565 W",
+    "marca": "Trina Solar",
+    "modelo": "TSM-565DEG19RC.20",
+    "categoria": "paineis-solares",
+    "resumo": "Bifacial de vidro duplo com 565 Wp e 132 células. Voc de 45,5 V, 33,7 kg e garantia de 12 anos de produto e 30 de potência na ficha global; nada sobre o Brasil.",
+    "atualizadoEm": "2026-12-02",
+    "specs": {
+      "potenciaW": 565,
+      "tolerancia": "0 a +5 W",
+      "eficienciaPct": 20.9,
+      "tecnologia": "Monocristalino",
+      "celulas": 132,
+      "bifacial": "Sim, bifacialidade de 70 ± 5%",
+      "vocV": 45.5,
+      "vmpV": 38.2,
+      "iscA": 15.9,
+      "impA": 14.8,
+      "tensaoSistemaV": 1500,
+      "fusivelSerieA": 35,
+      "coefPmax": "−0,34%/°C",
+      "coefVoc": "−0,25%/°C",
+      "noct": "NOCT 43 ± 2 °C",
+      "dimensoesMm": "2384 × 1134 × 30",
+      "pesoKg": 33.7,
+      "vidro": "2,0 mm na frente e 2,0 mm atrás",
+      "caixaJuncao": "IP68",
+      "conector": "MC4 EVO2, TS4 Plus ou TS4, conforme a região",
+      "cabo": "4 mm², 350/280 mm",
+      "cargaMecanica": "5.400 Pa positiva e 2.400 Pa negativa",
+      "garantiaProduto": "12 anos",
+      "garantiaPotencia": "30 anos; 84,95% ao final, pelo gráfico da ficha",
+      "degradacao": "2% no primeiro ano e 0,45% ao ano",
+      "inmetro": null
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "mercadolivre": "https://meli.la/2eqZdwS"
+    },
+    "fontes": [
+      {
+        "id": "trina-deg19rc20-datasheet",
+        "titulo": "Datasheet Trina Vertex TSM-DEG19RC.20, 560-580W, versão TSM_EN_2023_B",
+        "url": "https://www-cdn.trinasolar.com/wwwstorage/sites/18/Datasheet_Vertex_DEG19RC.20_EN_2023_B.pdf",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Coluna de 565 W: Vmpp de 38,2 V, Impp de 14,80 A, Voc de 45,5 V, Isc de 15,90 A, eficiência de 20,9%, tolerância de 0 a +5 W, 132 células, bifacialidade de 70 ± 5%, 1.500 V, fusível de 35 A, coeficientes de −0,34%/°C e −0,25%/°C, NOCT de 43 °C, 2384 × 1134 × 30 mm, 33,7 kg, vidro de 2,0 + 2,0 mm, caixa IP68, 5.400/2.400 Pa, 12 anos de produto, 30 de potência, 2% no primeiro ano e 0,45% ao ano. A ficha só diz monocristalino, sem PERC nem tipo N.",
+        "consultadaEm": "2026-12-02"
+      },
+      {
+        "id": "mercadolivre-trina-tsm-565deg19rc20",
+        "titulo": "Anúncio no Mercado Livre",
+        "url": "https://www.mercadolivre.com.br/placa-solar-modulo-fotovoltaico-trina-565wp-bifacial/up/MLBU2005921628",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 02/12/2026. Nenhum número da ficha saiu daqui. O anúncio traz o código TSM-565DEG19RC.20 e os mesmos 38,2 V, 45,5 V, 20,9% e 33,7 kg da ficha.",
+        "consultadaEm": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "slug": "ztroon-ztp-450mi-g2",
+    "nome": "Ztroon ZTP-450MI-G2 450 W",
+    "marca": "Ztroon",
+    "modelo": "ZTP-450MI-G2",
+    "categoria": "paineis-solares",
+    "resumo": "450 Wp em 108 células, com Voc de 39,78 V e 23% de eficiência. A ficha diz 19 kg; a página do fabricante e o anúncio dizem 15.",
+    "atualizadoEm": "2026-12-02",
+    "specs": {
+      "potenciaW": 450,
+      "tolerancia": "0 a 5%",
+      "eficienciaPct": 23.0,
+      "tecnologia": "Silício monocristalino, célula de 182 × 91 mm",
+      "celulas": 108,
+      "bifacial": null,
+      "vocV": 39.78,
+      "vmpV": 32.79,
+      "iscA": 14.15,
+      "impA": 13.76,
+      "tensaoSistemaV": 1500,
+      "fusivelSerieA": null,
+      "coefPmax": "−0,340%, sem a unidade na ficha",
+      "coefVoc": "−0,250%, sem a unidade na ficha",
+      "noct": "45 ± 2 °C",
+      "dimensoesMm": "1722 × 1134 × 30",
+      "pesoKg": 19,
+      "vidro": null,
+      "caixaJuncao": "IP65/IP67",
+      "conector": "MC4",
+      "cabo": "4 mm², 0,30 m",
+      "cargaMecanica": null,
+      "garantiaProduto": "15 anos, já com os 90 dias da garantia legal",
+      "garantiaPotencia": "20 anos, com 80%",
+      "degradacao": null,
+      "inmetro": "Classe A na ficha; a página fala em certificação do Inmetro, sem o número do registro"
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "mercadolivre": "https://meli.la/1zu6JqB"
+    },
+    "fontes": [
+      {
+        "id": "ztroon-ztp-450mi-g2-datasheet",
+        "titulo": "Datasheet Ztroon ZTP-450MI-G2 450W, V.1.0 de setembro de 2026",
+        "url": "https://www.neosolar.com.br/amfile/file/download/file/528/product/799059/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "450 W, tolerância de 0 a 5%, Vmp de 32,79 V, Imp de 13,76 A, Voc de 39,78 V, Isc de 14,15 A, eficiência de 23,00%, 108 células (6 × 9 × 2) de 182 × 91 mm, 1.500 V, corrente reversa máxima de 30 A, coeficientes de −0,340% e −0,250%, 45 ± 2 °C, 1722 × 1134 × 30 mm, 19,00 kg, caixa IP65/IP67, MC4, cabo de 0,30 m, 15 anos de produto, 20 anos com 80% e Classe A.",
+        "consultadaEm": "2026-12-02"
+      },
+      {
+        "id": "ztroon-ztp-450mi-g2-oficial",
+        "titulo": "Painel Solar 450W Ztroon ZTP-450MI-G2 — página da NeoSolar, dona da marca",
+        "url": "https://www.neosolar.com.br/loja/painel-solar-fotovoltaico-450w-ztroon-ztp-450mi-g2.html",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "A menção à certificação do Inmetro, sem número. A página dá 15 kg, contra 19,00 kg do datasheet, e a etiqueta de eficiência reproduzida nela traz 21,3%, contra 23,00% da ficha.",
+        "consultadaEm": "2026-12-02"
+      },
+      {
+        "id": "mercadolivre-ztroon-ztp-450mi-g2",
+        "titulo": "Anúncio no Mercado Livre",
+        "url": "https://www.mercadolivre.com.br/painel-solar-ztroon-450w-monocristalino-108-celulas/up/MLBU1353106025",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 02/12/2026. Nenhum número da ficha saiu daqui. O anúncio traz o código ZTP-450MI-G2 e os mesmos 32,79 V e 39,78 V; o peso do anúncio, 15 kg, é o da página, não o do datasheet.",
+        "consultadaEm": "2026-12-02"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/ztroon-ztp-450mi-g2.webp",
+      "alt": "Módulo fotovoltaico Ztroon ZTP-450MI-G2",
+      "credito": "Imagem: NeoSolar",
+      "origem": "https://www.neosolar.com.br/loja/painel-solar-fotovoltaico-450w-ztroon-ztp-450mi-g2.html"
+    }
+  },
+  {
+    "slug": "ztroon-ztp-310mi-g2",
+    "nome": "Ztroon ZTP-310MI-G2 310 W",
+    "marca": "Ztroon",
+    "modelo": "ZTP-310MI-G2",
+    "categoria": "paineis-solares",
+    "resumo": "310 Wp em 60 células do tipo N, 15 kg e 1,65 m de altura. Existe um ZTP-310MI sem G2, com outra tensão: o que distingue os dois é a Voc, 39,22 V neste.",
+    "atualizadoEm": "2026-12-02",
+    "specs": {
+      "potenciaW": 310,
+      "tolerancia": "0 a 5%",
+      "eficienciaPct": 21.3,
+      "tecnologia": "Silício monocristalino do tipo N, célula de 210 × 105 mm",
+      "celulas": 60,
+      "bifacial": null,
+      "vocV": 39.22,
+      "vmpV": 32.0,
+      "iscA": 9.83,
+      "impA": 9.72,
+      "tensaoSistemaV": 1500,
+      "fusivelSerieA": null,
+      "coefPmax": "−0,34%, sem a unidade na ficha",
+      "coefVoc": "−0,25%, sem a unidade na ficha",
+      "noct": "NMOT 45 °C",
+      "dimensoesMm": "1650 × 880 × 30",
+      "pesoKg": 15,
+      "vidro": null,
+      "caixaJuncao": "IP65/IP67",
+      "conector": null,
+      "cabo": "0,9 m",
+      "cargaMecanica": null,
+      "garantiaProduto": "15 anos, já com os 90 dias da garantia legal",
+      "garantiaPotencia": "20 anos, com 80%",
+      "degradacao": null,
+      "inmetro": "Classe A na ficha; a página fala em certificação do Inmetro, sem o número do registro"
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "mercadolivre": "https://meli.la/2zEbWTp"
+    },
+    "fontes": [
+      {
+        "id": "ztroon-ztp-310mi-g2-datasheet",
+        "titulo": "Datasheet Ztroon ZTP-310MI-G2 310W, V.1.0 de setembro de 2026",
+        "url": "https://www.neosolar.com.br/amfile/file/download/file/527/product/799055/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "310 W, tolerância de 0 a 5%, Vmp de 32,00 V, Imp de 9,72 A, Voc de 39,22 V, Isc de 9,83 A, eficiência de 21,3%, 60 células (4 × 15) do tipo N de 210 × 105 mm, 1.500 V, corrente reversa máxima de 15 A, coeficientes de −0,34% e −0,25%, NMOT de 45 °C, 1650 × 880 × 30 mm, 15 kg, caixa IP65/IP67, cabo de 0,9 m, 15 anos de produto, 20 anos com 80% e Classe A.",
+        "consultadaEm": "2026-12-02"
+      },
+      {
+        "id": "ztroon-ztp-310mi-g2-oficial",
+        "titulo": "Painel Solar 310W Ztroon ZTP-310MI-G2 — página da NeoSolar, dona da marca",
+        "url": "https://www.neosolar.com.br/loja/painel-solar-fotovoltaico-310w-ztroon-ztp-310mi-g2.html",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "A menção à certificação do Inmetro, sem número.",
+        "consultadaEm": "2026-12-02"
+      },
+      {
+        "id": "ztroon-ztp-310mi-datasheet",
+        "titulo": "Datasheet Ztroon ZTP-310MI 310W, V.1.0 de dezembro de 2024",
+        "url": "https://www.neosolar.com.br/amfile/file/download/file/351/product/35627/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "A ficha do modelo sem G2, usada só para a comparação: PERC, Vmp de 34,63 V, Voc de 40,50 V, corrente reversa de 18 A e IP68.",
+        "consultadaEm": "2026-12-02"
+      },
+      {
+        "id": "mercadolivre-ztroon-ztp-310mi-g2",
+        "titulo": "Anúncio no Mercado Livre",
+        "url": "https://www.mercadolivre.com.br/placa-solar-fotovoltaica-ztroon-310w-ztp-310mi-g2/up/MLBU5618028315",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 02/12/2026. Nenhum número da ficha saiu daqui. O anúncio é da própria NeoSolar e traz o código ZTP-310MI-G2 no título e no campo de modelo.",
+        "consultadaEm": "2026-12-02"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/ztroon-ztp-310mi-g2.webp",
+      "alt": "Módulo fotovoltaico Ztroon ZTP-310MI-G2",
+      "credito": "Imagem: NeoSolar",
+      "origem": "https://www.neosolar.com.br/loja/painel-solar-fotovoltaico-310w-ztroon-ztp-310mi-g2.html"
+    }
+  },
+  {
+    "slug": "ztroon-ztp-100mi",
+    "nome": "Ztroon ZTP-100MI 100 W",
+    "marca": "Ztroon",
+    "modelo": "ZTP-100MI",
+    "categoria": "paineis-solares",
+    "resumo": "100 Wp em 30 células, 4,8 kg e 77 cm de altura. É a única das oito fichas com o número do registro no Inmetro publicado. Os 20,61 V do anúncio são a Voc; a tensão de trabalho é 17,7 V.",
+    "atualizadoEm": "2026-12-02",
+    "specs": {
+      "potenciaW": 100,
+      "tolerancia": "0 a 5%",
+      "eficienciaPct": 19.4,
+      "tecnologia": "Silício monocristalino PERC, célula de 210 × 70 mm",
+      "celulas": 30,
+      "bifacial": null,
+      "vocV": 20.61,
+      "vmpV": 17.7,
+      "iscA": 5.95,
+      "impA": 5.65,
+      "tensaoSistemaV": 1000,
+      "fusivelSerieA": null,
+      "coefPmax": "−0,34%, sem a unidade na ficha",
+      "coefVoc": "−0,25%, sem a unidade na ficha",
+      "noct": "NMOT 45 °C",
+      "dimensoesMm": "770 × 668 × 25",
+      "pesoKg": 4.8,
+      "vidro": null,
+      "caixaJuncao": "IP67",
+      "conector": null,
+      "cabo": "0,5 m",
+      "cargaMecanica": null,
+      "garantiaProduto": "12 anos, já com os 90 dias da garantia legal",
+      "garantiaPotencia": "20 anos, com 80%",
+      "degradacao": null,
+      "inmetro": "Classe B; registro 018044/2024, na página do fabricante"
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "mercadolivre": "https://meli.la/2ogqg1S"
+    },
+    "fontes": [
+      {
+        "id": "ztroon-ztp-100mi-datasheet",
+        "titulo": "Datasheet Ztroon ZTP-100MI 100W, V.1.0 de dezembro de 2024",
+        "url": "https://www.neosolar.com.br/amfile/file/download/file/353/product/35629/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "100 W, tolerância de 0 a 5%, Vmp de 17,7 V, Imp de 5,65 A, Voc de 20,61 V, Isc de 5,95 A, eficiência de 19,4%, 30 células PERC (3 × 10) de 210 × 70 mm, 1.000 V, corrente reversa máxima de 13 A, coeficientes de −0,34% e −0,25%, NMOT de 45 °C, 770 × 668 × 25 mm, 4,80 kg, caixa IP67, cabo de 0,5 m, 12 anos de produto, 20 anos com 80% e Classe B.",
+        "consultadaEm": "2026-12-02"
+      },
+      {
+        "id": "ztroon-ztp-100mi-oficial",
+        "titulo": "Placa Solar 100W Ztroon ZTP-100MI — página da NeoSolar, dona da marca",
+        "url": "https://www.neosolar.com.br/loja/placa-solar-fotovoltaica-100w-monocristalina-ztroon-ztp-100mi.html",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "O número do registro no Inmetro, 018044/2024.",
+        "consultadaEm": "2026-12-02"
+      },
+      {
+        "id": "mercadolivre-ztroon-ztp-100mi",
+        "titulo": "Anúncio no Mercado Livre",
+        "url": "https://www.mercadolivre.com.br/placa-solar-monocristalina-ztroon-100w-2061v-fotovoltaica/p/MLB61618059",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 02/12/2026. Nenhum número da ficha saiu daqui. O anúncio traz o código ZTP-100MI e os mesmos 20,61 V, 30 células, 19,4% e 4,8 kg da ficha.",
+        "consultadaEm": "2026-12-02"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/ztroon-ztp-100mi.webp",
+      "alt": "Módulo fotovoltaico Ztroon ZTP-100MI",
+      "credito": "Imagem: NeoSolar",
+      "origem": "https://www.neosolar.com.br/loja/placa-solar-fotovoltaica-100w-monocristalina-ztroon-ztp-100mi.html"
+    }
+  },
+  {
+    "slug": "maxeon-spr-max6-425-blk",
+    "nome": "Maxeon 6 SPR-MAX6-425-BLK 425 W",
+    "marca": "Maxeon",
+    "modelo": "SPR-MAX6-425-BLK",
+    "categoria": "paineis-solares",
+    "resumo": "425 Wp em 66 células, todo preto, com 22% de eficiência e 20,9 kg. A garantia de 25 a 40 anos da ficha vale para Estados Unidos, Canadá e Porto Rico; nada é declarado para o Brasil.",
+    "atualizadoEm": "2026-12-02",
+    "specs": {
+      "potenciaW": 425,
+      "tolerancia": "+5/0%",
+      "eficienciaPct": 22.0,
+      "tecnologia": "Monocristalino Maxeon Gen 6",
+      "celulas": 66,
+      "bifacial": null,
+      "vocV": 48.2,
+      "vmpV": 40.3,
+      "iscA": 11.32,
+      "impA": 10.58,
+      "tensaoSistemaV": 1000,
+      "fusivelSerieA": 20,
+      "coefPmax": "−0,29%/°C",
+      "coefVoc": "−0,239%/°C",
+      "noct": null,
+      "dimensoesMm": "1872 × 1032 × 40",
+      "pesoKg": 20.9,
+      "vidro": "3,2 mm, temperado e antirreflexo",
+      "caixaJuncao": "IP68, com 3 diodos",
+      "conector": null,
+      "cabo": "1.320 mm",
+      "cargaMecanica": "Vento: 4.500 Pa na frente e atrás; neve: 7.400 Pa na frente",
+      "garantiaProduto": "25 anos, ou 40 com instalador parceiro; o termo publicado cobre só EUA, Canadá e Porto Rico",
+      "garantiaPotencia": "25 anos, com 92%, ou 40 anos, com 88,25%, no mesmo termo",
+      "degradacao": "2% no primeiro ano e 0,25% ao ano",
+      "inmetro": null
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "mercadolivre": "https://meli.la/1efEqsq"
+    },
+    "fontes": [
+      {
+        "id": "maxeon-6-dc-black-datasheet",
+        "titulo": "Datasheet Maxeon 6 DC Black 410-425 W, 552143 REV A, maio de 2024",
+        "url": "https://www.maxeon.com/s/Maxeon-6-DC-Black-410-425-W.pdf",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Coluna SPR-MAX6-425-BLK: 425 W, tolerância de +5/0%, Vmpp de 40,3 V, Impp de 10,58 A, Voc de 48,2 V, Isc de 11,32 A, eficiência de 22,0%, 66 células Maxeon Gen 6, 1.000 V, fusível de 20 A, coeficientes de −0,29%/°C e −0,239%/°C, 1872 × 1032 × 40 mm, 20,9 kg, vidro de 3,2 mm, caixa IP68, cabo de 1.320 mm, 4.500 Pa de vento e 7.400 Pa de neve, 98,0% no primeiro ano e 0,25% ao ano.",
+        "consultadaEm": "2026-12-02"
+      },
+      {
+        "id": "maxeon-garantia",
+        "titulo": "Maxeon Limited Warranty for PV Modules, 545700 REV G",
+        "url": "https://www.maxeon.com/s/Maxeon-Limited-Warranty-for-PV-Modules-DC.pdf",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "A abrangência da garantia: Estados Unidos, Canadá e Porto Rico. 92% no 25º ano e 88,25% no 40º.",
+        "consultadaEm": "2026-12-02"
+      },
+      {
+        "id": "mercadolivre-maxeon-spr-max6-425-blk",
+        "titulo": "Anúncio no Mercado Livre",
+        "url": "https://www.mercadolivre.com.br/painel-solar-fotovoltaico-maxeon-spr-max6-425wp-placa-solar/up/MLBU6053116636",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 02/12/2026. Nenhum número da ficha saiu daqui. O anúncio diz só SPR-MAX6; os 40,3 V e 48,2 V e a cor preta são os da coluna 425-BLK. O 425 de fundo branco tem 39,8 V e 48,1 V. O anúncio dá 22 kg e 1,05 × 2 m, contra 20,9 kg e 1872 × 1032 mm da ficha.",
+        "consultadaEm": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "slug": "resun-rs7e-210m",
+    "nome": "Resun RS7E-210M 210 W",
+    "marca": "Resun",
+    "modelo": "RS7E-210M",
+    "categoria": "paineis-solares",
+    "resumo": "210 Wp em 36 células, com Voc de 23,95 V: módulo para banco de 12 V com controlador. A ficha atual diz 12 kg; o anúncio, 14.",
+    "atualizadoEm": "2026-12-02",
+    "specs": {
+      "potenciaW": 210,
+      "tolerancia": "0 a +5 W",
+      "eficienciaPct": 19.2,
+      "tecnologia": "Monocristalino, célula de 166 × 166 mm",
+      "celulas": 36,
+      "bifacial": null,
+      "vocV": 23.95,
+      "vmpV": 20.05,
+      "iscA": 11.07,
+      "impA": 10.48,
+      "tensaoSistemaV": 1000,
+      "fusivelSerieA": 15,
+      "coefPmax": "−0,39%/°C",
+      "coefVoc": "−0,32%/°C",
+      "noct": "NOCT 45 ± 2 °C",
+      "dimensoesMm": "1560 × 700 × 30",
+      "pesoKg": 12,
+      "vidro": "3,2 mm, temperado",
+      "caixaJuncao": "IP65/IP67",
+      "conector": null,
+      "cabo": "4 mm², 900 mm",
+      "cargaMecanica": "2.400 Pa de vento e 5.400 Pa de neve",
+      "garantiaProduto": "12 anos",
+      "garantiaPotencia": "30 anos, linear; o percentual final não está escrito",
+      "degradacao": "0,5% ao ano",
+      "inmetro": "Selo do Inmetro na ficha, sem o número do registro"
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "mercadolivre": "https://meli.la/1WhkmcJ"
+    },
+    "fontes": [
+      {
+        "id": "resun-rs7e-210m-datasheet",
+        "titulo": "Datasheet Resun RS7E-210M",
+        "url": "https://www.resunsolar.com/wp-content/uploads/2024/09/RS7E210M.pdf",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "210 W, tolerância de 0 a +5 W, Voc de 23,95 V, Isc de 11,07 A, Vmp de 20,05 V, Imp de 10,48 A, eficiência de 19,2%, 36 células (4 × 9) de 166 × 166 mm, 1.000 V, fusível de 15 A, coeficientes de −0,39%/°C e −0,32%/°C, NOCT de 45 ± 2 °C, 1560 × 700 × 30 mm, 12 kg, vidro de 3,2 mm, caixa IP65/IP67, cabo de 900 mm, 2.400/5.400 Pa, 12 anos de produto, 30 de potência linear, 0,5% ao ano e o selo do Inmetro. O documento não tem versão nem data.",
+        "consultadaEm": "2026-12-02"
+      },
+      {
+        "id": "resun-downloads",
+        "titulo": "Resun Solar — downloads",
+        "url": "https://www.resunsolar.com/download/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "A página do fabricante que lista o datasheet.",
+        "consultadaEm": "2026-12-02"
+      },
+      {
+        "id": "mercadolivre-resun-rs7e-210m",
+        "titulo": "Anúncio no Mercado Livre",
+        "url": "https://www.mercadolivre.com.br/painel-solar-fotovoltaico-resun-210w-monocristalino/up/MLBU749704979",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 02/12/2026. Nenhum número da ficha saiu daqui. O anúncio não traz o código, só \"210W\". A ficha foi identificada pelos números: 20,05 V, 23,95 V, 36 células e 19,2% são os do RS7E-210M, o único módulo de 210 W da Resun com essa combinação. O anúncio dá 14 kg, contra 12 kg da ficha atual.",
+        "consultadaEm": "2026-12-02"
+      }
+    ]
+  }
+]

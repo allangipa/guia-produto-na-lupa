@@ -103,6 +103,17 @@ export const categorias: Categoria[] = [
     dorPrincipal: "\"600 VA\" são quantos watts — e o meu computador pode ligar nele?",
   },
   {
+    slug: "paineis-solares",
+    nome: "Painéis solares",
+    descricao:
+      "Módulos fotovoltaicos de 100 a 585 Wp pela ficha do fabricante, com a tensão de circuito aberto ao lado da potência: é ela que diz quantas placas cabem na fileira do inversor.",
+    descricaoSeo:
+      "Painéis solares pela ficha oficial: potência, tensão de circuito aberto, corrente, eficiência, peso, garantia e o que o fabricante não informa.",
+    dorPrincipal: "Quantas placas cabem na entrada do inversor? Quem responde é a tensão de circuito aberto, de 20,61 a 51,5 V nas oito fichas.",
+    porQueParou:
+      "Abriu com oito, e é a primeira categoria só com Mercado Livre: na Amazon Brasil, em 01/12/2026, um único módulo com ficha de fabricante tinha oferta. A escolha foi por módulo avulso à venda no Mercado Livre em 02/12/2026 cujo anúncio traz o código do modelo, ou números que só uma ficha tem, e cujo fabricante publica o datasheet: SGV Solar, Ronma, Trina, três Ztroon, Maxeon e Resun. Ficaram de fora ERA Solar RA72HC de 590 W e Renepv de 585 W (o site do fabricante não tem ficha dessa potência), TSUN de 625 W (o código do anúncio não existe no site da TSUN), ERA RC66 de 640 W (três variantes com a mesma tabela, e o anúncio não diz qual) e os anúncios de Znshine, Jinko, Longi, Astronergy, Osda e Risen, que trazem só a potência no lugar do modelo. Kits e painéis dobráveis não entraram.",
+  },
+  {
     slug: "inversores",
     nome: "Inversores híbridos e off-grid",
     descricao:
@@ -411,6 +422,7 @@ export const ORDEM_NA_HOME: string[] = [
   "tvs",
   "baterias-estacionarias",
   "inversores",
+  "paineis-solares",
   "cooktops",
   "furadeiras",
   "purificadores",

@@ -384,3 +384,15 @@ potência contínua ≥ soma de tudo ligado e saída na tensão da casa; 120 V a
 a casa de 127 com aviso. O pico não entra no filtro: as fichas misturam W e VA
 e só uma dá a duração, e a comparação fica em "confira". Placa continua sem
 ficha. A página deixou de usar `semProdutos`.
+
+## Placas no backup residencial (02/12/2026)
+
+Com a categoria `paineis-solares` aberta, o item "Placa solar" do backup
+indica um módulo quando o leitor informa a potência da placa e as horas de sol
+pleno: o de potência mais próxima, com a quantidade refeita pelos Wp da ficha.
+A conta de fileira divide a tensão máxima das placas do inversor indicado pela
+Voc do módulo e arredonda para baixo. É o teto, sem a correção de temperatura,
+e a lista diz isso. Se a soma das placas passa da potência de placas que a
+ficha do inversor declara, entra um aviso. Sem os dois números do leitor, a
+grade de valores redondos continua e nenhuma placa é indicada. A regra está em
+`indicarPlaca`, em `lib/simulador-backup.ts`.

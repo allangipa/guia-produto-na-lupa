@@ -5091,6 +5091,13 @@
     ],
     "original": 1113
   },
+  "/produtos/sgv-solar-sf-m16-144-450.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 800
+  },
   "/produtos/sms-lite-600.webp": {
     "larguras": [
       240,
@@ -5909,6 +5916,27 @@
       480
     ],
     "original": 1200
+  },
+  "/produtos/ztroon-ztp-100mi.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 800
+  },
+  "/produtos/ztroon-ztp-310mi-g2.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 800
+  },
+  "/produtos/ztroon-ztp-450mi-g2.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 635
   },
   "/comparativos/iphone-18-pro-vs-iphone-17.webp": {
     "larguras": [

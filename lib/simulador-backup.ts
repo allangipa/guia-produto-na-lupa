@@ -236,6 +236,48 @@ function indicarInversor(simultaneaW: number, casa: TensaoCasa, base: Produto[])
   };
 }
 
+/**
+ * A placa da base mais próxima da potência que o leitor informou, desde
+ * 02/12/2026. A quantidade é refeita com os Wp da ficha, e a conta de fileira
+ * (limite de tensão do inversor ÷ Voc) só sai quando as duas fichas escrevem o
+ * número. É divisão simples, sem a correção de temperatura, e a página diz.
+ */
+function indicarPlaca(diaWh: number, placaWp: number, hsp: number, inversor: Produto | undefined, base: Produto[]): Partial<Item> & { aviso?: string; confira: string[] } {
+  const w = (p: Produto) => num(p.specs.potenciaW) ?? 0;
+  const todas = base.filter((p) => p.categoria === "paineis-solares" && w(p) > 0);
+  if (!todas.length || diaWh <= 0 || hsp <= 0) return { confira: [] };
+  const qtdDe = (p: Produto) => Math.ceil(diaWh / (w(p) * hsp));
+  const frase = (p: Produto) => `${n(qtdDe(p))} × ${p.nome}: ${n(w(p))} Wp × ${n(hsp, 2)} h = ${n(w(p) * hsp)} Wh por placa, ${n(qtdDe(p) * w(p))} Wp ao todo`;
+  const [a, ...resto] = [...todas].sort((x, y) => Math.abs(w(x) - placaWp) - Math.abs(w(y) - placaWp) || w(y) - w(x));
+  const qtd = qtdDe(a);
+  const confira: string[] = [];
+  let aviso: string | undefined;
+  const voc = num(a.specs.vocV);
+  if (inversor) {
+    const vmax = num(inversor.specs.tensaoFvMaxV);
+    const fv = num(inversor.specs.potenciaFvMaxW);
+    if (vmax && voc) {
+      confira.push(
+        `A fileira: pela divisão simples, cabem até ${n(Math.floor(vmax / voc))} placas dessas em série nos ${n(vmax)} V de entrada do ${inversor.nome} (Voc de ${n(voc, 2)} V cada). É o teto: a Voc sobe no frio, e o projeto desconta isso.`,
+      );
+    } else {
+      confira.push(`A ficha do ${inversor.nome} não traz a tensão máxima das placas; sem ela não há conta de fileira.`);
+    }
+    if (fv && qtd * w(a) > fv) {
+      aviso = `As ${n(qtd)} placas indicadas somam ${n(qtd * w(a))} Wp, acima dos ${n(fv)} W de placas que a ficha do ${inversor.nome} declara na entrada.`;
+    }
+  }
+  confira.push("A tensão máxima do sistema na ficha da placa, que limita a fileira inteira, e a faixa do MPPT do inversor, onde a soma das Vmp precisa cair.");
+  return {
+    aviso,
+    confira,
+    produto: a.slug,
+    qtd,
+    porque: `Entre as ${n(todas.length)} fichas de painel do site, a de potência mais próxima dos ${n(placaWp)} Wp informados é o ${a.nome}. Com os Wp dela: ${frase(a)}.`,
+    alternativa: resto[0] ? { produto: resto[0].slug, motivo: frase(resto[0]) } : undefined,
+  };
+}
+
 export function montarProjetoBackup(r: RespostasBackup, baseTodas: Record<string, Produto> = {}): ProjetoBackup {
   const base = Object.values(baseTodas);
   const c = contaDoBackup(r);
@@ -328,15 +370,20 @@ export function montarProjetoBackup(r: RespostasBackup, baseTodas: Record<string
       inv.especificacao = `${inv.especificacao!.replace(/\.$/, "")}, e entrada de placas de pelo menos ${n(placas * r.placaWp)} Wp.`;
       inv.confira = [`A entrada de placas do inversor, que precisa aceitar os ${n(placas * r.placaWp)} Wp do projeto e a tensão da fileira.`, ...(inv.confira ?? [])];
       motivos.push(`Em 24 horas a mesma carga consome ${n(dia)} Wh. Cada placa de ${n(r.placaWp)} Wp, com ${n(r.hsp, 2)} horas de sol pleno, gera no máximo ${n(porPlaca)} Wh por dia.`);
+      const pl = indicarPlaca(dia, r.placaWp, r.hsp, invIndicado.produto ? baseTodas[invIndicado.produto] : undefined, base);
+      if (pl.aviso) avisos.push(pl.aviso);
       itens.push({
         id: "placas",
         grupo: "solar",
         papel: "Placa solar",
-        qtd: placas,
+        qtd: pl.qtd ?? placas,
+        produto: pl.produto,
+        alternativa: pl.alternativa,
         especificacao: `${n(placas)} ${placas === 1 ? "placa" : "placas"} de ${n(r.placaWp)} Wp, ${n(placas * r.placaWp)} Wp ao todo, para repor os ${n(dia)} Wh que a carga consome por dia.`,
-        porque: `${n(dia)} Wh por dia ÷ ${n(porPlaca)} Wh por placa.`,
-        regra: "Geração por placa = potência em Wp × horas de sol pleno. É o teto: a conta não desconta perda nenhuma, e a geração real é menor.",
+        porque: `${n(dia)} Wh por dia ÷ ${n(porPlaca)} Wh por placa de ${n(r.placaWp)} Wp dá ${n(placas)}.${pl.porque ? ` ${pl.porque}` : ""}`,
+        regra: `Geração por placa = potência em Wp × horas de sol pleno. É o teto: a conta não desconta perda nenhuma, e a geração real é menor.${pl.produto ? " Entre as placas da base, a de potência mais próxima da que você informou." : ""}`,
         confira: [
+          ...pl.confira,
           "As perdas do sistema (temperatura, sujeira, cabos, inversor), que o projeto de um integrador desconta.",
           "As horas de sol pleno do pior mês do ano no seu endereço, e não a média anual.",
         ],
@@ -354,7 +401,7 @@ export function montarProjetoBackup(r: RespostasBackup, baseTodas: Record<string
         porque: `A quantidade depende da placa e do sol do seu endereço, que você ainda não informou. O número ao lado é o pior caso da grade: placas de ${GRADE_WP[0]} Wp com ${GRADE_HSP[0]} horas de sol pleno.`,
         regra: "Placas = consumo de um dia ÷ (potência da placa em Wp × horas de sol pleno). Os Wp e as horas da grade são valores redondos, só para a ordem de grandeza; a conta não desconta perda nenhuma.",
         confira: [
-          "A potência da placa que você vai comprar e as horas de sol pleno do pior mês no seu endereço: com os dois, volte e informe para ter a conta exata.",
+          "A potência da placa que você vai comprar e as horas de sol pleno do pior mês no seu endereço: com os dois, volte e informe para ter a conta exata e a indicação de um módulo entre as fichas do site.",
           "A potência de placas que o inversor híbrido aceita na entrada, que precisa cobrir a soma das placas.",
           "As perdas do sistema (temperatura, sujeira, cabos, inversor), que o projeto de um integrador desconta.",
         ],

@@ -6436,7 +6436,43 @@ export const camposInversor: Campo[] = [
   { chave: "garantia", rotulo: "Garantia declarada", grupo: "Instalação", tipo: "texto", ajuda: "Nenhum dos seis documentos declara garantia no Brasil nem registro no Inmetro.", contaTransparencia: true },
 ];
 
+/**
+ * Painéis solares, desde 02/12/2026, para o simulador de backup ter placa a
+ * indicar. É a primeira categoria só com Mercado Livre: na Amazon Brasil os
+ * módulos com ficha de fabricante não tinham oferta. O eixo é a tensão de
+ * circuito aberto, que decide quantas placas cabem na fileira do inversor.
+ */
+export const camposPainelSolar: Campo[] = [
+  { chave: "potenciaW", rotulo: "Potência máxima", grupo: "Potência", tipo: "numero", unidade: "Wp", melhor: "maior", filtro: "faixa", ajuda: "O que o módulo entrega na condição padrão de ensaio: 1.000 W/m² de sol e célula a 25 °C. No telhado, com a célula quente, entrega menos.", contaTransparencia: true },
+  { chave: "tolerancia", rotulo: "Tolerância de potência", grupo: "Potência", tipo: "texto", contaTransparencia: true },
+  { chave: "eficienciaPct", rotulo: "Eficiência do módulo", grupo: "Potência", tipo: "numero", unidade: "%", melhor: "maior", ajuda: "Potência dividida pela área. Importa quando o telhado é pequeno; não muda a energia que uma placa de mesma potência gera.", contaTransparencia: true },
+  { chave: "tecnologia", rotulo: "Tecnologia da célula", grupo: "Potência", tipo: "texto", contaTransparencia: true },
+  { chave: "celulas", rotulo: "Células", grupo: "Potência", tipo: "numero", contaTransparencia: true },
+  { chave: "bifacial", rotulo: "Bifacial", grupo: "Potência", tipo: "texto", ajuda: "Módulo que também gera pela face de trás. O ganho depende do que há atrás dele, e a potência nominal conta só a frente." },
+  { chave: "vocV", rotulo: "Tensão de circuito aberto (Voc)", grupo: "Elétrica", tipo: "numero", unidade: "V", ajuda: "A tensão com o módulo desligado de tudo. É a que se soma na fileira e se compara com o limite da entrada do inversor, e ela sobe no frio.", contaTransparencia: true },
+  { chave: "vmpV", rotulo: "Tensão em potência máxima (Vmp)", grupo: "Elétrica", tipo: "numero", unidade: "V", ajuda: "A tensão em que o módulo trabalha. A soma da fileira precisa cair dentro da faixa do MPPT do inversor.", contaTransparencia: true },
+  { chave: "iscA", rotulo: "Corrente de curto-circuito (Isc)", grupo: "Elétrica", tipo: "numero", unidade: "A", contaTransparencia: true },
+  { chave: "impA", rotulo: "Corrente em potência máxima (Imp)", grupo: "Elétrica", tipo: "numero", unidade: "A", contaTransparencia: true },
+  { chave: "tensaoSistemaV", rotulo: "Tensão máxima do sistema", grupo: "Elétrica", tipo: "numero", unidade: "V", melhor: "maior", ajuda: "O teto de tensão da fileira inteira, pela isolação do módulo. Não é a tensão que ele gera: em cinco dos oito anúncios lidos, o campo com esse nome trazia a Vmp.", contaTransparencia: true },
+  { chave: "fusivelSerieA", rotulo: "Fusível máximo em série", grupo: "Elétrica", tipo: "numero", unidade: "A", contaTransparencia: true },
+  { chave: "coefPmax", rotulo: "Coeficiente de temperatura da potência", grupo: "Temperatura", tipo: "texto", ajuda: "Quanto a potência cai a cada grau acima de 25 °C na célula. Quanto mais perto de zero, menos o calor tira.", contaTransparencia: true },
+  { chave: "coefVoc", rotulo: "Coeficiente de temperatura da Voc", grupo: "Temperatura", tipo: "texto", contaTransparencia: true },
+  { chave: "noct", rotulo: "Temperatura nominal de operação", grupo: "Temperatura", tipo: "texto", contaTransparencia: true },
+  { chave: "dimensoesMm", rotulo: "Dimensões", grupo: "Instalação", tipo: "texto", unidade: "mm", contaTransparencia: true },
+  { chave: "pesoKg", rotulo: "Peso", grupo: "Instalação", tipo: "numero", unidade: "kg", melhor: "menor", contaTransparencia: true },
+  { chave: "vidro", rotulo: "Vidro", grupo: "Instalação", tipo: "texto", contaTransparencia: true },
+  { chave: "caixaJuncao", rotulo: "Caixa de junção", grupo: "Instalação", tipo: "texto", contaTransparencia: true },
+  { chave: "conector", rotulo: "Conector", grupo: "Instalação", tipo: "texto", contaTransparencia: true },
+  { chave: "cabo", rotulo: "Cabo", grupo: "Instalação", tipo: "texto", contaTransparencia: true },
+  { chave: "cargaMecanica", rotulo: "Carga mecânica", grupo: "Instalação", tipo: "texto", contaTransparencia: true },
+  { chave: "garantiaProduto", rotulo: "Garantia do produto", grupo: "Garantia", tipo: "texto", contaTransparencia: true },
+  { chave: "garantiaPotencia", rotulo: "Garantia de potência", grupo: "Garantia", tipo: "texto", ajuda: "Quanto da potência o fabricante garante ao fim de quantos anos. Sete das oito fichas declaram; o percentual final, seis.", contaTransparencia: true },
+  { chave: "degradacao", rotulo: "Degradação declarada", grupo: "Garantia", tipo: "texto", contaTransparencia: true },
+  { chave: "inmetro", rotulo: "Inmetro", grupo: "Garantia", tipo: "texto", ajuda: "Uma das oito fichas vem com o número do registro publicado pelo fabricante. As demais citam o selo, sem número, ou não citam.", contaTransparencia: true },
+];
+
 export const camposPorCategoria: Record<string, Campo[]> = {
+  "paineis-solares": camposPainelSolar,
   inversores: camposInversor,
   "baterias-estacionarias": camposBateriaEstacionaria,
   tvs: camposTv,
@@ -6751,6 +6787,7 @@ export function iconeDo(chave: string): string {
 
 /** Ícone de cada categoria — trilho de navegação, mídia sem foto, cards. */
 const ICONE_POR_CATEGORIA: Record<string, string> = {
+  "paineis-solares": "raio",
   inversores: "raio",
   "baterias-estacionarias": "bateria",
   tvs: "display",
@@ -7024,6 +7061,7 @@ const DESTAQUES_POR_CATEGORIA: Record<string, string[]> = {
   monitores: ["telaPol", "taxaHz", "painel"],
   tvs: ["telaPol", "resolucao", "consumoW"],
   inversores: ["potenciaW", "tensaoSaida", "tensaoBateria"],
+  "paineis-solares": ["potenciaW", "vocV", "pesoKg"],
   "baterias-estacionarias": ["capacidadeC20Ah", "tensaoNominalV", "garantiaMeses"],
   liquidificadores: ["capacidadeUtilL", "potenciaW", "velocidades"],
   cafeteiras: ["capacidadeL", "xicaras", "materialJarra"],

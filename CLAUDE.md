@@ -375,11 +375,36 @@ Console: quase toda busca que traz o site é "modelo + ficha técnica"):
   saída (três só 230 V, dois só 120 V, um 110 e 220 V; nenhum fala em 127);
   garantia no Brasil e Inmetro, 0 de 6; três anúncios divergem do manual.
   *Painéis*: na Amazon só um módulo com ficha estava em estoque (Callsun 100 W,
-  importado); Canadian, Resun, Znshine e ERA tinham anúncio sem oferta. Abrir
-  pede escolher pelo Mercado Livre, com link gerado pela barra de afiliados.
+  importado); Canadian, Resun, Znshine e ERA tinham anúncio sem oferta. A
+  categoria abriu em 02/12/2026 pelo Mercado Livre (item abaixo).
   O simulador de backup indica bateria (só a que escreve tensão nominal; Wh é
   conta nossa) e inversor (menor que cabe, na tensão da casa); regra em
   `lib/simulador-backup.ts`.
+- **Painéis solares abriu em 02/12/2026, com 8 fichas de seis marcas, e é a
+  primeira categoria só com Mercado Livre.** SGV Solar SF-M16/144 450 W, Ronma
+  RM-585W-182M/144TB, Trina TSM-565DEG19RC.20, Ztroon ZTP-450MI-G2,
+  ZTP-310MI-G2 e ZTP-100MI, Maxeon SPR-MAX6-425-BLK e Resun RS7E-210M. Regra de
+  escolha: módulo avulso à venda no Mercado Livre naquele dia, cujo anúncio
+  traz o código do modelo (ou números que só uma ficha tem: o Resun entrou
+  pela Vmp, Voc, células e eficiência) e cujo fabricante publica o datasheet.
+  Fora: ERA RA72HC 590 e Renepv 585 (o site do fabricante não tem a ficha
+  dessa potência; a que existe está no CDN de uma distribuidora), TSUN 625 (o
+  código RIO… não existe no site da TSUN), ERA RC66 640 (três variantes com a
+  mesma tabela) e os anúncios só com a potência no campo de modelo (Znshine,
+  Jinko, Longi, Astronergy, Osda, Risen). **O eixo é a Voc, de 20,61 a 51,5 V:
+  ela decide quantas placas cabem na fileira do inversor.** Achados: em 5 dos
+  8 anúncios o campo "tensão máxima do sistema" traz a Vmp; número do registro
+  no Inmetro, 1 de 8 (Ztroon ZTP-100MI); garantia de produto de 12 meses (SGV)
+  a 15 anos, e a da Maxeon vale só para EUA, Canadá e Porto Rico; três anúncios
+  divergem da ficha no peso. A Ztroon é marca da NeoSolar, e o site dela é a
+  fonte de fabricante dessa marca (não de outras). O datasheet da Ronma fica no
+  Google Drive, aberto pelo site da Ronma no Brasil. Sem link da Amazon, a
+  ligação ficha–conteúdo passou a valer também pelo link do Mercado Livre
+  (`mesmaLoja` em `lib/conteudo.ts`). O gerador em lote de links aceita
+  anúncio `/up/MLBU…`, não só catálogo `/p/MLB…`. O simulador de backup indica
+  a placa de potência mais próxima da informada e faz a conta de fileira
+  (limite de tensão do inversor ÷ Voc, sem correção de frio, dito na página);
+  sem potência e horas de sol informadas, não indica placa.
 - **TVs abriu em 01/12/2026, com 8 fichas de quatro marcas.** Samsung 3, LG 2,
   TCL 2, Philco 1 — oito das dez mais vendidas da Amazon naquele dia. Abriu a
   pedido do Allan, para o simulador de backup ter o consumo declarado de TV.

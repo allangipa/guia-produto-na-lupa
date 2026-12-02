@@ -60,7 +60,7 @@ export function SimuladorBackup({
         avisos={projeto.avisos}
         itens={projeto.itens}
         grupos={GRUPOS_BACKUP}
-        nota="Todos os números de entrada são os que você informou. Bateria e inversor são indicados entre as fichas do site; placa solar ainda não tem ficha, e sai só com a especificação."
+        nota="Todos os números de entrada são os que você informou. Bateria, inversor e placa são indicados entre as fichas do site; a placa só é indicada quando você informa a potência e as horas de sol."
         base={base}
         tituloRef={titulo}
         aoAjustar={() => {

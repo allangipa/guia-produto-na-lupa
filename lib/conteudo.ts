@@ -375,18 +375,25 @@ export function asinDe(url?: string): string | undefined {
  * análise, escolha do guia. Link que aparece só na lista de fontes não entra,
  * porque citar a página de um produto não é falar dele.
  */
-export function conteudoDoProduto(amazonUrl?: string) {
-  const alvo = asinDe(amazonUrl);
+/**
+ * A mesma loja nos dois lados? Pelo ASIN, na Amazon; na falta dele, pelo link
+ * do Mercado Livre, que é copiado inteiro da base para o frontmatter. Existe
+ * desde 02/12/2026, quando painéis solares abriu só com Mercado Livre: sem
+ * isto, a ficha de um painel não acharia o guia que a cita.
+ */
+function mesmaLoja(a: Loja | undefined, b: Loja | undefined): boolean {
+  const asin = asinDe(a?.amazon);
+  if (asin) return asinDe(b?.amazon) === asin;
+  return !!a?.mercadolivre && a.mercadolivre === b?.mercadolivre;
+}
+
+export function conteudoDoProduto(lojas?: Loja) {
   const vazio = { reviews: [] as Review[], comparativos: [] as Comparativo[], guias: [] as Guia[] };
-  if (!alvo) return vazio;
+  if (!asinDe(lojas?.amazon) && !lojas?.mercadolivre) return vazio;
   return {
-    reviews: todosOsReviews().filter((r) => asinDe(r.produto.lojas.amazon) === alvo),
-    comparativos: todosOsComparativos().filter((c) =>
-      c.concorrentes.some((x) => asinDe(x.lojas.amazon) === alvo),
-    ),
-    guias: todosOsGuias().filter((g) =>
-      g.escolhas.some((e) => asinDe(e.lojas.amazon) === alvo),
-    ),
+    reviews: todosOsReviews().filter((r) => mesmaLoja(lojas, r.produto.lojas)),
+    comparativos: todosOsComparativos().filter((c) => c.concorrentes.some((x) => mesmaLoja(lojas, x.lojas))),
+    guias: todosOsGuias().filter((g) => g.escolhas.some((e) => mesmaLoja(lojas, e.lojas))),
   };
 }
 
@@ -419,9 +426,8 @@ export function produtoDaBase(
 ) {
   const base = todosOsProdutos();
   for (const l of lojas) {
-    const alvo = asinDe(l?.amazon);
-    if (!alvo) continue;
-    const achado = base.find((p) => asinDe(p.lojas.amazon) === alvo);
+    if (!asinDe(l?.amazon) && !l?.mercadolivre) continue;
+    const achado = base.find((p) => mesmaLoja(l, p.lojas));
     if (achado) return achado;
   }
   for (const n of nomes) {
@@ -439,9 +445,8 @@ export function fotoDaBase(
   // pode casar e não ter foto, e nesse caso a próxima referência ainda vale.
   const base = todosOsProdutos();
   for (const l of lojas) {
-    const alvo = asinDe(l?.amazon);
-    if (!alvo) continue;
-    const achado = base.find((p) => asinDe(p.lojas.amazon) === alvo);
+    if (!asinDe(l?.amazon) && !l?.mercadolivre) continue;
+    const achado = base.find((p) => mesmaLoja(l, p.lojas));
     if (achado?.imagem) return achado.imagem;
   }
   for (const n of nomes) {

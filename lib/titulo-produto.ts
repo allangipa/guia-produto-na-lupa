@@ -39,6 +39,7 @@ const TERMOS: Record<string, string[]> = {
   monitores: ["Hz", "resposta", "painel"],
   tvs: ["tela", "resolução", "consumo"],
   inversores: ["potência", "tensão de saída", "bateria"],
+  "paineis-solares": ["potência", "tensão de circuito aberto", "peso"],
   "baterias-estacionarias": ["capacidade", "tensão", "garantia"],
   nobreaks: ["potência", "autonomia", "PFC"],
   perifericos: ["conexão", "garantia"],
