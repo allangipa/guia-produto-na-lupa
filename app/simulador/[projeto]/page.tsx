@@ -18,6 +18,7 @@ import { SimuladorAirfryer } from "@/components/simulador-airfryer";
 import { SimuladorRefil } from "@/components/simulador-refil";
 import { SimuladorCooktop } from "@/components/simulador-cooktop";
 import { SimuladorBackup } from "@/components/simulador-backup";
+import { SimuladorEletricista } from "@/components/simulador-eletricista";
 import { NOTA_DOS_EXEMPLOS, exemplosDeBackup } from "@/lib/simulador-backup-exemplos";
 
 type Params = { params: Promise<{ projeto: string }> };
@@ -84,6 +85,8 @@ function Ferramenta({ foco, base }: { foco: Foco; base: Record<string, Produto> 
       return <SimuladorRefil base={base} />;
     case "cooktop":
       return <SimuladorCooktop base={base} />;
+    case "eletricista":
+      return <SimuladorEletricista base={base} />;
     case "backup":
       return (
         <SimuladorBackup
@@ -171,7 +174,7 @@ export default async function PaginaFerramenta({ params }: Params) {
         <div className="mt-4">
           {pagina.semProdutos ? (
             <p className="text-[0.85rem] text-tinta-suave">
-              Conta com os seus números · Atualizada em {dataLegivel(atualizadoEm)} · Sem link de loja
+              {pagina.semProdutos.linha} · Atualizada em {dataLegivel(atualizadoEm)} · Sem link de loja
             </p>
           ) : (
             <Divulgacao atualizadoEm={dataLegivel(atualizadoEm)} />
@@ -189,7 +192,21 @@ export default async function PaginaFerramenta({ params }: Params) {
           <p key={t} className="mt-2">{t}</p>
         ))}
         {pagina.semProdutos ? (
-          <p className="mt-2">{pagina.semProdutos.texto}</p>
+          <>
+            <p className="mt-2">{pagina.semProdutos.texto}</p>
+            {pagina.semProdutos.fontes && (
+              <ul className="mt-2 list-disc space-y-1 pl-5">
+                {pagina.semProdutos.fontes.map((f) => (
+                  <li key={f.url}>
+                    <a href={f.url} rel="nofollow noopener" target="_blank" className="underline underline-offset-4">
+                      {f.titulo}
+                    </a>
+                    , consultado em {dataLegivel(pagina.semProdutos!.atualizadoEm)}.
+                  </li>
+                ))}
+              </ul>
+            )}
+          </>
         ) : (
           <p className="mt-2">
             Cada justificativa da lista é o que o fabricante declara, e não teste

@@ -21,6 +21,7 @@ export const CATEGORIAS_DO_FOCO: Record<Foco, string[]> = {
   cooktop: ["cooktops"],
   // Sem ficha de bateria, inversor híbrido ou placa: a lista sai só com especificação.
   backup: [],
+  eletricista: [],
 };
 
 /**

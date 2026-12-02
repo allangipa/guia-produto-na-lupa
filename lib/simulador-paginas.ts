@@ -5,6 +5,15 @@ import { mesesNaCasa } from "./simulador-refil";
 import { COBERTURA, KIT_VENDIDO } from "./simulador-wifi";
 import { calcularAutonomia } from "./simulador-backup";
 import { NOTA_DOS_EXEMPLOS, exemplosDeBackup } from "./simulador-backup-exemplos";
+import {
+  CONSULTADAS_EM,
+  DISJUNTORES,
+  FATOR_AGRUPAMENTO,
+  FATOR_TEMPERATURA,
+  FONTE_CABOS,
+  FONTE_DISJUNTOR,
+  SECOES,
+} from "./simulador-eletricista";
 
 /**
  * O texto e a tabela de cada página do simulador, desde 29/09/2026. Só roda
@@ -38,7 +47,7 @@ export type PaginaFerramenta = {
    * data que a página mostra e o parágrafo que troca o "só recomenda produto
    * com ficha", que ali seria falso.
    */
-  semProdutos?: { atualizadoEm: string; texto: string };
+  semProdutos?: { atualizadoEm: string; texto: string; linha: string; fontes?: { titulo: string; url: string }[] };
 };
 
 export const PAGINAS: Record<Foco, PaginaFerramenta> = {
@@ -156,8 +165,29 @@ export const PAGINAS: Record<Foco, PaginaFerramenta> = {
     categoria: { slug: "nobreaks", nome: "Nobreaks" },
     semProdutos: {
       atualizadoEm: "2026-12-01",
+      linha: "Conta com os seus números",
       texto:
         "Esta ferramenta não indica modelo: o site ainda não tem ficha de bateria estacionária, de inversor híbrido nem de placa solar. Nenhum valor típico vem preenchido, porque não há fonte para ele; todo número da conta é o que você digita, da etiqueta ou da ficha do que vai comprar. O resultado é o mínimo que a aritmética dá, sem folga, e não substitui o projeto de um profissional habilitado.",
+    },
+  },
+  eletricista: {
+    seo: "Calculadora de cabo e disjuntor: seção e queda de tensão",
+    h1: "Área do eletricista: cabo, queda de tensão e disjuntor",
+    descricao:
+      "Dimensione um circuito: corrente de projeto, seção do cabo pela capacidade e pela queda de tensão, e o disjuntor certo para o cabo, com a fonte de cada tabela.",
+    intro: [
+      "Um circuito por vez: a carga, a tensão e o comprimento entram, e saem a corrente de projeto, a seção do cabo de cobre e a corrente nominal do disjuntor. Cada número de tabela aparece na página, com a fonte de onde foi copiado.",
+      "A seção sai de três critérios, e vale a maior: a seção mínima do tipo de circuito, a capacidade de condução de corrente — já com os fatores de temperatura e de agrupamento — e a queda de tensão no comprimento informado. O disjuntor é o menor valor da série que fica entre a corrente de projeto e a capacidade do cabo.",
+      "As tabelas são as do guia de dimensionamento da Prysmian, que declara reproduzir as da NBR 5410:2004, e a condição do disjuntor é a do catálogo de minidisjuntores da Siemens. O site não consultou o texto da norma, e por isso cita o fabricante que a reproduz.",
+    ],
+    guia: { slug: "cooktops-inducao", nome: "Guia de cooktops de indução" },
+    categoria: { slug: "cooktops", nome: "Cooktops de indução" },
+    semProdutos: {
+      atualizadoEm: CONSULTADAS_EM,
+      linha: "Tabelas de fabricante, com a fonte",
+      texto:
+        "A conta cobre um caso só: cabo de cobre com isolação de PVC a 70 °C, em eletroduto embutido em alvenaria ou aparente (método de referência B1), de 1,5 a 35 mm². Ela não verifica curto-circuito, proteção contra choque, DR, neutro nem condutor de proteção, e a queda de tensão usa só a resistência do condutor, sem a reatância da linha. É ferramenta de conferência para quem faz a instalação, e não substitui o projeto nem a norma. O site ainda não tem ficha de cabo nem de disjuntor, e a lista não indica modelo.",
+      fontes: [FONTE_CABOS, FONTE_DISJUNTOR],
     },
   },
 };
@@ -195,6 +225,35 @@ export function tabelasDoFoco(foco: Foco, base: Record<string, Produto>): Tabela
   const produtos = (cat: string) => Object.values(base).filter((p) => p.categoria === cat).sort(porMarca);
 
   switch (foco) {
+    case "eletricista": {
+      const temps = Object.keys(FATOR_TEMPERATURA).map(Number).sort((a, b) => a - b);
+      return [
+        {
+          titulo: "Capacidade de condução de corrente, método B1",
+          nota: "Cobre, isolação de PVC, 70 °C no condutor e 30 °C no ambiente, condutores isolados em eletroduto. Tabela 7 do guia da Prysmian, que a apresenta como a tabela 36 da NBR 5410:2004. A resistência é a da tabela 18 do mesmo guia, cobre flexível, em corrente contínua a 20 °C.",
+          cabecalho: ["Seção", "2 condutores carregados", "3 condutores carregados", "Resistência a 20 °C"],
+          linhas: SECOES.map((s) => ({ celulas: [`${n(s.mm2)} mm²`, `${n(s.b1[2])} A`, `${n(s.b1[3])} A`, `${n(s.r20, 3)} Ω/km`] })),
+        },
+        {
+          titulo: "Fator de correção pela temperatura ambiente",
+          nota: "Isolação de PVC, linhas não subterrâneas. Tabela 11 do guia da Prysmian (tabela 40 da NBR 5410:2004). Multiplica a capacidade de condução.",
+          cabecalho: ["Temperatura", "Fator"],
+          linhas: temps.map((t) => ({ celulas: [`${t} °C`, n(FATOR_TEMPERATURA[t], 2)] })),
+        },
+        {
+          titulo: "Fator de correção por agrupamento de circuitos",
+          nota: "Condutores em feixe ou em conduto fechado. Tabela 13 do guia da Prysmian (tabela 42 da NBR 5410:2004). Multiplica a capacidade de condução.",
+          cabecalho: ["Circuitos no eletroduto", "Fator"],
+          linhas: FATOR_AGRUPAMENTO.map((f, i) => ({ celulas: [i === 8 ? "9 a 11" : String(i + 1), n(f, 2)] })),
+        },
+        {
+          titulo: "Correntes nominais de disjuntor usadas na conta",
+          nota: "Linha 5SL6 do catálogo de minidisjuntores da Siemens, curvas B e C, de 6 a 63 A. A condição de sobrecarga do mesmo catálogo: IB ≤ In ≤ Iz e I2 ≤ 1,45 Iz.",
+          cabecalho: ["Corrente nominal (In)"],
+          linhas: DISJUNTORES.map((d) => ({ celulas: [`${d} A`] })),
+        },
+      ];
+    }
     case "backup": {
       const energias = [1000, 2500, 5000, 10000];
       const cargas = [100, 200, 500, 1000, 2000];

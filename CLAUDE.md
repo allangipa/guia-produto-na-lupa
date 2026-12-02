@@ -360,6 +360,14 @@ Console: quase toda busca que traz o site é "modelo + ficha técnica"):
   ferramentas do simulador, `WebPage` (WebApplication exige nota agregada). O
   Product da ficha volta quando houver preço da API com horário da consulta.
 - Divulgação de afiliado acima da dobra em toda página de conteúdo.
+- **Simulador sem produto, desde 01/12/2026.** Dois projetos do /simulador
+  não indicam modelo, porque a base não tem ficha: o backup residencial
+  (bateria, inversor híbrido e placas; todo número é digitado pelo leitor,
+  sem valor típico e sem folga) e a área do eletricista (cabo e disjuntor).
+  A área do eletricista muda a regra antiga de não indicar fio nem
+  disjuntor, por decisão do Allan; as tabelas são do guia da Prysmian e do
+  catálogo da Siemens, com link na página, e nunca de memória. Detalhe em
+  `docs/simulador.md`.
 - **Seção /cursos, desde 29/11/2026.** O Allan pediu uma parte do site para
   infoproduto. `/cursos` é o índice e `/cursos/[id]` a ficha de cada curso,
   com o mesmo bloco `CursoHotmart` do guia (um CTA só). Só entra curso com

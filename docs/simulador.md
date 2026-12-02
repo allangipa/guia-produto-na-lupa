@@ -329,3 +329,33 @@ não escreve preço e não tem ficha de bateria).
   "Pequena", "média" e "grande" são o tamanho da lista, e a página diz que é
   exemplo, não medida. Iluminação, roteador e TV ficam em branco: nenhuma
   ficha declara. Slug que sair da base quebra o build.
+
+## Área do eletricista (01/12/2026)
+
+Décimo projeto do /simulador, em `/simulador/eletricista`
+(`lib/simulador-eletricista.ts`, `components/simulador-eletricista.tsx`).
+**Muda uma regra antiga**: até aqui o site não indicava fio nem disjuntor (ver
+o cooktop, acima). O Allan pediu a área do eletricista e, perguntado se era
+só conta física ou também tabela, respondeu "Com fio e disjuntor".
+
+- **Fonte de cada tabela.** O site não tem a NBR 5410 (é paga). As tabelas
+  vêm do Guia de Dimensionamento de Cabos para Baixa Tensão da Prysmian,
+  versão 9/2020, que declara reproduzir as tabelas 36, 40 e 42 e os itens
+  6.2.6 e 6.2.7 da NBR 5410:2004: capacidade de condução B1 (tabela 7 do
+  guia), seção mínima (tabela 2), fator de temperatura (tabela 11), fator de
+  agrupamento (tabela 13), resistência a 20 °C (tabela 18, cobre classe 5) e
+  o teto de 4% de queda nos circuitos terminais. A condição IB ≤ In ≤ Iz e a
+  série de 6 a 63 A são do catálogo de minidisjuntores da Siemens, janeiro
+  de 2022 (linha 5SL6). Os dois PDFs foram lidos em 01/12/2026; a página
+  linka os dois e diz que cita o fabricante, não a norma.
+- **Um caso só.** Cobre, PVC 70 °C, método B1, de 1,5 a 35 mm². Outro método
+  de instalação exige copiar outra coluna da mesma tabela.
+- **O que não faz, e diz.** Curto-circuito, choque, DR, neutro e PE. A queda
+  de tensão usa só a resistência a 70 °C (R20 × 1,1965), sem a reatância: as
+  tabelas prontas de V/A.km do guia perderam o cabeçalho na extração do PDF
+  e não deu para saber qual coluna é o eletroduto. Conferido contra elas: em
+  2,5 mm², FP 0,95, a conta dá 16,85 e a tabela 16,93 V/A.km.
+- **Sem folga nossa**, e o disjuntor é o menor In entre IB e Iz; se nenhum
+  cabe, a seção sobe um degrau e a lista avisa.
+- A cooktop continua sem indicar fio nem disjuntor; se for ligar as duas,
+  é decisão à parte.

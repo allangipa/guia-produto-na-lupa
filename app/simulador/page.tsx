@@ -9,7 +9,7 @@ import { RedirecionaProjeto } from "@/components/simulador-redireciona";
 export const metadata: Metadata = {
   title: tituloSeo("Simulador de compra: monte o projeto e veja o que comprar"),
   description:
-    "Nove ferramentas para montar o projeto antes de comprar: câmeras, Wi-Fi, automação, ar-condicionado, nobreak, air fryer, refil, cooktop e backup solar.",
+    "Dez ferramentas para montar o projeto antes de comprar: câmeras, Wi-Fi, automação, ar, nobreak, air fryer, refil, cooktop, backup solar e cabo e disjuntor.",
   alternates: { canonical: "/simulador" },
 };
 
