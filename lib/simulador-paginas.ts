@@ -159,7 +159,7 @@ export const PAGINAS: Record<Foco, PaginaFerramenta> = {
     intro: [
       "Quantas horas a bateria segura a casa depende de três números: a energia que ela guarda, quanto dessa energia pode ser usado e quanto os aparelhos puxam em média. O simulador faz a conta com os watts que você digita e devolve a bateria, o inversor e as placas que o projeto pede.",
       "A bateria sai da carga média — cada aparelho conta pelo tempo em que fica ligado — multiplicada pelas horas sem rede e dividida pela profundidade de descarga e pela eficiência do inversor. O inversor sai de outra soma: tudo ligado ao mesmo tempo, mais a partida do maior motor.",
-      "As placas entram pela energia de um dia: a carga média em 24 horas, dividida pelo que cada placa gera, que é a potência dela em Wp vezes as horas de sol pleno do lugar. É o teto da geração, sem perda nenhuma descontada.",
+      "As placas entram sempre, pela energia de um dia: a carga média em 24 horas, dividida pelo que cada placa gera, que é a potência dela em Wp vezes as horas de sol pleno do lugar. Sem esses dois números, a lista mostra uma grade com valores redondos. É o teto da geração, sem perda nenhuma descontada, e a soma das placas vira a entrada mínima do inversor.",
     ],
     guia: { slug: "nobreak-para-casa", nome: "Guia de nobreak para casa" },
     categoria: { slug: "nobreaks", nome: "Nobreaks" },
@@ -262,9 +262,9 @@ export function tabelasDoFoco(foco: Foco, base: Record<string, Produto>): Tabela
       return [
         ...exemplosDeBackup().map((e) => ({
           titulo: `${e.titulo}: um projeto de exemplo`,
-          nota: `${e.descricao} Só com esses aparelhos, a carga média é de ${n(e.resultado.mediaW)} W e a bateria para ${n(e.resultado.horas)} horas pede ${n(e.resultado.bateriaWh, 0)} Wh, sem desconto de profundidade de descarga nem de eficiência. É um exemplo montado com fichas do site, e não uma medida do consumo de casa nenhuma. ${NOTA_DOS_EXEMPLOS}`,
-          cabecalho: ["Aparelho", "Quantos", "O que a ficha declara", "Na conta, cada um"],
-          linhas: e.linhas.map((l) => ({ slug: l.slug, celulas: [`${l.papel} ${l.nome}`, String(l.qtd), l.declarado, `${n(l.watts)} W`] })),
+          nota: `${e.descricao} Só com esses aparelhos, tudo ligado soma ${n(e.resultado.simultaneaW, 0)} W, a carga média é de ${n(e.resultado.mediaW)} W e a bateria para ${n(e.resultado.horas)} horas pede ${n(e.resultado.bateriaWh, 0)} Wh, sem desconto de profundidade de descarga nem de eficiência. É um exemplo montado com fichas do site, e não uma medida do consumo de casa nenhuma. ${NOTA_DOS_EXEMPLOS}`,
+          cabecalho: ["Aparelho", "Quantos", "O que a ficha declara", "Na conta, cada um", "Tempo ligado"],
+          linhas: e.linhas.map((l) => ({ slug: l.slug, celulas: [`${l.papel} ${l.nome}`, String(l.qtd), l.declarado, `${n(l.watts)} W`, l.hipotese ? `${l.usoPct}%, por hipótese` : "O tempo todo"] })),
         })),
         {
           titulo: "Horas de autonomia por energia útil e carga média",

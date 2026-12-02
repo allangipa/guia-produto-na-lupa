@@ -152,11 +152,12 @@ export function SimuladorBackup({
         </fieldset>
 
         <Opcoes
-          titulo="O projeto vai ter placas solares?"
+          titulo="Já sabe a potência da placa e o sol do seu endereço?"
+          ajuda="As placas entram na lista de qualquer jeito. Sem esses dois números, a lista mostra uma grade de possibilidades."
           valor={r.solar}
           opcoes={[
-            { valor: false, rotulo: "Não, só bateria" },
-            { valor: true, rotulo: "Vai ter placas" },
+            { valor: false, rotulo: "Ainda não" },
+            { valor: true, rotulo: "Sei os dois" },
           ]}
           aoMudar={muda("solar")}
         />

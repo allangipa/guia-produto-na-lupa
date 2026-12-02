@@ -359,3 +359,16 @@ só conta física ou também tabela, respondeu "Com fio e disjuntor".
   cabe, a seção sobe um degrau e a lista avisa.
 - A cooktop continua sem indicar fio nem disjuntor; se for ligar as duas,
   é decisão à parte.
+
+### Backup: placas sempre e mais eletrodomésticos (01/12/2026, pedidos do Allan)
+
+- **Placas e inversor sempre sugeridos.** Sem Wp e horas de sol pleno, a
+  lista mostra uma grade (400, 500 e 600 Wp × 3, 4 e 5 h), dita como valores
+  redondos e não como medida de placa ou de lugar. Com os dois números, a
+  conta é exata e a soma das placas vira a entrada mínima do inversor.
+- **Exemplos com mais aparelhos.** Entraram purificador (kWh/mês), cafeteira
+  e air fryer (potência declarada, com tempo de uso de 1% e 2% do dia, escrito
+  como hipótese do exemplo). **TV não tem ficha no site**: a linha vai em
+  branco, com a quantidade do exemplo. **Micro-ondas ficou de fora**: a
+  ajuda do próprio campo diz que as fichas não distinguem potência da tomada
+  e potência no alimento. Para preencher a TV é preciso abrir a categoria.

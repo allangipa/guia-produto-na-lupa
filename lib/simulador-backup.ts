@@ -116,6 +116,15 @@ export const GRUPOS_BACKUP = [
   { grupo: "solar", titulo: "Placas solares" },
 ];
 
+/**
+ * A grade das placas, para quem ainda não sabe a placa nem o sol do lugar
+ * (pedido do Allan em 01/12/2026: sugerir as placas sempre). São valores
+ * redondos, escolhidos só para dar a ordem de grandeza: não são a potência de
+ * placa nenhuma nem o sol de lugar nenhum, e a lista diz isso.
+ */
+export const GRADE_WP = [400, 500, 600];
+export const GRADE_HSP = [3, 4, 5];
+
 /** Tensões de banco em que a energia é convertida para ampère-hora. */
 export const TENSOES_BANCO = [12, 24, 48];
 
@@ -195,11 +204,13 @@ export function montarProjetoBackup(r: RespostasBackup): ProjetoBackup {
     },
   ];
 
-  if (r.solar) {
+  {
     const dia = c.totalW * 24;
-    const porPlaca = r.placaWp * r.hsp;
+    const porPlaca = r.solar ? r.placaWp * r.hsp : 0;
     if (porPlaca > 0) {
       const placas = Math.ceil(dia / porPlaca);
+      const inv = itens.find((i) => i.id === "inversor")!;
+      inv.especificacao = `${inv.especificacao!.replace(/\.$/, "")}, e entrada de placas de pelo menos ${n(placas * r.placaWp)} Wp.`;
       motivos.push(`Em 24 horas a mesma carga consome ${n(dia)} Wh. Cada placa de ${n(r.placaWp)} Wp, com ${n(r.hsp, 2)} horas de sol pleno, gera no máximo ${n(porPlaca)} Wh por dia.`);
       itens.push({
         id: "placas",
@@ -215,7 +226,23 @@ export function montarProjetoBackup(r: RespostasBackup): ProjetoBackup {
         ],
       });
     } else {
-      avisos.push("Sem a potência da placa e as horas de sol pleno do lugar, as placas ficaram fora da lista.");
+      const conta = (wp: number, h: number) => Math.ceil(dia / (wp * h));
+      const pior = conta(GRADE_WP[0], GRADE_HSP[0]);
+      motivos.push(`Em 24 horas a mesma carga consome ${n(dia)} Wh, e é isso que as placas precisam repor para a bateria voltar cheia no dia seguinte.`);
+      itens.push({
+        id: "placas",
+        grupo: "solar",
+        papel: "Placa solar, no pior caso da grade",
+        qtd: pior,
+        especificacao: `Para repor ${n(dia)} Wh por dia: ${GRADE_WP.map((wp) => `com placas de ${wp} Wp, ${GRADE_HSP.map((h) => `${n(conta(wp, h))} a ${h} h de sol pleno`).join(", ")}`).join("; ")}.`,
+        porque: `A quantidade depende da placa e do sol do seu endereço, que você ainda não informou. O número ao lado é o pior caso da grade: placas de ${GRADE_WP[0]} Wp com ${GRADE_HSP[0]} horas de sol pleno.`,
+        regra: "Placas = consumo de um dia ÷ (potência da placa em Wp × horas de sol pleno). Os Wp e as horas da grade são valores redondos, só para a ordem de grandeza; a conta não desconta perda nenhuma.",
+        confira: [
+          "A potência da placa que você vai comprar e as horas de sol pleno do pior mês no seu endereço: com os dois, volte e informe para ter a conta exata.",
+          "A potência de placas que o inversor híbrido aceita na entrada, que precisa cobrir a soma das placas.",
+          "As perdas do sistema (temperatura, sujeira, cabos, inversor), que o projeto de um integrador desconta.",
+        ],
+      });
     }
   }
 

@@ -18,15 +18,24 @@ import { RESPOSTAS_BACKUP, montarProjetoBackup, contaDoBackup, energiaNominalWh,
  * Se uma ficha sair da base ou perder o campo, o build para.
  */
 
-type Peca = { slug: string; papel: string; qtd: number };
+/**
+ * `usoPct` só entra nos aparelhos de uso rápido (cafeteira, air fryer): é
+ * hipótese do exemplo, escrita como hipótese na tabela — 1% do dia são cerca
+ * de 15 minutos, 2% cerca de 30. Nenhuma ficha diz quanto tempo o aparelho
+ * fica ligado, e o leitor ajusta.
+ */
+type Peca = { slug: string; papel: string; qtd: number; usoPct?: number };
 
-const EXEMPLOS: { id: string; titulo: string; descricao: string; pecas: Peca[] }[] = [
+const EXEMPLOS: { id: string; titulo: string; descricao: string; tvs: number; pecas: Peca[] }[] = [
   {
     id: "pequena",
     titulo: "Casa pequena",
-    descricao: "Uma geladeira de uma porta, um ventilador de torre e um monitor: comida gelada e um ponto de trabalho durante a queda de luz.",
+    descricao: "Uma geladeira de uma porta, um purificador, uma cafeteira, um ventilador de torre e um monitor, mais uma TV para você preencher.",
+    tvs: 1,
     pecas: [
       { slug: "electrolux-re31", papel: "Geladeira", qtd: 1 },
+      { slug: "midea-slimpure-comp", papel: "Purificador", qtd: 1 },
+      { slug: "oster-ocaf300", papel: "Cafeteira", qtd: 1, usoPct: 1 },
       { slug: "mondial-vtr-01-b", papel: "Ventilador", qtd: 1 },
       { slug: "lg-24ms500", papel: "Monitor", qtd: 1 },
     ],
@@ -34,9 +43,13 @@ const EXEMPLOS: { id: string; titulo: string; descricao: string; pecas: Peca[] }
   {
     id: "media",
     titulo: "Casa média",
-    descricao: "Geladeira duplex, dois ventiladores de coluna, um monitor e um sistema de quatro câmeras com gravador e HD.",
+    descricao: "Geladeira duplex, purificador, cafeteira, air fryer, dois ventiladores de coluna, um monitor e quatro câmeras com gravador e HD, mais duas TVs para você preencher.",
+    tvs: 2,
     pecas: [
       { slug: "consul-crm44mb", papel: "Geladeira", qtd: 1 },
+      { slug: "midea-slimpure", papel: "Purificador", qtd: 1 },
+      { slug: "electrolux-ecm10", papel: "Cafeteira", qtd: 1, usoPct: 1 },
+      { slug: "philco-paf40a", papel: "Air fryer", qtd: 1, usoPct: 2 },
       { slug: "mallory-eolo", papel: "Ventilador", qtd: 2 },
       { slug: "lg-27ms500", papel: "Monitor", qtd: 1 },
       { slug: "intelbras-mhdx-1004-c", papel: "Gravador", qtd: 1 },
@@ -47,9 +60,13 @@ const EXEMPLOS: { id: string; titulo: string; descricao: string; pecas: Peca[] }
   {
     id: "grande",
     titulo: "Casa grande",
-    descricao: "Geladeira French Door, três ventiladores de coluna, dois monitores e oito câmeras com gravador e HD.",
+    descricao: "Geladeira French Door, purificador, cafeteira, air fryer, três ventiladores de coluna, dois monitores e oito câmeras com gravador e HD, mais três TVs para você preencher.",
+    tvs: 3,
     pecas: [
       { slug: "brastemp-bro85mk", papel: "Geladeira", qtd: 1 },
+      { slug: "ibbl-e-due", papel: "Purificador", qtd: 1 },
+      { slug: "electrolux-ecm25", papel: "Cafeteira", qtd: 1, usoPct: 1 },
+      { slug: "philips-walita-na341", papel: "Air fryer", qtd: 1, usoPct: 2 },
       { slug: "arno-x-treme-7", papel: "Ventilador", qtd: 3 },
       { slug: "aoc-u27b3a", papel: "Monitor", qtd: 2 },
       { slug: "intelbras-mhdx-1008-c", papel: "Gravador", qtd: 1 },
@@ -63,11 +80,11 @@ const EXEMPLOS: { id: string; titulo: string; descricao: string; pecas: Peca[] }
 const KWH_MES_PARA_W = 0.72;
 
 export const NOTA_DOS_EXEMPLOS =
-  "A geladeira entra pela média do consumo mensal declarado (kWh por mês ÷ 0,72). A ficha não publica a potência do compressor ligado nem a partida dele, e o inversor precisa dos dois: confira na etiqueta. O ventilador entra na potência máxima declarada. Iluminação, roteador e TV não têm consumo em ficha no site, e as linhas ficam em branco para você digitar.";
+  "A geladeira e o purificador entram pela média do consumo mensal declarado (kWh por mês ÷ 0,72). A ficha não publica a potência do compressor ligado nem a partida dele, e o inversor precisa dos dois: confira na etiqueta. O ventilador entra na potência máxima declarada. Cafeteira e air fryer entram na potência declarada e num tempo de uso que é hipótese do exemplo (1% do dia são cerca de 15 minutos; 2%, cerca de 30): ajuste, ou tire da lista o que não vai ligar na queda de luz. TV, iluminação e roteador não têm consumo em ficha no site, e as linhas ficam em branco para você digitar. O micro-ondas ficou de fora: as fichas não dizem se a potência declarada é a da tomada ou a que chega ao alimento.";
 
 const n = (v: number, casas = 1) => v.toLocaleString("pt-BR", { maximumFractionDigits: casas });
 
-export type LinhaExemplo = { slug: string; nome: string; papel: string; qtd: number; declarado: string; watts: number };
+export type LinhaExemplo = { slug: string; nome: string; papel: string; qtd: number; declarado: string; watts: number; usoPct: number; hipotese: boolean };
 
 export type ExemploBackup = {
   id: string;
@@ -86,7 +103,7 @@ function linha(p: Peca): LinhaExemplo {
   const num = (k: string) => (typeof s[k] === "number" ? (s[k] as number) : null);
   let declarado: string;
   let watts: number;
-  if (num("consumoKwhMes") != null && f.categoria === "geladeiras") {
+  if (num("consumoKwhMes") != null && (f.categoria === "geladeiras" || f.categoria === "purificadores")) {
     const kwh = num("consumoKwhMes")!;
     watts = kwh / KWH_MES_PARA_W;
     declarado = `${n(kwh)} kWh por mês`;
@@ -100,10 +117,11 @@ function linha(p: Peca): LinhaExemplo {
     throw new Error(`Exemplo de backup: a ficha "${p.slug}" não declara consumo nem potência. Troque em lib/simulador-backup-exemplos.ts.`);
   }
   const nome = f.nome.toLowerCase().includes(f.marca.toLowerCase()) ? f.nome : `${f.marca} ${f.nome}`;
-  return { slug: p.slug, nome, papel: p.papel, qtd: p.qtd, declarado, watts: Math.round(watts * 10) / 10 };
+  return { slug: p.slug, nome, papel: p.papel, qtd: p.qtd, declarado, watts: Math.round(watts * 10) / 10, usoPct: p.usoPct ?? 100, hipotese: p.usoPct != null };
 }
 
-const EM_BRANCO: Carga[] = [
+const emBranco = (tvs: number): Carga[] => [
+  { nome: "TV", qtd: tvs, potenciaW: 0, usoPct: 100, picoMult: 1 },
   { nome: "Iluminação", qtd: 1, potenciaW: 0, usoPct: 100, picoMult: 1 },
   { nome: "Roteador e modem", qtd: 1, potenciaW: 0, usoPct: 100, picoMult: 1 },
   { nome: "Outro aparelho", qtd: 0, potenciaW: 0, usoPct: 100, picoMult: 1 },
@@ -113,8 +131,8 @@ export function exemplosDeBackup(): ExemploBackup[] {
   return EXEMPLOS.map((e) => {
     const linhas = e.pecas.map(linha);
     const cargas: Carga[] = [
-      ...linhas.map((l) => ({ nome: `${l.papel} ${l.nome}`, slug: l.slug, qtd: l.qtd, potenciaW: l.watts, usoPct: 100, picoMult: 1 })),
-      ...EM_BRANCO,
+      ...linhas.map((l) => ({ nome: `${l.papel} ${l.nome}`, slug: l.slug, qtd: l.qtd, potenciaW: l.watts, usoPct: l.usoPct, picoMult: 1 })),
+      ...emBranco(e.tvs),
     ];
     const r = { ...RESPOSTAS_BACKUP, cargas };
     montarProjetoBackup(r); // se o motor quebrar com o exemplo, quebra no build
