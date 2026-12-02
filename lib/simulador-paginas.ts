@@ -3,6 +3,7 @@ import type { Foco } from "./simulador";
 import { calcularBtu, RESPOSTAS_AR } from "./simulador-ar";
 import { mesesNaCasa } from "./simulador-refil";
 import { COBERTURA, KIT_VENDIDO } from "./simulador-wifi";
+import { calcularAutonomia } from "./simulador-backup";
 
 /**
  * O texto e a tabela de cada página do simulador, desde 29/09/2026. Só roda
@@ -31,6 +32,12 @@ export type PaginaFerramenta = {
   /** Guia e categoria que a página indica no fim. */
   guia: { slug: string; nome: string };
   categoria: { slug: string; nome: string };
+  /**
+   * Só para ferramenta sem produto na base (o backup, desde 01/12/2026): a
+   * data que a página mostra e o parágrafo que troca o "só recomenda produto
+   * com ficha", que ali seria falso.
+   */
+  semProdutos?: { atualizadoEm: string; texto: string };
 };
 
 export const PAGINAS: Record<Foco, PaginaFerramenta> = {
@@ -134,6 +141,24 @@ export const PAGINAS: Record<Foco, PaginaFerramenta> = {
     guia: { slug: "casa-conectada", nome: "Guia de casa conectada" },
     categoria: { slug: "casa-conectada", nome: "Casa conectada" },
   },
+  backup: {
+    seo: "Simulador de backup residencial: bateria, inversor e solar",
+    h1: "Backup residencial: bateria, inversor híbrido e placas",
+    descricao:
+      "Dimensione o backup da casa pela sua carga: a bateria para as horas sem rede, a potência e o pico do inversor híbrido e quantas placas solares repõem o consumo.",
+    intro: [
+      "Quantas horas a bateria segura a casa depende de três números: a energia que ela guarda, quanto dessa energia pode ser usado e quanto os aparelhos puxam em média. O simulador faz a conta com os watts que você digita e devolve a bateria, o inversor e as placas que o projeto pede.",
+      "A bateria sai da carga média — cada aparelho conta pelo tempo em que fica ligado — multiplicada pelas horas sem rede e dividida pela profundidade de descarga e pela eficiência do inversor. O inversor sai de outra soma: tudo ligado ao mesmo tempo, mais a partida do maior motor.",
+      "As placas entram pela energia de um dia: a carga média em 24 horas, dividida pelo que cada placa gera, que é a potência dela em Wp vezes as horas de sol pleno do lugar. É o teto da geração, sem perda nenhuma descontada.",
+    ],
+    guia: { slug: "nobreak-para-casa", nome: "Guia de nobreak para casa" },
+    categoria: { slug: "nobreaks", nome: "Nobreaks" },
+    semProdutos: {
+      atualizadoEm: "2026-12-01",
+      texto:
+        "Esta ferramenta não indica modelo: o site ainda não tem ficha de bateria estacionária, de inversor híbrido nem de placa solar. Nenhum valor típico vem preenchido, porque não há fonte para ele; todo número da conta é o que você digita, da etiqueta ou da ficha do que vai comprar. O resultado é o mínimo que a aritmética dá, sem folga, e não substitui o projeto de um profissional habilitado.",
+    },
+  },
 };
 
 for (const [foco, p] of Object.entries(PAGINAS)) {
@@ -169,6 +194,20 @@ export function tabelasDoFoco(foco: Foco, base: Record<string, Produto>): Tabela
   const produtos = (cat: string) => Object.values(base).filter((p) => p.categoria === cat).sort(porMarca);
 
   switch (foco) {
+    case "backup": {
+      const energias = [1000, 2500, 5000, 10000];
+      const cargas = [100, 200, 500, 1000, 2000];
+      const horas = (wh: number, w: number) =>
+        calcularAutonomia({ energiaKwh: wh / 1000, dod: 100, eficiencia: 100, cargas: [{ nome: "", qtd: 1, potenciaW: w, usoPct: 100, picoMult: 1 }] }).horas!;
+      return [
+        {
+          titulo: "Horas de autonomia por energia útil e carga média",
+          nota: "Horas = energia útil ÷ carga média. Energia útil é a nominal da bateria multiplicada pela profundidade de descarga e pela eficiência do inversor que as fichas declaram; a tabela parte dela já descontada.",
+          cabecalho: ["Carga média", ...energias.map((e) => `${n(e / 1000)} kWh úteis`)],
+          linhas: cargas.map((w) => ({ celulas: [`${n(w)} W`, ...energias.map((e) => `${n(horas(e, w))} h`)] })),
+        },
+      ];
+    }
     case "ar": {
       const areas = [9, 12, 15, 20, 25, 30];
       return [

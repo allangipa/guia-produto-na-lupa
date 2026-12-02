@@ -1,0 +1,152 @@
+"use client";
+
+import { useEffect, useMemo, useRef, useState } from "react";
+import type { Produto } from "@/lib/specs";
+import {
+  GRUPOS_BACKUP,
+  RESPOSTAS_BACKUP,
+  contaDoBackup,
+  energiaNominalWh,
+  montarProjetoBackup,
+  type Carga,
+  type RespostasBackup,
+} from "@/lib/simulador-backup";
+import { Numero, Opcoes } from "@/components/simulador-campos";
+import { ListaDeCompras } from "@/components/simulador-lista";
+
+/**
+ * O backup residencial do /simulador: bateria, inversor híbrido e placas. A
+ * lógica mora em lib/simulador-backup.ts; aqui só há pergunta e tela. Todo
+ * número é digitado pela pessoa — o site não tem ficha nem valor típico de
+ * bateria, inversor ou placa —, e a lista sai só com especificação.
+ */
+export function SimuladorBackup({ base }: { base: Record<string, Produto> }) {
+  const [r, setR] = useState<RespostasBackup>(RESPOSTAS_BACKUP);
+  const [pronto, setPronto] = useState(false);
+  const titulo = useRef<HTMLHeadingElement>(null);
+  const interagiu = useRef(false);
+  const projeto = useMemo(() => (pronto ? montarProjetoBackup(r) : null), [pronto, r]);
+  const conta = contaDoBackup(r);
+  const n = (v: number) => v.toLocaleString("pt-BR", { maximumFractionDigits: 0 });
+
+  useEffect(() => {
+    if (interagiu.current) titulo.current?.focus();
+  }, [pronto]);
+
+  const mudaCarga = (i: number, campo: keyof Omit<Carga, "nome">) => (v: number) =>
+    setR((a) => ({ ...a, cargas: a.cargas.map((x, j) => (j === i ? { ...x, [campo]: v } : x)) }));
+  const muda = <K extends keyof RespostasBackup>(campo: K) => (v: RespostasBackup[K]) => setR((a) => ({ ...a, [campo]: v }));
+
+  if (projeto) {
+    return (
+      <ListaDeCompras
+        titulo={projeto.titulo}
+        motivos={projeto.motivos}
+        avisos={projeto.avisos}
+        itens={projeto.itens}
+        grupos={GRUPOS_BACKUP}
+        nota="Todos os números de entrada são os que você informou. O site ainda não tem ficha de bateria, inversor híbrido nem placa, e por isso a lista não indica modelo."
+        base={base}
+        tituloRef={titulo}
+        aoAjustar={() => {
+          interagiu.current = true;
+          setPronto(false);
+        }}
+        aoRefazer={() => {
+          interagiu.current = true;
+          setR(RESPOSTAS_BACKUP);
+          setPronto(false);
+        }}
+      />
+    );
+  }
+
+  return (
+    <div className="painel surgir p-5 sm:p-7">
+      <h2 ref={titulo} tabIndex={-1} className="titulo-ui text-xl outline-none">
+        O que precisa continuar ligado sem a rede
+      </h2>
+      <p className="mt-1 max-w-[70ch] text-[0.88rem] text-tinta-suave">
+        Os watts estão na etiqueta de cada aparelho. Geladeira e freezer não
+        funcionam o tempo todo: informe a porcentagem do tempo em que o motor
+        fica ligado. Se a etiqueta de consumo traz kWh por mês, divida por 0,72
+        para ter a média em watts e deixe o tempo em 100%. A partida é quantas
+        vezes a potência o motor puxa ao ligar; sem motor, fica em 1.
+      </p>
+
+      <div className="mt-5 space-y-6">
+        {r.cargas.map((c, i) => (
+          <fieldset key={c.nome} className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <legend className="mb-2 text-[0.95rem] font-medium">{c.nome}</legend>
+            <Numero titulo="Quantos" valor={c.qtd} max={50} aoMudar={mudaCarga(i, "qtd")} />
+            <Numero titulo="Watts de cada um" valor={c.potenciaW} max={10000} passo={10} unidade="W" aoMudar={mudaCarga(i, "potenciaW")} />
+            <Numero titulo="Tempo ligado" valor={c.usoPct} max={100} passo={10} unidade="%" aoMudar={mudaCarga(i, "usoPct")} />
+            <Numero titulo="Partida" valor={c.picoMult} min={1} max={10} unidade="×" aoMudar={mudaCarga(i, "picoMult")} />
+          </fieldset>
+        ))}
+
+        <Numero
+          titulo="Quantas horas sem rede o backup precisa cobrir?"
+          valor={r.horas}
+          min={1}
+          max={72}
+          unidade="h"
+          aoMudar={muda("horas")}
+        />
+
+        <fieldset className="grid gap-4 sm:grid-cols-3">
+          <legend className="mb-1 text-[0.95rem] font-medium">Bateria e inversor</legend>
+          <p className="text-[0.82rem] text-tinta-suave sm:col-span-3">
+            Os três números estão na ficha da bateria e na do inversor. Em 100%,
+            100% e 0 W a conta dá o piso, sem desconto nenhum.
+          </p>
+          <Numero titulo="Profundidade de descarga" valor={r.dod} min={1} max={100} passo={5} unidade="%" aoMudar={muda("dod")} />
+          <Numero titulo="Eficiência do inversor" valor={r.eficiencia} min={1} max={100} unidade="%" aoMudar={muda("eficiencia")} />
+          <Numero titulo="Consumo do inversor sem carga" valor={r.consumoInversorW} max={500} passo={5} unidade="W" aoMudar={muda("consumoInversorW")} />
+        </fieldset>
+
+        <Opcoes
+          titulo="O projeto vai ter placas solares?"
+          valor={r.solar}
+          opcoes={[
+            { valor: false, rotulo: "Não, só bateria" },
+            { valor: true, rotulo: "Vai ter placas" },
+          ]}
+          aoMudar={muda("solar")}
+        />
+        {r.solar && (
+          <fieldset className="grid gap-4 sm:grid-cols-2">
+            <legend className="mb-1 text-[0.95rem] font-medium">Placas</legend>
+            <p className="text-[0.82rem] text-tinta-suave sm:col-span-2">
+              As horas de sol pleno mudam com o endereço e com o mês. O SunData,
+              do CRESESB, dá o número por coordenada, em kWh/m² por dia; use o do
+              pior mês.
+            </p>
+            <Numero titulo="Potência de cada placa" valor={r.placaWp} max={1000} passo={10} unidade="Wp" aoMudar={muda("placaWp")} />
+            <Numero titulo="Horas de sol pleno por dia" valor={r.hsp} max={10} unidade="h" aoMudar={muda("hsp")} />
+          </fieldset>
+        )}
+      </div>
+
+      <div className="mt-6 rounded-lg bg-superficie px-4 py-3 text-[0.9rem]">
+        Tudo ligado: <span className="dados font-semibold">{n(conta.simultaneaW)} W</span> · Média:{" "}
+        <span className="dados font-semibold">{n(conta.totalW)} W</span> · Bateria para {n(r.horas)} h:{" "}
+        <span className="dados font-semibold">{n(energiaNominalWh(r))} Wh</span>
+      </div>
+
+      <div className="mt-7">
+        <button
+          type="button"
+          disabled={conta.mediaW <= 0}
+          onClick={() => {
+            interagiu.current = true;
+            setPronto(true);
+          }}
+          className="botao botao-secundario border-tinta disabled:opacity-40"
+        >
+          Ver a bateria, o inversor e as placas
+        </button>
+      </div>
+    </div>
+  );
+}

@@ -17,6 +17,7 @@ import { SimuladorNobreak } from "@/components/simulador-nobreak";
 import { SimuladorAirfryer } from "@/components/simulador-airfryer";
 import { SimuladorRefil } from "@/components/simulador-refil";
 import { SimuladorCooktop } from "@/components/simulador-cooktop";
+import { SimuladorBackup } from "@/components/simulador-backup";
 
 type Params = { params: Promise<{ projeto: string }> };
 
@@ -82,6 +83,8 @@ function Ferramenta({ foco, base }: { foco: Foco; base: Record<string, Produto> 
       return <SimuladorRefil base={base} />;
     case "cooktop":
       return <SimuladorCooktop base={base} />;
+    case "backup":
+      return <SimuladorBackup base={base} />;
   }
 }
 
@@ -119,7 +122,7 @@ export default async function PaginaFerramenta({ params }: Params) {
   const rotulo = FOCOS.find((f) => f.valor === foco)!.rotulo;
   const base = baseDoFoco(foco);
   const tabelas = tabelasDoFoco(foco, base);
-  const atualizadoEm = Object.values(base).map((p) => p.atualizadoEm).sort().at(-1)!;
+  const atualizadoEm = pagina.semProdutos?.atualizadoEm ?? Object.values(base).map((p) => p.atualizadoEm).sort().at(-1)!;
   const url = hrefDoFoco(foco);
 
   return (
@@ -159,7 +162,13 @@ export default async function PaginaFerramenta({ params }: Params) {
         </h1>
         <p className="mt-3 max-w-[62ch] text-[0.95rem] text-tinta-suave">{pagina.intro[0]}</p>
         <div className="mt-4">
-          <Divulgacao atualizadoEm={dataLegivel(atualizadoEm)} />
+          {pagina.semProdutos ? (
+            <p className="text-[0.85rem] text-tinta-suave">
+              Conta com os seus números · Atualizada em {dataLegivel(atualizadoEm)} · Sem link de loja
+            </p>
+          ) : (
+            <Divulgacao atualizadoEm={dataLegivel(atualizadoEm)} />
+          )}
         </div>
       </section>
 
@@ -172,12 +181,16 @@ export default async function PaginaFerramenta({ params }: Params) {
         {pagina.intro.slice(1).map((t) => (
           <p key={t} className="mt-2">{t}</p>
         ))}
-        <p className="mt-2">
-          Cada justificativa da lista é o que o fabricante declara, e não teste
-          nosso. O simulador só recomenda produto que tem ficha no site, com
-          fonte oficial e link de loja, e mostra até três modelos por peça para
-          você escolher.
-        </p>
+        {pagina.semProdutos ? (
+          <p className="mt-2">{pagina.semProdutos.texto}</p>
+        ) : (
+          <p className="mt-2">
+            Cada justificativa da lista é o que o fabricante declara, e não teste
+            nosso. O simulador só recomenda produto que tem ficha no site, com
+            fonte oficial e link de loja, e mostra até três modelos por peça para
+            você escolher.
+          </p>
+        )}
       </section>
 
       {tabelas.map((t) => (

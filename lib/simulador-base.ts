@@ -19,6 +19,8 @@ export const CATEGORIAS_DO_FOCO: Record<Foco, string[]> = {
   airfryer: ["cozinha"],
   purificador: ["purificadores"],
   cooktop: ["cooktops"],
+  // Sem ficha de bateria, inversor híbrido ou placa: a lista sai só com especificação.
+  backup: [],
 };
 
 /**

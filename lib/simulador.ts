@@ -12,7 +12,7 @@
  * redireciona.
  */
 
-export type Foco = "wifi" | "automacao" | "seguranca" | "ar" | "nobreak" | "airfryer" | "purificador" | "cooktop";
+export type Foco = "wifi" | "automacao" | "seguranca" | "ar" | "nobreak" | "airfryer" | "purificador" | "cooktop" | "backup";
 
 export const FOCOS: { valor: Foco; rotulo: string }[] = [
   { valor: "wifi", rotulo: "Rede Wi-Fi" },
@@ -23,6 +23,7 @@ export const FOCOS: { valor: Foco; rotulo: string }[] = [
   { valor: "airfryer", rotulo: "Air fryer" },
   { valor: "purificador", rotulo: "Refil do purificador" },
   { valor: "cooktop", rotulo: "Cooktop e instalação" },
+  { valor: "backup", rotulo: "Backup com bateria e solar" },
 ];
 
 /** A pergunta que cada projeto responde — na home e no aviso das fichas. */
@@ -35,6 +36,7 @@ export const CHAMADAS: Record<Foco, string> = {
   airfryer: "Quanta batata cabe de uma vez — o litro do nome não diz.",
   purificador: "Quanto o refil dura na sua casa, em litros, e não em meses.",
   cooktop: "A corrente que o cooktop puxa e o disjuntor que a ficha declara.",
+  backup: "Bateria, inversor híbrido e placas para as horas sem rede, pela sua carga.",
 };
 
 /** O endereço de cada ferramenta. Mudar um slug quebra link já indexado. */
@@ -47,6 +49,7 @@ export const SLUG_DO_FOCO: Record<Foco, string> = {
   airfryer: "air-fryer",
   purificador: "refil-purificador",
   cooktop: "cooktop-inducao",
+  backup: "backup-residencial",
 };
 
 export const hrefDoFoco = (f: Foco) => `/simulador/${SLUG_DO_FOCO[f]}`;

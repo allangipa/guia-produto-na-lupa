@@ -296,3 +296,27 @@ vista, produto da base com fonte, lacuna escrita. Ordem proposta:
    não há tomada no padrão brasileiro (NBR 14136). **Não indica disjuntor nem
    fio**: é dimensionamento de instalação (NBR 5410), trabalho do eletricista.
    Ordem: quem declara disjuntor, depois quem declara potência.
+## Backup residencial (01/12/2026)
+
+Nono projeto do /simulador, em `/simulador/backup-residencial`
+(`lib/simulador-backup.ts`, `components/simulador-backup.tsx`). O Allan
+trouxe uma calculadora de autonomia montada fora do site (`calc.js`) e pediu
+"um simulador de baterias e projetos de backup residencial com inversores
+híbridos e placas solares". `calcularAutonomia` é a função dele, portada com
+os mesmos nomes; preço por kWh e completude de ficha ficaram de fora (o site
+não escreve preço e não tem ficha de bateria).
+
+- **Sem produto e sem valor típico.** A base não tem bateria estacionária,
+  inversor híbrido nem placa. A lista sai com três especificações sem link.
+  Watts, tempo ligado, partida, profundidade de descarga, eficiência, Wp e
+  horas de sol pleno são todos digitados pelo leitor; profundidade e
+  eficiência começam em 100% (o piso da bateria) e a lista avisa.
+- **Sem folga.** Diferente do nobreak (50%), aqui não há folga nossa: seria
+  um percentual sem fonte. A regra de cada item diz "é o mínimo".
+- **Placas pelo teto.** Wp × horas de sol pleno, sem perda descontada, e a
+  lista diz isso. O texto cita o SunData do CRESESB pelo nome, sem link: o
+  certificado do site deles estava inválido em 01/12/2026.
+- A página usa `semProdutos` em `PAGINAS` para trocar a linha de afiliado e o
+  parágrafo "só recomenda produto com ficha", que ali seriam falsos.
+- Quando entrar ficha de bateria ou inversor, o motor passa a escolher da
+  base, como o nobreak faz.
