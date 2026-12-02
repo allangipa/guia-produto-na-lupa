@@ -1810,6 +1810,30 @@
     ],
     "original": 1000
   },
+  "/produtos/freedom-df2000.webp": {
+    "larguras": [
+      240
+    ],
+    "original": 330
+  },
+  "/produtos/freedom-df2500.webp": {
+    "larguras": [
+      240
+    ],
+    "original": 330
+  },
+  "/produtos/freedom-df3000.webp": {
+    "larguras": [
+      240
+    ],
+    "original": 330
+  },
+  "/produtos/freedom-df4100.webp": {
+    "larguras": [
+      240
+    ],
+    "original": 331
+  },
   "/produtos/gama-babosa-b.webp": {
     "larguras": [
       240,
@@ -2012,6 +2036,13 @@
     "original": 1200
   },
   "/produtos/intelbras-attiv-seno-700.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1000
+  },
+  "/produtos/intelbras-eb-1260.webp": {
     "larguras": [
       240,
       480
@@ -5024,6 +5055,13 @@
       480
     ],
     "original": 600
+  },
+  "/produtos/secpower-r19-48v-100ah.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1113
   },
   "/produtos/sms-lite-600.webp": {
     "larguras": [

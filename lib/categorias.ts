@@ -103,6 +103,17 @@ export const categorias: Categoria[] = [
     dorPrincipal: "\"600 VA\" são quantos watts — e o meu computador pode ligar nele?",
   },
   {
+    slug: "baterias-estacionarias",
+    nome: "Baterias estacionárias",
+    descricao:
+      "Baterias de backup para inversor e nobreak, com a capacidade nos três regimes de descarga — e o que a ficha não diz sobre ciclos e profundidade de descarga.",
+    descricaoSeo:
+      "Baterias estacionárias e de lítio para backup, pela ficha oficial: capacidade em C10, C20 e C100, tensões de carga, peso e garantia.",
+    dorPrincipal: "A bateria de \"185 Ah\" tem 170 Ah no regime de 20 horas. O anúncio usa o regime que dá o número maior.",
+    porQueParou:
+      "Abriu com seis. A Amazon Brasil não tem lista de mais vendidos para bateria estacionária, e a escolha foi por modelo à venda lá em 01/12/2026 cujo fabricante publica ficha: quatro Freedom, uma Intelbras e uma SecPower de lítio. A Moura 12MN105 ficou de fora porque o código do anúncio não aparece no catálogo atual da Moura. Moura Solar, Moura Lítio, Intelbras de lítio, Dyness e Pylontech têm documentação e não tinham anúncio.",
+  },
+  {
     slug: "tvs",
     nome: "TVs",
     descricao:
@@ -387,6 +398,7 @@ export const ORDEM_NA_HOME: string[] = [
   "lavaloucas",
   "smartwatches",
   "tvs",
+  "baterias-estacionarias",
   "cooktops",
   "furadeiras",
   "purificadores",

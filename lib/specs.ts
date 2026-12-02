@@ -6318,7 +6318,94 @@ export const camposTv: Campo[] = [
   { chave: "garantiaMeses", rotulo: "Garantia", grupo: "Corpo", tipo: "numero", unidade: "meses", melhor: "maior", contaTransparencia: true },
 ];
 
+/**
+ * Baterias estacionárias, desde 01/12/2026, para o simulador de backup ter o
+ * que indicar. O eixo da categoria é o regime da capacidade: a mesma bateria
+ * tem três números de ampère-hora, e o anúncio usa o maior. Ciclos e
+ * profundidade de descarga, que decidem quanto da bateria se usa, nenhuma das
+ * seis fichas publica.
+ */
+export const camposBateriaEstacionaria: Campo[] = [
+  { chave: "tecnologia", rotulo: "Tecnologia", grupo: "O que é", tipo: "texto", filtro: "opcoes", contaTransparencia: true },
+  {
+    chave: "tensaoNominalV",
+    rotulo: "Tensão nominal",
+    grupo: "O que é",
+    tipo: "numero",
+    unidade: "V",
+    filtro: "opcoes",
+    ajuda: "Precisa ser a do inversor. Quatro das seis fichas não escrevem a tensão nominal: dão só a de flutuação e a de carga.",
+    contaTransparencia: true,
+  },
+  {
+    chave: "capacidadeC20Ah",
+    rotulo: "Capacidade em C20",
+    grupo: "Capacidade",
+    tipo: "numero",
+    unidade: "Ah",
+    melhor: "maior",
+    filtro: "faixa",
+    ajuda: "Descarga em 20 horas, o regime que as fichas de chumbo usam como nominal. É o número para comparar duas baterias.",
+    contaTransparencia: true,
+  },
+  {
+    chave: "capacidadeC10Ah",
+    rotulo: "Capacidade em C10",
+    grupo: "Capacidade",
+    tipo: "numero",
+    unidade: "Ah",
+    melhor: "maior",
+    ajuda: "Descarga em 10 horas. Quanto mais rápido se descarrega, menos a bateria entrega.",
+    contaTransparencia: true,
+  },
+  {
+    chave: "capacidadeC100Ah",
+    rotulo: "Capacidade em C100",
+    grupo: "Capacidade",
+    tipo: "numero",
+    unidade: "Ah",
+    melhor: "maior",
+    ajuda: "Descarga em 100 horas. É o maior dos três números e o que costuma ir no título do anúncio.",
+    contaTransparencia: true,
+  },
+  {
+    chave: "capacidadeNominalAh",
+    rotulo: "Capacidade sem regime declarado",
+    grupo: "Capacidade",
+    tipo: "numero",
+    unidade: "Ah",
+    melhor: "maior",
+    ajuda: "Quando a ficha dá um número só de ampère-hora, sem dizer em quantas horas de descarga.",
+  },
+  {
+    chave: "ciclos",
+    rotulo: "Ciclos declarados",
+    grupo: "Vida útil",
+    tipo: "texto",
+    ajuda: "Quantas vezes a bateria carrega e descarrega, e a que profundidade. Nenhuma ficha desta categoria publica.",
+    contaTransparencia: true,
+  },
+  {
+    chave: "profundidadeDescarga",
+    rotulo: "Profundidade de descarga",
+    grupo: "Vida útil",
+    tipo: "texto",
+    ajuda: "Quanto da capacidade o fabricante recomenda usar. É o número que o simulador de backup pede, e nenhuma ficha publica.",
+    contaTransparencia: true,
+  },
+  { chave: "tensaoFlutuacao", rotulo: "Tensão de flutuação", grupo: "Carga", tipo: "texto", contaTransparencia: true },
+  { chave: "tensaoCarga", rotulo: "Tensão de carga", grupo: "Carga", tipo: "texto", contaTransparencia: true },
+  { chave: "correnteCargaMax", rotulo: "Corrente máxima de carga", grupo: "Carga", tipo: "texto", contaTransparencia: true },
+  { chave: "bms", rotulo: "BMS", grupo: "Lítio", tipo: "texto" },
+  { chave: "comunicacao", rotulo: "Comunicação com o inversor", grupo: "Lítio", tipo: "texto" },
+  { chave: "pesoKg", rotulo: "Peso", grupo: "Corpo", tipo: "numero", unidade: "kg", melhor: "menor", filtro: "faixa", contaTransparencia: true },
+  { chave: "dimensoesMm", rotulo: "Dimensões", grupo: "Corpo", tipo: "texto", unidade: "mm", contaTransparencia: true },
+  { chave: "garantiaMeses", rotulo: "Garantia", grupo: "Corpo", tipo: "numero", unidade: "meses", melhor: "maior", filtro: "faixa", contaTransparencia: true },
+  { chave: "certificacao", rotulo: "Certificação declarada", grupo: "Corpo", tipo: "texto" },
+];
+
 export const camposPorCategoria: Record<string, Campo[]> = {
+  "baterias-estacionarias": camposBateriaEstacionaria,
   tvs: camposTv,
   cftv: camposCftv,
   nobreaks: camposNobreak,
@@ -6631,6 +6718,7 @@ export function iconeDo(chave: string): string {
 
 /** Ícone de cada categoria — trilho de navegação, mídia sem foto, cards. */
 const ICONE_POR_CATEGORIA: Record<string, string> = {
+  "baterias-estacionarias": "bateria",
   tvs: "display",
   batedeiras: "panela",
   secadores: "raio",
@@ -6901,6 +6989,7 @@ const DESTAQUES_POR_CATEGORIA: Record<string, string[]> = {
   tablets: ["telaPol", "bateriaMah", "canetaInclusa"],
   monitores: ["telaPol", "taxaHz", "painel"],
   tvs: ["telaPol", "resolucao", "consumoW"],
+  "baterias-estacionarias": ["capacidadeC20Ah", "tensaoNominalV", "garantiaMeses"],
   liquidificadores: ["capacidadeUtilL", "potenciaW", "velocidades"],
   cafeteiras: ["capacidadeL", "xicaras", "materialJarra"],
   sanduicheiras: ["sanduichesPorVez", "potenciaW", "abertura180"],

@@ -1,0 +1,371 @@
+[
+  {
+    "slug": "freedom-df4100",
+    "nome": "Freedom DF4100",
+    "marca": "Freedom",
+    "modelo": "DF4100",
+    "categoria": "baterias-estacionarias",
+    "resumo": "225 Ah no regime de 20 horas, 240 no de 100. O cartão oficial dá capacidades, medidas, peso e tensões de carga, e não escreve tensão nominal, ciclos nem tecnologia.",
+    "atualizadoEm": "2026-12-01",
+    "specs": {
+      "tecnologia": null,
+      "tensaoNominalV": null,
+      "capacidadeC20Ah": 225,
+      "capacidadeC10Ah": 200,
+      "capacidadeC100Ah": 240,
+      "capacidadeNominalAh": null,
+      "ciclos": null,
+      "profundidadeDescarga": null,
+      "tensaoFlutuacao": "13,2 a 13,8 V a 25 °C",
+      "tensaoCarga": "14,4 a 15,5 V a 25 °C (carga e equalização)",
+      "correnteCargaMax": null,
+      "bms": null,
+      "comunicacao": null,
+      "pesoKg": 59.9,
+      "dimensoesMm": "530 × 280 × 246 (C × L × A)",
+      "garantiaMeses": 24,
+      "certificacao": null
+    },
+    "naoSeAplica": [
+      "bms",
+      "comunicacao",
+      "capacidadeNominalAh"
+    ],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B07C84Y6CK"
+    },
+    "fontes": [
+      {
+        "id": "freedom-df4100-oficial",
+        "titulo": "Freedom DF4100 — cartão do produto no site oficial da Freedom",
+        "url": "https://www.freedomestacionaria.com.br/produtos",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "C10 de 200 Ah, C20 de 225 Ah e C100 de 240 Ah, 530 × 280 × 246 mm, 59,9 kg, tensão de flutuação de 13,2 a 13,8 V e de carga e equalização de 14,4 a 15,5 V, a 25 °C, e garantia de 24 meses. **O cartão não escreve a tensão nominal, a tecnologia construtiva, os ciclos, a profundidade de descarga nem as correntes**, e o site não tem ficha em PDF. Também não diz até que tensão final as capacidades foram medidas.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "amazon-B07C84Y6CK",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B07C84Y6CK",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 01/12/2026. Nenhum número da ficha saiu daqui. O título do anúncio é \"Bateria Estacionária Freedom Df4100-220ah / 240ah\".",
+        "consultadaEm": "2026-12-01"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/freedom-df4100.webp",
+      "alt": "Bateria estacionária Freedom DF4100",
+      "credito": "Imagem: Freedom",
+      "origem": "https://www.freedomestacionaria.com.br/produtos"
+    }
+  },
+  {
+    "slug": "freedom-df3000",
+    "nome": "Freedom DF3000",
+    "marca": "Freedom",
+    "modelo": "DF3000",
+    "categoria": "baterias-estacionarias",
+    "resumo": "170 Ah no regime de 20 horas, 185 no de 100. O cartão oficial dá capacidades, medidas, peso e tensões de carga, e não escreve tensão nominal, ciclos nem tecnologia.",
+    "atualizadoEm": "2026-12-01",
+    "specs": {
+      "tecnologia": null,
+      "tensaoNominalV": null,
+      "capacidadeC20Ah": 170,
+      "capacidadeC10Ah": 156,
+      "capacidadeC100Ah": 185,
+      "capacidadeNominalAh": null,
+      "ciclos": null,
+      "profundidadeDescarga": null,
+      "tensaoFlutuacao": "13,2 a 13,8 V a 25 °C",
+      "tensaoCarga": "14,4 a 15,5 V a 25 °C (carga e equalização)",
+      "correnteCargaMax": null,
+      "bms": null,
+      "comunicacao": null,
+      "pesoKg": 47.6,
+      "dimensoesMm": "511 × 213 × 230 (C × L × A)",
+      "garantiaMeses": 24,
+      "certificacao": null
+    },
+    "naoSeAplica": [
+      "bms",
+      "comunicacao",
+      "capacidadeNominalAh"
+    ],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B077R9SZ6Q"
+    },
+    "fontes": [
+      {
+        "id": "freedom-df3000-oficial",
+        "titulo": "Freedom DF3000 — cartão do produto no site oficial da Freedom",
+        "url": "https://www.freedomestacionaria.com.br/produtos",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "C10 de 156 Ah, C20 de 170 Ah e C100 de 185 Ah, 511 × 213 × 230 mm, 47,6 kg, tensão de flutuação de 13,2 a 13,8 V e de carga e equalização de 14,4 a 15,5 V, a 25 °C, e garantia de 24 meses. **O cartão não escreve a tensão nominal, a tecnologia construtiva, os ciclos, a profundidade de descarga nem as correntes**, e o site não tem ficha em PDF. Também não diz até que tensão final as capacidades foram medidas.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "amazon-B077R9SZ6Q",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B077R9SZ6Q",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 01/12/2026. Nenhum número da ficha saiu daqui. O título do anúncio é \"Bateria Solar 12V 185Ah Centrium Energy Df-3000 Freedom\".",
+        "consultadaEm": "2026-12-01"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/freedom-df3000.webp",
+      "alt": "Bateria estacionária Freedom DF3000",
+      "credito": "Imagem: Freedom",
+      "origem": "https://www.freedomestacionaria.com.br/produtos"
+    }
+  },
+  {
+    "slug": "freedom-df2500",
+    "nome": "Freedom DF2500",
+    "marca": "Freedom",
+    "modelo": "DF2500",
+    "categoria": "baterias-estacionarias",
+    "resumo": "150 Ah no regime de 20 horas, 165 no de 100. O cartão oficial dá capacidades, medidas, peso e tensões de carga, e não escreve tensão nominal, ciclos nem tecnologia.",
+    "atualizadoEm": "2026-12-01",
+    "specs": {
+      "tecnologia": null,
+      "tensaoNominalV": null,
+      "capacidadeC20Ah": 150,
+      "capacidadeC10Ah": 130,
+      "capacidadeC100Ah": 165,
+      "capacidadeNominalAh": null,
+      "ciclos": null,
+      "profundidadeDescarga": null,
+      "tensaoFlutuacao": "13,2 a 13,8 V a 25 °C",
+      "tensaoCarga": "14,4 a 15,5 V a 25 °C (carga e equalização)",
+      "correnteCargaMax": null,
+      "bms": null,
+      "comunicacao": null,
+      "pesoKg": 44,
+      "dimensoesMm": "511 × 213 × 230 (C × L × A)",
+      "garantiaMeses": 24,
+      "certificacao": null
+    },
+    "naoSeAplica": [
+      "bms",
+      "comunicacao",
+      "capacidadeNominalAh"
+    ],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B07CH4QP64"
+    },
+    "fontes": [
+      {
+        "id": "freedom-df2500-oficial",
+        "titulo": "Freedom DF2500 — cartão do produto no site oficial da Freedom",
+        "url": "https://www.freedomestacionaria.com.br/produtos",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "C10 de 130 Ah, C20 de 150 Ah e C100 de 165 Ah, 511 × 213 × 230 mm, 44 kg, tensão de flutuação de 13,2 a 13,8 V e de carga e equalização de 14,4 a 15,5 V, a 25 °C, e garantia de 24 meses. **O cartão não escreve a tensão nominal, a tecnologia construtiva, os ciclos, a profundidade de descarga nem as correntes**, e o site não tem ficha em PDF. Também não diz até que tensão final as capacidades foram medidas.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "amazon-B07CH4QP64",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B07CH4QP64",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 01/12/2026. Nenhum número da ficha saiu daqui. O título do anúncio é \"Bateria Estacionária Freedom Df2500 - 150ah / 165ah\".",
+        "consultadaEm": "2026-12-01"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/freedom-df2500.webp",
+      "alt": "Bateria estacionária Freedom DF2500",
+      "credito": "Imagem: Freedom",
+      "origem": "https://www.freedomestacionaria.com.br/produtos"
+    }
+  },
+  {
+    "slug": "freedom-df2000",
+    "nome": "Freedom DF2000",
+    "marca": "Freedom",
+    "modelo": "DF2000",
+    "categoria": "baterias-estacionarias",
+    "resumo": "105 Ah no regime de 20 horas, 115 no de 100. O cartão oficial dá capacidades, medidas, peso e tensões de carga, e não escreve tensão nominal, ciclos nem tecnologia.",
+    "atualizadoEm": "2026-12-01",
+    "specs": {
+      "tecnologia": null,
+      "tensaoNominalV": null,
+      "capacidadeC20Ah": 105,
+      "capacidadeC10Ah": 94,
+      "capacidadeC100Ah": 115,
+      "capacidadeNominalAh": null,
+      "ciclos": null,
+      "profundidadeDescarga": null,
+      "tensaoFlutuacao": "13,2 a 13,8 V a 25 °C",
+      "tensaoCarga": "14,4 a 15,5 V a 25 °C (carga e equalização)",
+      "correnteCargaMax": null,
+      "bms": null,
+      "comunicacao": null,
+      "pesoKg": 26,
+      "dimensoesMm": "330 × 172 × 240 (C × L × A)",
+      "garantiaMeses": 24,
+      "certificacao": null
+    },
+    "naoSeAplica": [
+      "bms",
+      "comunicacao",
+      "capacidadeNominalAh"
+    ],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B07C35YN5N"
+    },
+    "fontes": [
+      {
+        "id": "freedom-df2000-oficial",
+        "titulo": "Freedom DF2000 — cartão do produto no site oficial da Freedom",
+        "url": "https://www.freedomestacionaria.com.br/produtos",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "C10 de 94 Ah, C20 de 105 Ah e C100 de 115 Ah, 330 × 172 × 240 mm, 26 kg, tensão de flutuação de 13,2 a 13,8 V e de carga e equalização de 14,4 a 15,5 V, a 25 °C, e garantia de 24 meses. **O cartão não escreve a tensão nominal, a tecnologia construtiva, os ciclos, a profundidade de descarga nem as correntes**, e o site não tem ficha em PDF. Também não diz até que tensão final as capacidades foram medidas.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "amazon-B07C35YN5N",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B07C35YN5N",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 01/12/2026. Nenhum número da ficha saiu daqui. O título do anúncio é \"Bateria Estacionária Freedom DF2000, 12V 115Ah, VRLA\".",
+        "consultadaEm": "2026-12-01"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/freedom-df2000.webp",
+      "alt": "Bateria estacionária Freedom DF2000",
+      "credito": "Imagem: Freedom",
+      "origem": "https://www.freedomestacionaria.com.br/produtos"
+    }
+  },
+  {
+    "slug": "intelbras-eb-1260",
+    "nome": "Intelbras EB 1260",
+    "marca": "Intelbras",
+    "modelo": "EB 1260",
+    "categoria": "baterias-estacionarias",
+    "resumo": "A ficha mais completa das seis: tensão nominal, três regimes com a tensão final, tensões de carga, resistência interna e certificação. Faltam ciclos e profundidade de descarga em número.",
+    "atualizadoEm": "2026-12-01",
+    "specs": {
+      "tecnologia": "Chumbo-ácido ventilada, livre de manutenção",
+      "tensaoNominalV": 12,
+      "capacidadeC20Ah": 60,
+      "capacidadeC10Ah": 54,
+      "capacidadeC100Ah": 65,
+      "capacidadeNominalAh": null,
+      "ciclos": null,
+      "profundidadeDescarga": null,
+      "tensaoFlutuacao": "13,40 a 13,80 V a 25 °C",
+      "tensaoCarga": "14,40 a 14,80 V a 25 °C",
+      "correnteCargaMax": "0,10 × C10",
+      "bms": null,
+      "comunicacao": null,
+      "pesoKg": 14,
+      "dimensoesMm": "241 × 175 × 175 (C × L × A)",
+      "garantiaMeses": 24,
+      "certificacao": "Portaria 140:2022 do Inmetro e Atos 1472:2019 e 7134:2019 da Anatel"
+    },
+    "naoSeAplica": [
+      "bms",
+      "comunicacao",
+      "capacidadeNominalAh"
+    ],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0BFFZ4TPQ"
+    },
+    "fontes": [
+      {
+        "id": "intelbras-eb-1260-datasheet",
+        "titulo": "Datasheet EB 1260 Intelbras, versão 1.2",
+        "url": "https://backend.intelbras.com/sites/default/files/2022-08/Datasheet%20EB%201260%20Intelbras%20v1.2.pdf",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Bateria chumbo-ácido ventilada, livre de manutenção, estacionária, 12 Vdc; capacidade a 25 °C até 10,5 V de 54,0 Ah em C10, 60,0 Ah em C20 e 65,0 Ah em C100; tensão de carga de 14,40 a 14,80 V, de flutuação de 13,40 a 13,80 V e de equalização de 15,20 a 15,80 V; recarga com corrente limitada em 0,10 × C10; resistência interna de cerca de 4,90 mΩ; 241 × 175 × 175 mm, 14,00 kg com tolerância de 4% e 2 anos de garantia.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "intelbras-eb-1260-manual",
+        "titulo": "Manual do usuário EB 1260, 1245, 1236 e 1226, edição 01/25",
+        "url": "https://backend.intelbras.com/sites/default/files/2025-05/Manual_EB_1260_1245_1236_1226_01-25_site.pdf",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Certificação na Portaria 140:2022 do Inmetro e nos Atos 1472:2019 e 7134:2019 da Anatel; garantia de 3 meses legais mais 21 do fabricante. Dá 242 mm de comprimento, 1 mm a mais que o datasheet. **Traz um gráfico de ciclos por profundidade de descarga sem os números em texto**, e por isso ciclos e profundidade ficaram vazios.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "amazon-B0BFFZ4TPQ",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0BFFZ4TPQ",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 01/12/2026. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-01"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/intelbras-eb-1260.webp",
+      "alt": "Bateria estacionária Intelbras EB 1260, de 12 V",
+      "credito": "Imagem: Intelbras",
+      "origem": "https://www.intelbras.com/pt-br/bateria-estacionaria-de-chumbo-acido-12v-eb-1260"
+    }
+  },
+  {
+    "slug": "secpower-r19-48v-100ah",
+    "nome": "SecPower LiFePO4 R19 48 V 100 Ah",
+    "marca": "SecPower",
+    "modelo": "LiFePO4 R19 48V 100Ah",
+    "categoria": "baterias-estacionarias",
+    "resumo": "A única de lítio das seis, em rack de 19 polegadas, com 60 meses de garantia. A página oficial tem cinco dados técnicos: faltam ciclos, correntes, comunicação e peso.",
+    "atualizadoEm": "2026-12-01",
+    "specs": {
+      "tecnologia": "Lítio ferro fosfato (LiFePO4)",
+      "tensaoNominalV": 48,
+      "capacidadeC20Ah": null,
+      "capacidadeC10Ah": null,
+      "capacidadeC100Ah": null,
+      "capacidadeNominalAh": 100,
+      "ciclos": null,
+      "profundidadeDescarga": null,
+      "tensaoFlutuacao": null,
+      "tensaoCarga": null,
+      "correnteCargaMax": null,
+      "bms": "Integrado, sem os limites declarados",
+      "comunicacao": null,
+      "pesoKg": null,
+      "dimensoesMm": "442 × 480 × 134,5, sem a ordem das medidas",
+      "garantiaMeses": 60,
+      "certificacao": null
+    },
+    "naoSeAplica": [
+      "capacidadeC20Ah",
+      "capacidadeC10Ah",
+      "capacidadeC100Ah",
+      "tensaoFlutuacao"
+    ],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0GMK27YKP"
+    },
+    "fontes": [
+      {
+        "id": "secpower-r19-48v-100ah-oficial",
+        "titulo": "SecPower LiFePO4 R19 48V 100Ah — página oficial da SecPower",
+        "url": "https://secpower.com.br/produto/bateria-secpower-lifepo4-r19-48v-100ah/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Tecnologia de lítio ferro fosfato, tensão nominal de 48 V, **capacidade nominal de 100 Ah**, 442 × 480 × 134,5 sem unidade nem ordem, BMS integrado e garantia de 60 meses. A página fala em \"+ de 12 de vida útil projetada\", sem a unidade. **Não publica ciclos, profundidade de descarga, correntes de carga e descarga, tensão de carga, protocolo de comunicação, limite de paralelo nem peso**, e não há datasheet deste modelo no site.",
+        "consultadaEm": "2026-12-01"
+      },
+      {
+        "id": "amazon-B0GMK27YKP",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0GMK27YKP",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 01/12/2026. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-01"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/secpower-r19-48v-100ah.webp",
+      "alt": "Bateria de lítio SecPower LiFePO4 R19 de 48 V e 100 Ah, em gabinete de rack",
+      "credito": "Imagem: SecPower",
+      "origem": "https://secpower.com.br/produto/bateria-secpower-lifepo4-r19-48v-100ah/"
+    }
+  }
+]
