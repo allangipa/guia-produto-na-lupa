@@ -3007,6 +3007,13 @@
     ],
     "original": 1000
   },
+  "/produtos/maxeon-spr-max6-425-blk.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1200
+  },
   "/produtos/mercusys-halo-h80x.webp": {
     "larguras": [
       240
@@ -4832,6 +4839,20 @@
     ],
     "original": 1200
   },
+  "/produtos/resun-rs7e-210m.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 527
+  },
+  "/produtos/ronma-rm-585w-182m-144tb.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 804
+  },
   "/produtos/samsung-galaxy-a07.webp": {
     "larguras": [
       240,
@@ -5447,6 +5468,13 @@
       480
     ],
     "original": 1200
+  },
+  "/produtos/trina-tsm-565deg19rc20.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 743
   },
   "/produtos/tsshara-concept-1400.webp": {
     "larguras": [

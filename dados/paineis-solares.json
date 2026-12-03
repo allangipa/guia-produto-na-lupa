@@ -137,7 +137,13 @@
         "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 02/12/2026. Nenhum número da ficha saiu daqui. O anúncio traz o código RM-585W-182M/144TB e os mesmos 43,27 V, 51,5 V e 32 kg da ficha.",
         "consultadaEm": "2026-12-02"
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/ronma-rm-585w-182m-144tb.webp",
+      "alt": "Canto de um módulo Ronma da série Skymax, de moldura preta",
+      "credito": "Imagem: Ronma Solar",
+      "origem": "https://drive.google.com/file/d/1BbdYD75nPMbVWqThD52STKvbx89QSii9/view"
+    }
   },
   {
     "slug": "trina-tsm-565deg19rc20",
@@ -196,7 +202,13 @@
         "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 02/12/2026. Nenhum número da ficha saiu daqui. O anúncio traz o código TSM-565DEG19RC.20 e os mesmos 38,2 V, 45,5 V, 20,9% e 33,7 kg da ficha.",
         "consultadaEm": "2026-12-02"
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/trina-tsm-565deg19rc20.webp",
+      "alt": "Módulo bifacial Trina Solar Vertex DEG19RC.20, frente e verso",
+      "credito": "Imagem: Trina Solar",
+      "origem": "https://www-cdn.trinasolar.com/wwwstorage/sites/18/Datasheet_Vertex_DEG19RC.20_EN_2023_B.pdf"
+    }
   },
   {
     "slug": "ztroon-ztp-450mi-g2",
@@ -490,7 +502,13 @@
         "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 02/12/2026. Nenhum número da ficha saiu daqui. O anúncio diz só SPR-MAX6; os 40,3 V e 48,2 V e a cor preta são os da coluna 425-BLK. O 425 de fundo branco tem 39,8 V e 48,1 V. O anúncio dá 22 kg e 1,05 × 2 m, contra 20,9 kg e 1872 × 1032 mm da ficha.",
         "consultadaEm": "2026-12-02"
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/maxeon-spr-max6-425-blk.webp",
+      "alt": "Canto de um módulo Maxeon 6 de 66 células, todo preto",
+      "credito": "Imagem: Maxeon",
+      "origem": "https://www.maxeon.com/maxeon-solar-panels"
+    }
   },
   {
     "slug": "resun-rs7e-210m",
@@ -557,6 +575,12 @@
         "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 02/12/2026. Nenhum número da ficha saiu daqui. O anúncio não traz o código, só \"210W\". A ficha foi identificada pelos números: 20,05 V, 23,95 V, 36 células e 19,2% são os do RS7E-210M, o único módulo de 210 W da Resun com essa combinação. O anúncio dá 14 kg, contra 12 kg da ficha atual.",
         "consultadaEm": "2026-12-02"
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/resun-rs7e-210m.webp",
+      "alt": "Módulo fotovoltaico Resun RS7E-210M, de 36 células",
+      "credito": "Imagem: Resun Solar",
+      "origem": "https://www.resunsolar.com/wp-content/uploads/2024/09/RS7E210M.pdf"
+    }
   }
 ]
