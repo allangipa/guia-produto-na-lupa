@@ -93,7 +93,8 @@
       "capacidadeNominalAh"
     ],
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B077R9SZ6Q"
+      "amazon": "https://www.amazon.com.br/dp/B077R9SZ6Q",
+      "mercadolivre": "https://meli.la/1mPVv1Y"
     },
     "fontes": [
       {

@@ -34,7 +34,8 @@
     },
     "naoSeAplica": [],
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0HTD43R19"
+      "amazon": "https://www.amazon.com.br/dp/B0HTD43R19",
+      "mercadolivre": "https://meli.la/2wyT5ht"
     },
     "fontes": [
       {
@@ -366,7 +367,8 @@
       "correnteCargaSolarA"
     ],
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0BZV81FTL"
+      "amazon": "https://www.amazon.com.br/dp/B0BZV81FTL",
+      "mercadolivre": "https://meli.la/24Daqkb"
     },
     "fontes": [
       {
