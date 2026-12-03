@@ -237,7 +237,7 @@
         "titulo": "Manual do usuário POW-SunSmart SP5K, versão 1.7",
         "url": "https://cdn.shopify.com/s/files/1/0746/0415/1079/files/POW-SunSmart_SP5K_User_Manual_V1.7.0419.pdf?v=1745050787",
         "tipo": "fabricante",
-        "oQueSaiuDaqui": "5.000 W/5.000 VA, pico de 10.000 VA, saída nominal de 120 Vac ajustável para 100, 105 ou 110, 50 ou 60 Hz, senoidal pura, eficiência máxima acima de 92% no modo inversor, transferência típica de 10 ms, bateria de 48 V com partida mínima em 44 V, chumbo-ácido ou lítio, placas de até 5.500 W e 500 V de circuito aberto, MPPT de 120 a 450 V, carga solar de até 100 A e pela rede de 0 a 40 A, USB, RS485 e contato seco, de 1 a 6 unidades em paralelo, uso sem bateria, 446,9 × 350 × 133 mm e 14 kg. **O modelo não tem mais página de produto no site da PowMr**: só o manual, e por isso não há foto oficial. Sem grau de proteção nem consumo sem carga.",
+        "oQueSaiuDaqui": "5.000 W/5.000 VA, pico de 10.000 VA, saída nominal de 120 Vac ajustável para 100, 105 ou 110, 50 ou 60 Hz, senoidal pura, eficiência máxima acima de 92% no modo inversor, transferência típica de 10 ms, bateria de 48 V com partida mínima em 44 V, chumbo-ácido ou lítio, placas de até 5.500 W e 500 V de circuito aberto, MPPT de 120 a 450 V, carga solar de até 100 A e pela rede de 0 a 40 A, USB, RS485 e contato seco, de 1 a 6 unidades em paralelo, uso sem bateria, 446,9 × 350 × 133 mm e 14 kg. **O modelo não tem mais página de produto no site da PowMr**: só o manual, e a imagem da ficha é o desenho da capa dele. Sem grau de proteção nem consumo sem carga.",
         "consultadaEm": "2026-12-01"
       },
       {
@@ -248,7 +248,13 @@
         "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 01/12/2026. Nenhum número da ficha saiu daqui. O anúncio o chama de \"bifásico\" porque duas unidades em paralelo formam fase dividida.",
         "consultadaEm": "2026-12-01"
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/powmr-sunsmart-sp5k.webp",
+      "alt": "Desenho do inversor PowMr POW-SunSmart SP5K, da capa do manual",
+      "credito": "Imagem: PowMr",
+      "origem": "https://cdn.shopify.com/s/files/1/0746/0415/1079/files/POW-SunSmart_SP5K_User_Manual_V1.7.0419.pdf?v=1745050787"
+    }
   },
   {
     "slug": "powmr-relab-5ku-split",
