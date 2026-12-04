@@ -743,6 +743,26 @@ build quebra acima disso, e `npx tsc` e `npm run afiliados` **não** pegam: roda
    2 a 3 minutos, terças e quintas, com o material no OneDrive. **Em vigor: o
    formato atual.**
 
+### Títulos, 04/12/2026
+
+- **Search Console, últimos 28 dias lidos em 04/12:** 111 cliques, 14,1 mil
+  impressões, CTR 0,8%, posição 10. Fichas: 612 páginas, 7.895 impressões, 52
+  cliques, 0,66%. Comparativos: 100, 4.319, 55, 1,27%. Análises: 41 páginas,
+  796 impressões, posição 8,1 e **zero clique**. Só 598 consultas têm o texto
+  visível, 1.414 impressões, cerca de 10% do total.
+- **Teste de título das análises (07/11) encerrado sem vencedor:** os dois
+  grupos ficaram em zero clique, e as buscas com "vale a pena" ou "é bom"
+  somam 9 impressões. As 51 análises passaram a "<categoria> <marca> <modelo>:
+  análise, prós e contras" (ou só "prós e contras" / "análise" quando não
+  cabe em 60), sem pergunta e sem "ficha técnica", que é da ficha.
+- **Fichas de celular:** os termos do título viraram processador, tela e
+  bateria (eram bateria, tela e câmera), pelas buscas "a07 processador" e
+  "a07 tamanho".
+- **Soundcore P20i × P30i:** `tituloCurto` com "Fone Anker", que as buscas
+  trazem. 959 impressões na posição 6,6 e 4 cliques antes da troca.
+- **Conferir em janeiro**, com filtro de página `/reviews/` e comparação de
+  datas antes e depois de 04/12.
+
 ### Registro de 17 a 19/11/2026
 
 - **Search Console, 20/10 a 16/11/2026:** 71 cliques, 9,52 mil impressões, CTR

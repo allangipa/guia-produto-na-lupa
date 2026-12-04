@@ -18,7 +18,7 @@ const TERMOS: Record<string, string[]> = {
   batedeiras: ["potência", "tigela", "velocidades"],
   cafeteiras: ["xícaras", "potência", "capacidade"],
   "casa-conectada": ["app", "Alexa", "sem nuvem"],
-  celular: ["bateria", "tela", "câmera"],
+  celular: ["processador", "tela", "bateria"],
   cftv: ["canais", "1080p", "HD"],
   chaleiras: ["litros", "potência", "temperatura"],
   conectividade: ["velocidade", "bandas", "portas"],
