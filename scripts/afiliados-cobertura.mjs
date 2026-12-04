@@ -112,8 +112,10 @@ function blocosDeLojas(texto) {
   let atual = null;
   let ultimoNome = null;
   for (const linha of texto.split("\n")) {
-    const nome = linha.match(/^\s*(?:-\s*)?(?:produto|nome):\s*"([^"]+)"\s*$/);
-    if (nome) ultimoNome = nome[1];
+    // Aceita aspas escapadas no nome ("Lenovo Idea Tab 11\""). Sem isso, o bloco
+    // de lojas seguinte era atribuído ao produto anterior (falso erro, 04/12/2026).
+    const nome = linha.match(/^\s*(?:-\s*)?(?:produto|nome):\s*"((?:[^"\\]|\\.)+)"\s*$/);
+    if (nome) ultimoNome = nome[1].replace(/\\(.)/g, "$1");
     const abre = linha.match(/^(\s*)lojas:\s*(\{\s*\})?\s*$/);
     if (abre) {
       indentacao = abre[1].length;

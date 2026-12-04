@@ -39,7 +39,8 @@
       "garantiaMeses": null
     },
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0HJB6Q8HN"
+      "amazon": "https://www.amazon.com.br/dp/B0HJB6Q8HN",
+      "mercadolivre": "https://meli.la/2NgFni2"
     },
     "fontes": [
       {
@@ -114,7 +115,8 @@
       "garantiaMeses": null
     },
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0HJB1C68N"
+      "amazon": "https://www.amazon.com.br/dp/B0HJB1C68N",
+      "mercadolivre": "https://meli.la/1pxrQ2Y"
     },
     "fontes": [
       {
@@ -189,7 +191,8 @@
       "garantiaMeses": null
     },
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0GQW2J4SK"
+      "amazon": "https://www.amazon.com.br/dp/B0GQW2J4SK",
+      "mercadolivre": "https://meli.la/1vKXSaf"
     },
     "fontes": [
       {
@@ -256,7 +259,8 @@
       "garantiaMeses": null
     },
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0FQHFTDF7"
+      "amazon": "https://www.amazon.com.br/dp/B0FQHFTDF7",
+      "mercadolivre": "https://meli.la/2wuf9UZ"
     },
     "fontes": [
       {
@@ -323,7 +327,8 @@
       "garantiaMeses": null
     },
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0HJBSMSL7"
+      "amazon": "https://www.amazon.com.br/dp/B0HJBSMSL7",
+      "mercadolivre": "https://meli.la/2qjPNmB"
     },
     "fontes": [
       {
@@ -401,7 +406,8 @@
       "cargaSemFioW"
     ],
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0FPYV6K68"
+      "amazon": "https://www.amazon.com.br/dp/B0FPYV6K68",
+      "mercadolivre": "https://meli.la/2F7DNKB"
     },
     "fontes": [
       {
@@ -471,7 +477,8 @@
       "garantiaMeses": 12
     },
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0GVT7QXF7"
+      "amazon": "https://www.amazon.com.br/dp/B0GVT7QXF7",
+      "mercadolivre": "https://meli.la/1A8KAV3"
     },
     "fontes": [
       {
@@ -543,7 +550,8 @@
       "cargaSemFioW"
     ],
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0FR5NSCF7"
+      "amazon": "https://www.amazon.com.br/dp/B0FR5NSCF7",
+      "mercadolivre": "https://meli.la/1e4M2ky"
     },
     "fontes": [
       {
@@ -631,7 +639,8 @@
       "cargaSemFioW"
     ],
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0FCYP5FB2"
+      "amazon": "https://www.amazon.com.br/dp/B0FCYP5FB2",
+      "mercadolivre": "https://meli.la/1c3TS3W"
     },
     "fontes": [
       {
@@ -718,7 +727,8 @@
       "cargaSemFioW"
     ],
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0GQC19Y8D"
+      "amazon": "https://www.amazon.com.br/dp/B0GQC19Y8D",
+      "mercadolivre": "https://meli.la/317YTWP"
     },
     "fontes": [
       {
@@ -799,7 +809,8 @@
       "cargaSemFioW"
     ],
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0F9MNPVKG"
+      "amazon": "https://www.amazon.com.br/dp/B0F9MNPVKG",
+      "mercadolivre": "https://meli.la/1ievbNw"
     },
     "divergencias": [
       {
@@ -872,7 +883,8 @@
       "cargaSemFioW"
     ],
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0DHWF5G76"
+      "amazon": "https://www.amazon.com.br/dp/B0DHWF5G76",
+      "mercadolivre": "https://meli.la/14b31ZP"
     },
     "divergencias": [
       {
@@ -945,7 +957,8 @@
       "cargaSemFioW"
     ],
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0FPHYC9FQ"
+      "amazon": "https://www.amazon.com.br/dp/B0FPHYC9FQ",
+      "mercadolivre": "https://meli.la/2JXoQU4"
     },
     "fontes": [
       {
@@ -1006,7 +1019,8 @@
       "garantiaMeses": null
     },
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0DJFTCKNN"
+      "amazon": "https://www.amazon.com.br/dp/B0DJFTCKNN",
+      "mercadolivre": "https://meli.la/1bEMy43"
     },
     "fontes": [
       {
@@ -1128,7 +1142,8 @@
       "garantiaMeses": null
     },
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0GTRWMZWZ"
+      "amazon": "https://www.amazon.com.br/dp/B0GTRWMZWZ",
+      "mercadolivre": "https://meli.la/1Ys3yQt"
     },
     "fontes": [
       {
@@ -1262,7 +1277,8 @@
       "garantiaMeses": 12
     },
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0GVSYZJ4W"
+      "amazon": "https://www.amazon.com.br/dp/B0GVSYZJ4W",
+      "mercadolivre": "https://meli.la/2QkAJoF"
     },
     "fontes": [
       {
@@ -1323,7 +1339,8 @@
       "garantiaMeses": null
     },
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0GL9QPQYL"
+      "amazon": "https://www.amazon.com.br/dp/B0GL9QPQYL",
+      "mercadolivre": "https://meli.la/2jVBcnb"
     },
     "fontes": [
       {
@@ -1381,7 +1398,8 @@
       "cargaSemFioW"
     ],
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0GKBP4GNY"
+      "amazon": "https://www.amazon.com.br/dp/B0GKBP4GNY",
+      "mercadolivre": "https://meli.la/2ChJTXL"
     },
     "fontes": [
       {
