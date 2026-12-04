@@ -522,7 +522,7 @@
     "marca": "AOC",
     "modelo": "22B35HM23",
     "categoria": "monitores",
-    "resumo": "O mais barato da base: VA de 21,5\" com 100 Hz nativos e 120 com overclock, pela AOC. HDMI e VGA, 250 nits pela Amazon. O \"1 ms\" é MPRT.",
+    "resumo": "VA de 21,5\" com 100 Hz nativos e 120 com overclock, pela AOC. HDMI e VGA, 250 nits pela Amazon. O \"1 ms\" é MPRT.",
     "atualizadoEm": "2026-09-14",
     "imagem": {
       "src": "/produtos/aoc-22b35hm23.webp",
@@ -642,7 +642,7 @@
     "marca": "LG",
     "modelo": "20U401A-B",
     "categoria": "monitores",
-    "resumo": "O menor e mais barato LG: 20\" TN de 1600 × 900, 75 Hz, 2 ms GtG e 11 W. A ficha-chave da LG escreve \"Full HD\"; o título da própria LG e a Amazon dizem 1600 × 900. Adotamos a resolução real e registramos.",
+    "resumo": "O menor LG da base: 20\" TN de 1600 × 900, 75 Hz, 2 ms GtG e 11 W. A ficha-chave da LG escreve \"Full HD\"; o título da própria LG e a Amazon dizem 1600 × 900. Adotamos a resolução real e registramos.",
     "atualizadoEm": "2026-09-14",
     "imagem": {
       "src": "/produtos/lg-20u401a.webp",

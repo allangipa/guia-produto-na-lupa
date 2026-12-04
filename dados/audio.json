@@ -265,7 +265,7 @@
     "marca": "Philips",
     "modelo": "TAUE101BK/00",
     "categoria": "audio",
-    "resumo": "O único com fio da base, e o mais barato. Driver de 14,2 mm — maior que o de qualquer TWS aqui — e sistema acústico aberto, que a Philips vende como conforto e que também deixa o som vazar.",
+    "resumo": "O único com fio da base. Driver de 14,2 mm — maior que o de qualquer TWS aqui — e sistema acústico aberto, que a Philips vende como conforto e que também deixa o som vazar.",
     "atualizadoEm": "2026-09-14",
     "imagem": {
       "src": "/produtos/philips-taue101.webp",
@@ -1031,7 +1031,7 @@
     "marca": "Xiaomi",
     "modelo": "M2420E1",
     "categoria": "audio",
-    "resumo": "O mais bem documentado dos TWS baratos da base: a Xiaomi publica impedância, capacidade das baterias em mAh, peso de cada peça e dimensões. Não declara codecs nem proteção contra água.",
+    "resumo": "O mais bem documentado dos TWS de entrada da base: a Xiaomi publica impedância, capacidade das baterias em mAh, peso de cada peça e dimensões. Não declara codecs nem proteção contra água.",
     "atualizadoEm": "2026-09-18",
     "specs": {
       "formato": "TWS (par sem fio com estojo)",

@@ -108,7 +108,7 @@
     "marca": "Kingston",
     "modelo": "A400 480GB",
     "categoria": "armazenamento",
-    "resumo": "O SSD de 2,5 polegadas para trocar o HD de um computador antigo. Os 500 MB/s são o teto do barramento SATA, não do disco — e é por isso que ele custa menos que um NVMe sem ser dez vezes mais lento na prática.",
+    "resumo": "O SSD de 2,5 polegadas para trocar o HD de um computador antigo. Os 500 MB/s são o teto do barramento SATA, não do disco.",
     "atualizadoEm": "2026-09-18",
     "specs": {
       "tipo": "SSD interno SATA 2,5 pol",
