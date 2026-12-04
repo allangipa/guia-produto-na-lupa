@@ -256,6 +256,86 @@ const PINS = [
       "Ideia simples para o banheiro: um tapete fofo na saída do box e outro igual na frente da pia. O kit parecido do link tem 2 tapetes chenille cinza de 58 × 38 cm, antiderrapantes e laváveis na máquina, pelo anúncio.",
     alt: "Tapete de banheiro cinza de chenille felpudo no piso claro em frente ao box. Imagem gerada por IA.",
   },
+
+  // Varanda e home office (Allan, 29/11/2026).
+  {
+    id: "varanda-01-varal-luz",
+    chapeu: "Ideia de decoração · varanda",
+    titulo: "Varanda acesa à noite com varal de luz",
+    item: "Varal de luz 20 m com lâmpadas bolinha de 15 W, branco quente, 127 V",
+    anuncio: "https://www.mercadolivre.com.br/p/MLB42780086",
+    link: "https://meli.la/2HJqDLT",
+    pasta: "Ideias de decoração: varanda",
+    tituloPin: "Varal de luz na varanda: lâmpadas bolinha em branco quente",
+    descricao:
+      "Ideia para usar a varanda à noite: um varal de luz com lâmpadas bolinha em branco quente, em laços sobre a mesa. O varal parecido do link tem 20 m, lâmpadas incandescentes de 15 W, soquete E27 e luz de 3.000 K, na versão 127 V, pelo anúncio.",
+    alt: "Varanda de apartamento ao anoitecer com varal de lâmpadas bolinha acesas sobre uma mesinha de madeira. Imagem gerada por IA.",
+  },
+  {
+    id: "varanda-02-rede",
+    chapeu: "Ideia de decoração · varanda",
+    titulo: "Rede verde na varanda para a tarde de domingo",
+    item: "Rede de descanso casal verde, algodão, 4,4 × 1,6 m, até 350 kg",
+    anuncio: "https://www.mercadolivre.com.br/p/MLB25859820",
+    link: "https://meli.la/1GehVJo",
+    pasta: "Ideias de decoração: varanda",
+    tituloPin: "Rede de descanso na varanda: rede casal verde de algodão",
+    descricao:
+      "Ideia para a varanda virar lugar de descanso: uma rede grande entre dois pilares, com almofada e um livro. A rede parecida do link é casal, verde, de algodão, mede 4,4 × 1,6 m e aguenta até 350 kg; vem sem kit de instalação, pelo anúncio.",
+    alt: "Varanda com rede verde de algodão pendurada entre pilares de madeira, plantas e luz de fim de tarde. Imagem gerada por IA.",
+  },
+  {
+    id: "varanda-03-vasos",
+    chapeu: "Ideia de decoração · varanda",
+    titulo: "Horta de temperos na varanda do apartamento",
+    item: "Kit 6 vasos autoirrigáveis pequenos (N2), pretos",
+    anuncio: "https://www.mercadolivre.com.br/p/MLB2089062146",
+    link: "https://meli.la/1ZxzEXL",
+    pasta: "Ideias de decoração: varanda",
+    tituloPin: "Horta na varanda do apartamento: vasos autoirrigáveis pretos",
+    descricao:
+      "Ideia para ter temperos frescos em pouco espaço: uma fileira de vasos iguais na prateleira da varanda. O kit parecido do link tem 6 vasos autoirrigáveis pequenos, tamanho N2, na cor preta; vem sem sementes, pelo anúncio.",
+    alt: "Prateleira de varanda com seis vasos pretos pequenos de manjericão, alecrim, hortelã e outros temperos. Imagem gerada por IA.",
+  },
+  {
+    id: "office-01-luminaria",
+    chapeu: "Ideia de decoração · home office",
+    titulo: "Luz na mesa certa para trabalhar à noite",
+    item: "Luminária de mesa LED branca, articulável, dobrável, recarregável por USB",
+    anuncio: "https://www.mercadolivre.com.br/p/MLB54284318",
+    link: "https://meli.la/2nLqxtx",
+    pasta: "Ideias de decoração: home office",
+    tituloPin: "Home office: luminária de mesa LED articulável e recarregável",
+    descricao:
+      "Ideia para o home office que vai até a noite: uma luminária pequena de braço articulado, mirando o caderno e o teclado. A luminária parecida do link é branca, de LED, dobrável, recarregável por USB e com toque, pelo anúncio.",
+    alt: "Mesa de home office à noite com luminária de mesa branca articulada iluminando caderno e teclado. Imagem gerada por IA.",
+  },
+  {
+    id: "office-02-suporte",
+    chapeu: "Ideia de decoração · home office",
+    titulo: "Notebook na altura dos olhos",
+    item: "Suporte de notebook em alumínio prateado, dobrável, 6 posições",
+    anuncio: "https://www.mercadolivre.com.br/p/MLB27065699",
+    link: "https://meli.la/2TzyfJu",
+    pasta: "Ideias de decoração: home office",
+    tituloPin: "Suporte de notebook de alumínio: home office mais ergonômico",
+    descricao:
+      "Ideia para o home office: notebook levantado num suporte, com teclado e mouse à parte na frente. O suporte parecido do link é de alumínio prateado, dobrável, com 6 posições, eleva 15,1 cm e serve de 14 a 20 polegadas, pelo anúncio.",
+    alt: "Notebook elevado num suporte de alumínio prateado sobre mesa de madeira, com teclado e mouse à frente. Imagem gerada por IA.",
+  },
+  {
+    id: "office-03-deskpad",
+    chapeu: "Ideia de decoração · home office",
+    titulo: "Mesa limpa com um deskpad preto",
+    item: "Mousepad/deskpad preto 90 × 40 cm, couro sintético, antiderrapante",
+    anuncio: "https://www.mercadolivre.com.br/p/MLB20266125",
+    link: "https://meli.la/2yEhMF8",
+    pasta: "Ideias de decoração: home office",
+    tituloPin: "Deskpad preto 90 × 40 cm: mesa de home office minimalista",
+    descricao:
+      "Ideia para a mesa de trabalho parecer arrumada: um deskpad grande e liso embaixo do teclado e do mouse. O parecido do link é preto, mede 90 × 40 cm, tem 2 mm, é de couro sintético com base antiderrapante, pelo anúncio.",
+    alt: "Mesa de home office vista de cima com deskpad preto grande sob teclado, mouse e caderno. Imagem gerada por IA.",
+  },
 ];
 
 /* ---------------------------------------------------------------- fontes */

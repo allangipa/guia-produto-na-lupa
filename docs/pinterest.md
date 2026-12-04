@@ -120,3 +120,9 @@ Segunda leva (cozinha e banheiro, pastas "Ideias de decoração: cozinha" e
 cozinha-02 e banheiro-02 (04/12), cozinha-03 e banheiro-03 (05/12), sempre
 cozinha às 12:00 e banheiro às 20:00. Anúncio em "cores sortidas" não entra:
 a cena mostraria uma cor que talvez não chegue.
+
+Terceira leva (varanda e home office, pastas "Ideias de decoração: varanda"
+e "Ideias de decoração: home office"): varanda-01 e office-01 (06/12),
+varanda-02 e office-02 (07/12), varanda-03 e office-03 (08/12), varanda às
+12:00 e home office às 20:00. Com ela, 18 pins na fila do Pinterest até
+08/12.
