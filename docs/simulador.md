@@ -385,6 +385,12 @@ a casa de 127 com aviso. O pico não entra no filtro: as fichas misturam W e VA
 e só uma dá a duração, e a comparação fica em "confira". Placa continua sem
 ficha. A página deixou de usar `semProdutos`.
 
+Em 04/12/2026 a base de inversores trocou três fichas sem Mercado Livre por
+duas com link: PowMr SunSmart 10K (120 e 240 V) e Intelbras ISV 1501 (127 V).
+O aviso de 127 V só sai quando a ficha indicada não escreve 127, e há um aviso
+novo quando o campo `tipo` começa por "Só inversor": o ISV 1501 não carrega a
+bateria.
+
 ## Placas no backup residencial (02/12/2026)
 
 Com a categoria `paineis-solares` aberta, o item "Placa solar" do backup

@@ -374,6 +374,13 @@ Console: quase toda busca que traz o site é "modelo + ficha técnica"):
   RELAB 5KU-SPLIT, Victron MultiPlus-II 24/3000 120 V. O eixo é a tensão de
   saída (três só 230 V, dois só 120 V, um 110 e 220 V; nenhum fala em 127);
   garantia no Brasil e Inmetro, 0 de 6; três anúncios divergem do manual.
+  **Trocados em 04/12/2026** (pedido do Allan: só modelo com Mercado Livre):
+  saíram Anern, PowMr SP5K e RELAB 5KU-SPLIT, com a análise e o comparativo
+  deles, e entraram PowMr POW-SunSmart 10K (120 e 240 V, sem paralelo) e
+  Intelbras ISV 1501 (127 V, garantia no Brasil e Inmetro; só inversor, sem
+  carregador). São cinco fichas: dois só 230 V, um 120, um 127, um 120 e 240.
+  O RELAB 10KU-SPLIT tem catálogo com o código, mas o gerador de links
+  responde "não cumpre com os requisitos do Programa".
   *Painéis*: na Amazon só um módulo com ficha estava em estoque (Callsun 100 W,
   importado); Canadian, Resun, Znshine e ERA tinham anúncio sem oferta. A
   categoria abriu em 02/12/2026 pelo Mercado Livre (item abaixo).

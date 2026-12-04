@@ -6407,17 +6407,18 @@ export const camposBateriaEstacionaria: Campo[] = [
 /**
  * Inversores híbridos e off-grid, desde 01/12/2026, para o simulador de backup
  * ter o que indicar. O eixo é a tensão de saída: são aparelhos de catálogo
- * global, em 230 V ou em 120 V, e só um dos seis entrega 110 e 220 V. Garantia
- * no Brasil e Inmetro: nenhum documento declara.
+ * global, em 230 V ou em 120 V, e só um dos cinco entrega 120 e 240 V. Garantia
+ * no Brasil, Inmetro e 127 V: só a Intelbras ISV 1501, que entrou em 04/12/2026
+ * e é só inversor, sem carregador.
  */
 export const camposInversor: Campo[] = [
   { chave: "tipo", rotulo: "Tipo", grupo: "O que é", tipo: "texto", filtro: "opcoes", contaTransparencia: true },
   { chave: "potenciaW", rotulo: "Potência contínua", grupo: "Saída", tipo: "numero", unidade: "W", melhor: "maior", filtro: "faixa", ajuda: "O que o inversor sustenta o tempo todo. É com ela que se compara a soma dos aparelhos ligados.", contaTransparencia: true },
-  { chave: "pico", rotulo: "Potência de pico", grupo: "Saída", tipo: "texto", ajuda: "O que ele aguenta por instantes, na partida de um motor. Só uma das seis fichas diz por quantos segundos.", contaTransparencia: true },
-  { chave: "tensaoSaida", rotulo: "Tensão de saída", grupo: "Saída", tipo: "texto", filtro: "opcoes", ajuda: "O campo que mais pesa no Brasil. Três dos seis só entregam 230 V, dois só 120 V, e um entrega 110 e 220 V. Nenhum documento fala em 127 V.", contaTransparencia: true },
+  { chave: "pico", rotulo: "Potência de pico", grupo: "Saída", tipo: "texto", ajuda: "O que ele aguenta por instantes, na partida de um motor. Só uma das cinco fichas diz por quantos segundos.", contaTransparencia: true },
+  { chave: "tensaoSaida", rotulo: "Tensão de saída", grupo: "Saída", tipo: "texto", filtro: "opcoes", ajuda: "O campo que mais pesa no Brasil. Dois dos cinco só entregam 230 V, um só 120 V, um só 127 V, e um entrega 120 e 240 V.", contaTransparencia: true },
   { chave: "formaOnda", rotulo: "Forma de onda", grupo: "Saída", tipo: "texto", contaTransparencia: true },
   { chave: "eficiencia", rotulo: "Eficiência", grupo: "Saída", tipo: "texto", ajuda: "Cada ficha mede num ponto diferente: das placas ao inversor, da bateria ao inversor ou o máximo, sem dizer qual. Os números não se comparam entre marcas.", contaTransparencia: true },
-  { chave: "consumoSemCargaW", rotulo: "Consumo sem carga", grupo: "Saída", tipo: "numero", unidade: "W", melhor: "menor", ajuda: "O que o inversor gasta ligado, sem nada na saída. Sai da bateria a noite inteira, e uma ficha em seis publica.", contaTransparencia: true },
+  { chave: "consumoSemCargaW", rotulo: "Consumo sem carga", grupo: "Saída", tipo: "numero", unidade: "W", melhor: "menor", ajuda: "O que o inversor gasta ligado, sem nada na saída. Sai da bateria a noite inteira, e uma ficha em cinco publica em watts.", contaTransparencia: true },
   { chave: "transferencia", rotulo: "Tempo de transferência", grupo: "Saída", tipo: "texto", contaTransparencia: true },
   { chave: "tensaoBateria", rotulo: "Tensão da bateria", grupo: "Bateria", tipo: "texto", filtro: "opcoes", contaTransparencia: true },
   { chave: "correnteCargaMaxA", rotulo: "Corrente máxima de carga", grupo: "Bateria", tipo: "numero", unidade: "A", melhor: "maior", contaTransparencia: true },
@@ -6433,7 +6434,7 @@ export const camposInversor: Campo[] = [
   { chave: "grauProtecao", rotulo: "Grau de proteção", grupo: "Instalação", tipo: "texto", contaTransparencia: true },
   { chave: "pesoKg", rotulo: "Peso", grupo: "Instalação", tipo: "numero", unidade: "kg", melhor: "menor", contaTransparencia: true },
   { chave: "dimensoesMm", rotulo: "Dimensões", grupo: "Instalação", tipo: "texto", unidade: "mm", contaTransparencia: true },
-  { chave: "garantia", rotulo: "Garantia declarada", grupo: "Instalação", tipo: "texto", ajuda: "Nenhum dos seis documentos declara garantia no Brasil nem registro no Inmetro.", contaTransparencia: true },
+  { chave: "garantia", rotulo: "Garantia declarada", grupo: "Instalação", tipo: "texto", ajuda: "Um dos cinco documentos declara garantia no Brasil e registro no Inmetro, o da Intelbras.", contaTransparencia: true },
 ];
 
 /**

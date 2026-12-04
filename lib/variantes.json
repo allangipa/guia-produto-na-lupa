@@ -82,13 +82,6 @@
     ],
     "original": 750
   },
-  "/produtos/anern-an-sci-es-1500.webp": {
-    "larguras": [
-      240,
-      480
-    ],
-    "original": 500
-  },
   "/produtos/anker-nano-a1653.webp": {
     "larguras": [
       240,
@@ -2251,6 +2244,13 @@
       480
     ],
     "original": 1000
+  },
+  "/produtos/intelbras-isv-1501.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1200
   },
   "/produtos/intelbras-mca-1002.webp": {
     "larguras": [
@@ -4798,19 +4798,12 @@
     ],
     "original": 1000
   },
-  "/produtos/powmr-relab-5ku-split.webp": {
+  "/produtos/powmr-sunsmart-10k.webp": {
     "larguras": [
       240,
       480
     ],
-    "original": 800
-  },
-  "/produtos/powmr-sunsmart-sp5k.webp": {
-    "larguras": [
-      240,
-      480
-    ],
-    "original": 1163
+    "original": 846
   },
   "/produtos/ppa-contatto-wifi.webp": {
     "larguras": [

@@ -160,7 +160,7 @@ export type ProjetoBackup = { titulo: string; motivos: string[]; avisos: string[
  *
  * Inversor: potência contínua declarada maior ou igual à soma de tudo ligado,
  * e saída na tensão da casa. "230 V" e "220/230 V" atendem 220; "120 V"
- * atende a casa de 127 com aviso, porque nenhum documento fala em 127; só a
+ * atende a casa de 127 com aviso quando a ficha não escreve 127; só a
  * saída em fase dividida atende as duas. Entre os que cabem, o menor.
  */
 const num = (v: unknown) => (typeof v === "number" ? v : null);
@@ -228,7 +228,10 @@ function indicarInversor(simultaneaW: number, casa: TensaoCasa, base: Produto[])
       .join(", ");
   const [a, ...resto] = cabem;
   return {
-    aviso: casa === "127" ? "Nenhum documento de fabricante da base fala em 127 V. Os inversores indicados para casa de 127 V declaram saída de 110 ou 120 V." : undefined,
+    aviso: [
+      casa === "127" && !/\b127\b/.test(txt(a.specs.tensaoSaida)) ? "A ficha do inversor indicado para casa de 127 V declara saída de 110 ou 120 V, não de 127." : null,
+      /^só inversor/i.test(txt(a.specs.tipo)) ? `O ${a.nome} é só inversor: não carrega a bateria nem tem entrada de placas. O carregador ou o controlador de carga é outro aparelho.` : null,
+    ].filter(Boolean).join(" ") || undefined,
     produto: a.slug,
     porque: `Para ${n(simultaneaW)} W com tudo ligado, em ${rotuloCasa}, o menor da base que cabe é o ${a.nome}: ${frase(a)}.`,
     alternativa: resto[0] ? { produto: resto[0].slug, motivo: frase(resto[0]) } : undefined,
@@ -353,7 +356,7 @@ export function montarProjetoBackup(r: RespostasBackup, baseTodas: Record<string
       regra: `A potência contínua é a soma de tudo ligado; o pico soma a partida do maior motor. Compare com os watts que o inversor declara, não com o VA.${invIndicado.produto ? " Entre os inversores da base com saída na tensão da casa, o de menor potência que cabe." : ""}`,
       confira: [
         ...(invIndicado.produto && c.picoW > c.simultaneaW ? [`O pico de ${n(c.picoW)} W do seu projeto contra o pico que a ficha do inversor declara: a comparação é sua, porque as fichas misturam W e VA.`] : []),
-        ...(invIndicado.produto ? ["A garantia no Brasil: nenhum documento dos inversores da base declara."] : []),
+        ...(invIndicado.produto ? ["A garantia no Brasil: um documento dos inversores da base declara, o da Intelbras."] : []),
         "A potência de pico do inversor e por quantos segundos ele a sustenta.",
         "O consumo do inversor sem carga, que entra na conta da bateria.",
         "As tensões de bateria e a potência de placas que o inversor aceita.",
