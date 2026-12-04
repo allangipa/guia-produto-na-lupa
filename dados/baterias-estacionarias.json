@@ -154,7 +154,8 @@
       "capacidadeNominalAh"
     ],
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B07CH4QP64"
+      "amazon": "https://www.amazon.com.br/dp/B07CH4QP64",
+      "mercadolivre": "https://meli.la/1GFMQwj"
     },
     "fontes": [
       {
@@ -214,7 +215,8 @@
       "capacidadeNominalAh"
     ],
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B07C35YN5N"
+      "amazon": "https://www.amazon.com.br/dp/B07C35YN5N",
+      "mercadolivre": "https://meli.la/2a7JGDv"
     },
     "fontes": [
       {
