@@ -378,9 +378,11 @@ Console: quase toda busca que traz o site é "modelo + ficha técnica"):
   saíram Anern, PowMr SP5K e RELAB 5KU-SPLIT, com a análise e o comparativo
   deles, e entraram PowMr POW-SunSmart 10K (120 e 240 V, sem paralelo) e
   Intelbras ISV 1501 (127 V, garantia no Brasil e Inmetro; só inversor, sem
-  carregador). São cinco fichas: dois só 230 V, um 120, um 127, um 120 e 240.
-  O RELAB 10KU-SPLIT tem catálogo com o código, mas o gerador de links
-  responde "não cumpre com os requisitos do Programa".
+  carregador). O RELAB 10KU-SPLIT entrou no mesmo dia **só com Amazon**
+  (exceção pedida pelo Allan): no Mercado Livre tem catálogo com o código,
+  mas o gerador de links responde "não cumpre com os requisitos do
+  Programa". São seis fichas: dois só 230 V, um 120, um 127, dois com duas
+  tensões.
   *Painéis*: na Amazon só um módulo com ficha estava em estoque (Callsun 100 W,
   importado); Canadian, Resun, Znshine e ERA tinham anúncio sem oferta. A
   categoria abriu em 02/12/2026 pelo Mercado Livre (item abaixo).

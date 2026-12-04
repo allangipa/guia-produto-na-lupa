@@ -274,6 +274,76 @@
     }
   },
   {
+    "slug": "powmr-relab-10ku-split",
+    "nome": "PowMr POW-RELAB 10KU-SPLIT 10 kW",
+    "marca": "PowMr",
+    "modelo": "POW-RELAB 10KU-SPLIT",
+    "categoria": "inversores",
+    "resumo": "10.000 W com saída de 110 e 220 V numa unidade e pico de 30.000 W. É de baixa frequência, pesa 50,7 kg, a entrada da rede é só em 110 V e as placas param em 5.400 W.",
+    "atualizadoEm": "2026-12-04",
+    "specs": {
+      "tipo": "Baixa frequência, com carregador solar",
+      "potenciaW": 10000,
+      "pico": "30.000 W",
+      "tensaoSaida": "110 V e 220 V (fase dividida)",
+      "formaOnda": "Senoidal pura",
+      "eficiencia": "Acima de 98%, no modo inversor",
+      "consumoSemCargaW": null,
+      "transferencia": "Menos de 8 ms",
+      "tensaoBateria": "48 V",
+      "correnteCargaMaxA": null,
+      "correnteCargaRedeA": 105,
+      "baterias": "Chumbo (selada, gel, ventilada e AGM) e lítio",
+      "semBateria": null,
+      "potenciaFvMaxW": 5400,
+      "tensaoFvMaxV": 245,
+      "faixaMppt": "60 a 245 V",
+      "correnteCargaSolarA": 100,
+      "comunicacao": "RS232 ou RS485, com BMS",
+      "paralelo": null,
+      "grauProtecao": null,
+      "pesoKg": 50.7,
+      "dimensoesMm": "545 × 400 × 200 (C × L × A)",
+      "garantia": null
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0DQ7W3BBH"
+    },
+    "fontes": [
+      {
+        "id": "powmr-relab-10ku-split-manual",
+        "titulo": "Manual do usuário POW-RELAB SPLIT Series, versão 2.1",
+        "url": "https://cdn.shopify.com/s/files/1/0746/0415/1079/files/POW-RELAB-SPLIT_SERIES_User_Manual_V2.1.0403.pdf?v=1775184478",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Coluna POW-RELAB 10KU-SPLIT: 10.000 W, pico de 30.000 W, bateria de 48 V, saída de 110 Vac entre neutro e cada fase e 220 Vac entre as fases, 50 ou 60 Hz, senoidal pura, eficiência acima de 98% no modo inversor, transferência menor que 8 ms, entrada de rede de 110 Vac nominais (77 a 132), placas de até 5.400 W e 245 V de circuito aberto, MPPT de 60 a 245 V, carga solar de até 100 A e pela rede de até 105 A, baterias de chumbo e de lítio de até 500 Ah, RS232 ou RS485 com BMS, ruído abaixo de 45 dB, 545 × 400 × 200 mm e 50,7 kg. **A entrada de placas é a mesma do modelo de 5 kW da série**, com o dobro da potência de saída. Sem grau de proteção, consumo sem carga, paralelo ou garantia.",
+        "consultadaEm": "2026-12-04"
+      },
+      {
+        "id": "powmr-relab-10ku-split-oficial",
+        "titulo": "PowMr 10KW 48V split phase — página oficial",
+        "url": "https://powmr.com/products/10kw-48v-110-240vac-split-phase-low-frequency-inverter",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "A página do produto, de onde veio a foto. O título dela fala em 110/240 Vac; o manual, em 110/220. A foto original traz um selo promocional do módulo Wi-Fi, que foi coberto com o fundo branco na ficha.",
+        "consultadaEm": "2026-12-04"
+      },
+      {
+        "id": "amazon-B0DQ7W3BBH",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0DQ7W3BBH",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma que o modelo estava à venda em 04/12/2026. Nenhum número da ficha saiu daqui. O campo de modelo do anúncio diz POW-RELAB 10KU-SPLIT. **O anúncio cita 6.400 W de placas em 150 V, MPPT de 60 a 150 V e 120 A; o manual atual diz 5.400 W, 245 V e 100 A.** No Mercado Livre o modelo tem anúncio, mas sem link de afiliado.",
+        "consultadaEm": "2026-12-04"
+      }
+    ],
+    "imagem": {
+      "src": "/produtos/powmr-relab-10ku-split.webp",
+      "alt": "Inversor de baixa frequência PowMr POW-RELAB 10KU-SPLIT, com o módulo Wi-Fi ao lado",
+      "credito": "Imagem: PowMr",
+      "origem": "https://powmr.com/products/10kw-48v-110-240vac-split-phase-low-frequency-inverter"
+    }
+  },
+  {
     "slug": "victron-multiplus-ii-24-3000-120v",
     "nome": "Victron MultiPlus-II 24/3000/70-50 120 V",
     "marca": "Victron Energy",
