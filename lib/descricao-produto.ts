@@ -32,6 +32,7 @@ const LIMITE = 155;
  */
 const ROTULO_BUSCA: Record<string, string> = {
   tipo: "",
+  chip: "processador",
   capacidadeTotalL: "capacidade total",
   capacidadeUtilL: "capacidade útil",
   capacidadeUtilLiquidosL: "capacidade útil para líquidos",
@@ -82,7 +83,9 @@ const ORDEM_BUSCA: Record<string, string[]> = {
 function trecho(p: Produto, c: Campo): string | null {
   const v = p.specs[c.chave];
   if (v === null || v === undefined || typeof v === "boolean") return null;
-  const texto = valorLegivel(v, c);
+  // O chip vem com o detalhe entre parênteses ("Helio G99 (6 nm, ...)"); na
+  // linha de busca fica só o nome, que é o que a pessoa digitou.
+  const texto = c.chave === "chip" ? valorLegivel(v, c).replace(/\s*\([^)]*\)\s*$/, "") : valorLegivel(v, c);
   if (texto.length > 26) return null;
   const rotulo = ROTULO_BUSCA[c.chave] ?? rotuloCurto(c);
   // Rótulo vazio: só o valor ("câmera Wi-Fi interna").

@@ -956,6 +956,29 @@
     "naoSeAplica": [
       "cargaSemFioW"
     ],
+    "perguntas": [
+      {
+        "pergunta": "Qual o processador do Galaxy A07?",
+        "resposta": "A Samsung declara o **MediaTek Helio G99** no Galaxy A07: 6 nm, octa-core de até 2,2 GHz, com 4 GB de RAM e até 4 GB de RAM Plus."
+      },
+      {
+        "pergunta": "Qual o tamanho do Galaxy A07?",
+        "resposta": "A tela tem **6,7 polegadas** e o corpo mede 167,4 × 77,4 × 7,6 mm, com 184 g. A tela é PLS LCD em HD+, de 720 × 1600."
+      },
+      {
+        "pergunta": "O Galaxy A07 tem 5G?",
+        "resposta": "Não. A Samsung declara rede **4G** no Galaxy A07. A página oficial também registra que ele não tem NFC."
+      },
+      {
+        "pergunta": "Quanta memória tem o Galaxy A07?",
+        "resposta": "A versão desta ficha tem **4 GB de RAM e 128 GB** de armazenamento, com cartão microSD de até 2 TB."
+      },
+      {
+        "pergunta": "Qual a bateria do Galaxy A07?",
+        "resposta": "A Samsung declara **5.000 mAh** com carregamento rápido de 25 W com fio. O Galaxy A07 não tem carregamento sem fio."
+      }
+    ],
+    "perguntasDaBusca": true,
     "lojas": {
       "amazon": "https://www.amazon.com.br/dp/B0FPHYC9FQ",
       "mercadolivre": "https://meli.la/2JXoQU4"

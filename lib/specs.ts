@@ -136,6 +136,11 @@ export type Produto = {
    */
   perguntas?: { pergunta: string; resposta: string }[];
   /**
+   * As perguntas vieram das buscas que trazem gente a esta ficha (Search
+   * Console), e não das lojas. Muda só a frase de introdução na página.
+   */
+  perguntasDaBusca?: boolean;
+  /**
    * Campos que não se aplicam a este produto, pela natureza dele — não que o
    * fabricante tenha deixado de informar.
    *

@@ -3,6 +3,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { recortes, recorte as buscar, produtosDoRecorte } from "@/lib/recortes";
+import { produtosDaCategoria } from "@/lib/produtos";
+import { destaquesDa, valorLegivel, type Campo } from "@/lib/specs";
+import { conteudoDoProduto, type Comparativo } from "@/lib/conteudo";
+import { Perguntas } from "@/components/perguntas";
+import { schemaPerguntas } from "@/lib/schema";
 import { categoria as buscarCategoria } from "@/lib/categorias";
 import { camposDa } from "@/lib/produtos";
 import { dataLegivel } from "@/lib/conteudo";
@@ -41,6 +46,24 @@ export default async function PaginaRecorte({ params }: Params) {
   const produtos = produtosDoRecorte(r);
   const cat = buscarCategoria(r.categoria);
   const campos = camposDa(r.categoria);
+
+  // Tabela lado a lado: os campos pedidos pelo recorte ou os destaques da
+  // categoria, só os que existem na categoria.
+  const colunas = (r.colunas ?? destaquesDa(r.categoria))
+    .map((k) => campos.find((c) => c.chave === k))
+    .filter((c): c is Campo => Boolean(c));
+  // Valor comprido perde o comentário entre parênteses: a célula é de relance,
+  // e o texto inteiro está na ficha.
+  const celula = (v: string) => (v.length > 30 ? v.replace(/\s*\(.*$/, "") : v);
+
+  // Comparativos que põem frente a frente algum produto desta lista.
+  const comparativos: Comparativo[] = [];
+  for (const p of produtos) {
+    for (const c of conteudoDoProduto(p.lojas).comparativos) {
+      if (!comparativos.some((x) => x.slug === c.slug)) comparativos.push(c);
+    }
+  }
+  const perguntas = r.perguntas?.(produtos, produtosDaCategoria(r.categoria)) ?? [];
 
   return (
     <div className="mx-auto max-w-[var(--largura-ferramenta)] px-5 py-12">
@@ -117,6 +140,75 @@ export default async function PaginaRecorte({ params }: Params) {
           <p key={i} dangerouslySetInnerHTML={{ __html: negrito(p) }} />
         ))}
       </div>
+
+      {colunas.length > 0 && (
+        <section className="mt-12">
+          <h2 className="titulo-ui text-xl">Lado a lado</h2>
+          <p className="mt-1 max-w-[62ch] text-[0.9rem] text-tinta-suave">
+            O que cada fabricante declara, na mesma tela. Campo vazio na ficha
+            aparece como “não informa”.
+          </p>
+          <div className="mt-4 overflow-x-auto rounded-lg border border-linha">
+            <table className="w-full min-w-[40rem] border-collapse text-[0.9rem]">
+              <caption className="sr-only">{r.titulo}: comparação pelas fichas</caption>
+              <thead>
+                <tr>
+                  <th scope="col" className="border-b border-linha bg-superficie p-3 text-left font-medium">
+                    Modelo
+                  </th>
+                  {colunas.map((c) => (
+                    <th key={c.chave} scope="col" className="border-b border-linha bg-superficie p-3 text-left font-medium">
+                      {c.rotulo}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {produtos.map((p) => (
+                  <tr key={p.slug} className="border-b border-linha last:border-b-0">
+                    <th scope="row" className="p-3 text-left font-medium">
+                      <Link href={`/produtos/${p.slug}`} className="underline decoration-linha underline-offset-4">
+                        {p.nome}
+                      </Link>
+                    </th>
+                    {colunas.map((c) => (
+                      <td key={c.chave} className="p-3 align-top text-tinta-suave">
+                        {celula(valorLegivel(p.specs[c.chave] ?? null, c))}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
+
+      {comparativos.length > 0 && (
+        <section className="mt-12 max-w-[62ch]">
+          <h2 className="titulo-ui text-xl">Comparativos com fichas desta lista</h2>
+          <ul className="mt-4 space-y-2 text-[0.95rem]">
+            {comparativos.slice(0, 8).map((c) => (
+              <li key={c.slug}>
+                <Link href={`/comparativos/${c.slug}`} className="underline decoration-linha underline-offset-4">
+                  {c.tituloCurto ?? c.titulo}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {perguntas.length > 0 && (
+        <>
+          <JsonLd data={schemaPerguntas(perguntas)} />
+          <Perguntas
+            itens={perguntas}
+            titulo="Perguntas que as fichas respondem"
+            intro="São as perguntas que chegam pela busca. As respostas saem das fichas oficiais desta base, com os números, e são refeitas quando a lista muda."
+          />
+        </>
+      )}
 
       <section className="mt-12">
         <h2 className="titulo-ui text-xl">As fichas</h2>

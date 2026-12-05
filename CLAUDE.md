@@ -801,6 +801,22 @@ build quebra acima disso, e `npx tsc` e `npm run afiliados` **não** pegam: roda
   Electrolux LL10X. São 20 comparativos novos no dia.
 - **Conferir em janeiro** as impressões e os cliques dos vinte.
 
+### Lista de monitores de 27 e ficha do Galaxy A07, 05/12/2026
+
+- **Listas (`app/listas/[slug]`) ganharam três blocos:** tabela "Lado a lado"
+  (campos de `colunas` do recorte ou os destaques da categoria), links para os
+  comparativos que têm ficha da lista e, quando o recorte define `perguntas`,
+  FAQ com `FAQPage`. A tabela vale para as dez listas.
+- **`perguntas` do recorte é função**, recalculada no build: resposta com "a
+  maior" ou "só" não fica falsa quando a categoria cresce. Só
+  `monitores-27-polegadas` tem, por enquanto (350 impressões na posição 15,
+  buscas "monitor 27 polegadas" e "acima de 27 pol. monitor").
+- **Galaxy A07** (200 impressões na posição 27, buscas "a07 processador" e "a07
+  tamanho"): cinco `perguntas` na ficha, com `perguntasDaBusca: true`, que troca
+  a frase de introdução (as perguntas vêm do Search Console, não das lojas).
+- **Description de celular** traz o processador sem o parêntese: "tela 6,7 pol,
+  bateria 5.000 mAh e processador MediaTek Helio G99".
+
 ### Registro de 17 a 19/11/2026
 
 - **Search Console, 20/10 a 16/11/2026:** 71 cliques, 9,52 mil impressões, CTR

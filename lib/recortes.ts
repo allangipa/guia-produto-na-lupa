@@ -69,7 +69,82 @@ export type Recorte = {
   filtro: (p: Produto) => boolean;
   /** Parágrafos. Ver a exigência 3 acima. */
   texto: string[];
+  /**
+   * Campos da tabela "lado a lado" da página, desde 05/12/2026. Sem isso a
+   * tabela usa os destaques da categoria. A lista de cards não se lê de
+   * relance; a tabela põe os números de todas as fichas na mesma tela.
+   */
+  colunas?: string[];
+  /**
+   * Perguntas da busca, respondidas pela base. É função, e não texto fixo,
+   * porque toda resposta com "o maior", "o único" ou "só" fica falsa quando a
+   * categoria cresce: aqui ela é recalculada a cada build.
+   */
+  perguntas?: (dentro: Produto[], categoria: Produto[]) => { pergunta: string; resposta: string }[];
 };
+
+/** "A, B e C". */
+function lista(nomes: string[]): string {
+  if (nomes.length <= 1) return nomes.join("");
+  return `${nomes.slice(0, -1).join(", ")} e ${nomes[nomes.length - 1]}`;
+}
+
+/** Nome sem o trecho de tamanho e taxa que o título da lista já diz. */
+function curto(p: Produto): string {
+  return p.nome.replace(/\s+\d+"\s.*$/, "").replace(/\s+\d+"$/, "");
+}
+
+function perguntasMonitores27(dentro: Produto[], categoria: Produto[]) {
+  const num = (p: Produto, k: string) => (typeof p.specs[k] === "number" ? (p.specs[k] as number) : null);
+  const txt = (p: Produto, k: string) => (typeof p.specs[k] === "string" ? (p.specs[k] as string) : "");
+  const porHz = dentro.filter((p) => num(p, "taxaHz") !== null).sort((a, b) => num(b, "taxaHz")! - num(a, "taxaHz")!);
+  const fullHd = dentro.filter((p) => txt(p, "resolucao").includes("1920"));
+  const qhd = dentro.filter((p) => txt(p, "resolucao").includes("2560"));
+  const quatroK = dentro.filter((p) => txt(p, "resolucao").includes("3840"));
+  const comAltura = dentro.filter((p) => p.specs.ajusteAltura === true);
+  const semAltura = dentro.filter((p) => p.specs.ajusteAltura === false);
+  const alturaCalada = dentro.filter((p) => p.specs.ajusteAltura === null || p.specs.ajusteAltura === undefined);
+  const maiores = categoria
+    .filter((p) => (num(p, "telaPol") ?? 0) > 27)
+    .sort((a, b) => num(a, "telaPol")! - num(b, "telaPol")!);
+  const hz = (p: Produto) => `${curto(p)}, com ${num(p, "taxaHz")} Hz`;
+
+  const itens = [
+    {
+      pergunta: "Monitor de 27 polegadas Full HD, QHD ou 4K: qual a diferença?",
+      resposta:
+        `Na mesma tela de 27 polegadas, o Full HD tem **81,6 pontos por polegada**, o QHD tem 108,8 e o 4K tem 163,2. A conta é nossa, feita com a polegada e a resolução publicadas. Das ${dentro.length} fichas desta lista, ${fullHd.length} são em Full HD, ${qhd.length} em QHD e ${quatroK.length} em 4K.`,
+    },
+  ];
+  if (porHz.length >= 3) {
+    itens.push({
+      pergunta: "Qual monitor de 27 polegadas tem a maior taxa de atualização desta lista?",
+      resposta: `O **${hz(porHz[0])}**. Depois vêm o ${hz(porHz[1])}, e o ${hz(porHz[2])}. A taxa é a que cada fabricante declara na ficha.`,
+    });
+  }
+  if (quatroK.length) {
+    const p = quatroK[0];
+    itens.push({
+      pergunta: "Tem monitor de 27 polegadas 4K nesta lista?",
+      resposta: `Sim: o **${curto(p)}**, com ${txt(p, "resolucao")}, ${num(p, "taxaHz")} Hz e ${num(p, "brilhoNits")} nits declarados. É a ficha de maior resolução entre as ${dentro.length} de 27 polegadas.`,
+    });
+  }
+  if (comAltura.length) {
+    itens.push({
+      pergunta: "Qual monitor de 27 polegadas tem ajuste de altura?",
+      resposta:
+        `Pela ficha, o **${lista(comAltura.map(curto))}**. ${semAltura.length} fichas declaram que não têm ajuste de altura` +
+        (alturaCalada.length ? `, e ${alturaCalada.length === 1 ? "a do" : "as do"} ${lista(alturaCalada.map(curto))} não ${alturaCalada.length === 1 ? "informa" : "informam"}.` : "."),
+    });
+  }
+  if (maiores.length) {
+    itens.push({
+      pergunta: "E monitor acima de 27 polegadas?",
+      resposta: `A base tem ${maiores.length} ${maiores.length === 1 ? "ficha" : "fichas"} acima de 27 polegadas: ${lista(maiores.map((p) => `**${p.nome}**`))}. Elas não entram nesta lista, que é só das telas de 27, e estão na página da categoria de monitores.`,
+    });
+  }
+  return itens;
+}
 
 const N_MINIMO = 5;
 const TEXTO_MINIMO = 600;
@@ -153,6 +228,8 @@ export const recortes: Recorte[] = [
     posicaoNaSugestao: "1ª sugestão para “monitor”",
     criterio: "Fichas com tela de 27 polegadas declarada pelo fabricante.",
     filtro: (p) => p.specs.telaPol === 27,
+    colunas: ["resolucao", "painel", "taxaHz", "tempoRespostaMs", "medidaResposta", "brilhoNits", "ajusteAltura"],
+    perguntas: perguntasMonitores27,
     texto: [
       "“Monitor 27 polegadas” é a primeira sugestão da busca, à frente de “monitor gamer” e de “monitor 24 polegadas”. Vinte e sete virou o tamanho padrão do desejo — e é onde mora a confusão mais cara da categoria.",
       "Polegada mede a diagonal da tela. Não mede quantos pixels há nela. Quando os mesmos 1920 × 1080 são esticados de 24 para 27 polegadas, eles não aumentam de número — aumentam de tamanho. A imagem fica maior e **menos nítida**.",

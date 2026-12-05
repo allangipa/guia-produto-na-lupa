@@ -436,7 +436,11 @@ export default async function PaginaProduto({ params }: Params) {
           <Perguntas
             itens={p.perguntas}
             titulo={`Dúvidas de quem vai comprar ${p.nome}`}
-            intro="São as dúvidas que mais se repetem entre compradores nas lojas. As respostas saem só do que o fabricante declara, com a fonte listada abaixo."
+            intro={
+              p.perguntasDaBusca
+                ? "São as perguntas que mais trazem gente do Google a esta ficha. As respostas saem só do que o fabricante declara, com a fonte listada abaixo."
+                : "São as dúvidas que mais se repetem entre compradores nas lojas. As respostas saem só do que o fabricante declara, com a fonte listada abaixo."
+            }
           />
         </div>
       ) : null}
