@@ -830,6 +830,33 @@ build quebra acima disso, e `npx tsc` e `npm run afiliados` **não** pegam: roda
   cada recorte: 94 fichas.
 - Depois: 135 comparativos com link de guia e 68 com link de análise.
 
+### Botão de compra no topo do comparativo e barra fixa no celular, 05/12/2026
+
+Saiu de uma comparação de telas com Versus, RTINGS, Zoom, mybest e TudoCelular.
+No comparativo o veredito ficava a ~900 px e o primeiro botão de loja a ~2.700
+(desktop); no Versus os dois estão na primeira tela.
+
+- **Comparativo (`app/comparativos/[slug]`):** o bloco "Já decidiu? Onde
+  comprar" saiu de depois da "Resposta rápida" e foi para logo abaixo de "Quem
+  ganha, e para quem" (posição de medição `topo`; `respostaRapida` deixa de
+  receber clique em comparativo). A arte de capa, quando há, desceu para depois
+  desse bloco. Primeiro botão agora a ~1.480 px no desktop e ~1.725 no celular.
+- **Barra fixa (`components/barra-compra.tsx`), só abaixo de `sm`**, em
+  comparativos e fichas; posição de medição `barraFixa`. Decisão do Allan. Para
+  caber na regra "sem pop-up, sem movimento automático": não tem animação nem
+  temporizador, está na página desde o início e some enquanto um botão de loja
+  da própria página está na tela, fecha no X, deixa espaçador no fim do artigo
+  e fica abaixo da faixa de consentimento. **Conta como bloco de CTA**:
+  comparativo fica em três (topo, barra, fechamento), ficha em dois. Não pôr
+  em página que já tenha três blocos sem tirar um.
+- Não copiado dos concorrentes, de propósito: nota de 0 a 100, preço na página,
+  alerta e histórico de preço, foto de especialista, faixa de anúncio no topo.
+- Ainda na lista, sem fazer: barra de diferença por linha e selo de vencedor
+  por seção na tabela, índice das seções, cabeçalho mais baixo no celular,
+  tabela da categoria com colunas à escolha, "outras fichas para comparar".
+- **Conferir em janeiro** no Umami: cliques por posição (`topo`, `barraFixa`,
+  `fechamento`, `veredito`).
+
 ### Registro de 17 a 19/11/2026
 
 - **Search Console, 20/10 a 16/11/2026:** 71 cliques, 9,52 mil impressões, CTR

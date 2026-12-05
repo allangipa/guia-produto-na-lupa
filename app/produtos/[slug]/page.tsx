@@ -35,6 +35,7 @@ import { ComparadoCom } from "@/components/comparado-com";
 import { Silhueta } from "@/components/silhueta";
 import { Fontes } from "@/components/fontes";
 import { LojaCta } from "@/components/loja-cta";
+import { BarraCompra } from "@/components/barra-compra";
 import { Divulgacao } from "@/components/divulgacao";
 import { Icone } from "@/components/icones";
 import { PrecoAmazon } from "@/components/preco-amazon";
@@ -570,6 +571,8 @@ export default async function PaginaProduto({ params }: Params) {
           </div>
         </section>
       )}
+
+      <BarraCompra itens={[{ nome: p.nome, lojas: p.lojas }]} />
     </article>
   );
 }

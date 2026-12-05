@@ -21,6 +21,7 @@ import { Fontes } from "@/components/fontes";
 import { LevaAFicha } from "@/components/leva-a-ficha";
 import { TabelaComparativa } from "@/components/tabela-comparativa";
 import { Foto } from "@/components/foto";
+import { BarraCompra } from "@/components/barra-compra";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -105,25 +106,9 @@ export default async function PaginaComparativo({ params }: Params) {
           fichas={c.concorrentes.map((p) => produtoDaBase([p.lojas], [p.nome]))}
         />
 
-        {/* Largura limitada de propósito: a arte é retrato 4:5, feita para
-            rede social, e em tamanho cheio empurraria a tabela para fora da
-            primeira tela — que é o que o leitor veio ler. */}
-        {c.imagem && (
-          <figure className="mt-8">
-            <Foto
-              src={c.imagem.src}
-              alt={c.imagem.alt}
-              tamanhos="(max-width: 400px) 92vw, 352px"
-              className="mx-auto w-full max-w-[22rem] rounded-xl border border-linha"
-            />
-            <figcaption className="mt-2 text-center text-[0.75rem] text-tinta-suave">
-              {c.imagem.credito}
-            </figcaption>
-          </figure>
-        )}
       </header>
 
-      <section className="my-10 border-y border-linha py-8">
+      <section className="mb-8 mt-8 border-y border-linha py-6">
         <h2 className="font-titulo text-xl">Quem ganha, e para quem</h2>
         <dl className="mt-4 space-y-4">
           {c.vencedores.map((v) => (
@@ -137,41 +122,56 @@ export default async function PaginaComparativo({ params }: Params) {
         </dl>
       </section>
 
+      {/*
+        Botão de loja logo abaixo do veredito, desde 05/12/2026.
+
+        Histórico: até 23/11/2026 o único bloco de compra ficava no fechamento;
+        naquele dia entrou um depois da "Resposta rápida" (o painel da Amazon
+        tinha zerado de 19 a 23/11). Em 05/12, comparando com o Versus, a
+        medida mostrou esse bloco a 2.700 px do topo, três telas abaixo, com o
+        veredito a 900. Subiu para cá: "Quem ganha, e para quem" é a entrega de
+        valor, e o botão vem logo depois dela.
+
+        Blocos de CTA da página: este, a barra fixa do celular e o fechamento.
+        Três, no teto.
+      */}
+      {comLoja.length > 0 && (
+        <aside className="my-8 rounded-xl border border-linha bg-realce px-5 py-4">
+          <p className="text-[0.8rem] font-semibold uppercase tracking-[0.08em] text-tinta-suave">
+            Já decidiu? Onde comprar
+          </p>
+          <div className="mt-1 grid gap-x-5 sm:grid-cols-2">
+            {comLoja.map((p) => (
+              <div key={p.nome} className="[&>div]:!my-3 [&>div>div]:!flex-col">
+                <p className="mt-3 font-medium leading-snug">{p.nome}</p>
+                <LojaCta lojas={p.lojas} produto={p.nome} posicao="topo" divulgacao={false} />
+              </div>
+            ))}
+          </div>
+          <DivulgacaoComissao plural={comLoja.length > 1} />
+        </aside>
+      )}
+
+      {/* Largura limitada de propósito: a arte é retrato 4:5, feita para
+          rede social, e em tamanho cheio empurraria a tabela para fora da
+          primeira tela — que é o que o leitor veio ler. */}
+      {c.imagem && (
+        <figure className="my-8">
+          <Foto
+            src={c.imagem.src}
+            alt={c.imagem.alt}
+            tamanhos="(max-width: 400px) 92vw, 352px"
+            className="mx-auto w-full max-w-[22rem] rounded-xl border border-linha"
+          />
+          <figcaption className="mt-2 text-center text-[0.75rem] text-tinta-suave">
+            {c.imagem.credito}
+          </figcaption>
+        </figure>
+      )}
+
       <TabelaComparativa produtos={c.concorrentes} linhas={c.linhas} />
 
-      {resposta && (
-        <>
-          <div className="prosa">{resposta}</div>
-          {/*
-            Botão de loja logo depois da resposta, desde 23/11/2026.
-
-            O único bloco de compra do comparativo ficava no fechamento — a
-            6.900 px numa página de 9.300, no LED13 × LET13 —, e a "Resposta
-            rápida" dizia qual levar sem oferecer o botão. O painel da Amazon
-            zerou de 19 a 23/11. Quem já decidiu pela resposta compra aqui; quem
-            quer ler a comparação inteira encontra o mesmo botão no fim.
-
-            É a mesma exceção da análise: o produto aparece duas vezes, depois
-            da resposta e no fechamento. Dois blocos, dentro do teto de três.
-          */}
-          {comLoja.length > 0 && (
-            <aside className="my-8 rounded-xl border border-linha bg-realce px-5 py-4">
-              <p className="text-[0.8rem] font-semibold uppercase tracking-[0.08em] text-tinta-suave">
-                Já decidiu? Onde comprar
-              </p>
-              <div className="mt-1 grid gap-x-5 sm:grid-cols-2">
-                {comLoja.map((p) => (
-                  <div key={p.nome} className="[&>div]:!my-3 [&>div>div]:!flex-col">
-                    <p className="mt-3 font-medium leading-snug">{p.nome}</p>
-                    <LojaCta lojas={p.lojas} produto={p.nome} posicao="respostaRapida" divulgacao={false} />
-                  </div>
-                ))}
-              </div>
-              <DivulgacaoComissao plural={comLoja.length > 1} />
-            </aside>
-          )}
-        </>
-      )}
+      {resposta && <div className="prosa">{resposta}</div>}
 
       <div className="prosa">{content}</div>
 
@@ -198,6 +198,8 @@ export default async function PaginaComparativo({ params }: Params) {
       ))}
 
       <Fontes itens={c.fontes} />
+
+      <BarraCompra itens={c.concorrentes.map((p) => ({ nome: p.nome, lojas: p.lojas }))} />
     </article>
   );
 }
