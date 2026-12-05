@@ -183,12 +183,16 @@ export default function Privacidade() {
 
         <h2>Medição de audiência</h2>
         <p>
-          Não há ferramenta de analytics própria instalada. A medição que existe
-          é a do Google AdSense, sobre a exibição e o desempenho dos anúncios,
-          descrita acima — e ela não carrega se você recusar os anúncios. Se
-          uma ferramenta própria for instalada, esta página será atualizada
-          antes, e a escolha será por uma ferramenta sem cookies e sem
-          identificação individual.
+          Desde 05/12/2026 o site usa o Umami para contar visitas. Ele não
+          grava cookies e não identifica quem visita: registra a página aberta,
+          de que site a visita veio, o país, o tipo de aparelho e de navegador
+          e o clique nos botões de loja, com o nome do produto e da loja. Os
+          números ficam somados, sem perfil individual.
+        </p>
+        <p>
+          A outra medição é a do Google AdSense, sobre a exibição e o
+          desempenho dos anúncios, descrita acima. Ela não carrega se você
+          recusar os anúncios.
         </p>
 
         <h2>Serviços de terceiros</h2>
@@ -200,6 +204,9 @@ export default function Privacidade() {
           <li>
             <strong>Google AdSense</strong> — anúncios, com cookies do Google e
             de parceiros, se você não recusar.
+          </li>
+          <li>
+            <strong>Umami</strong> — contagem de visitas, sem cookies.
           </li>
           <li>
             <strong>Amazon, Mercado Livre e Hotmart</strong> — programas de

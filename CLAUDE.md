@@ -1901,7 +1901,10 @@ build quebra acima disso, e `npx tsc` e `npm run afiliados` **não** pegam: roda
   computador, ler a chave do CSV que a Amazon baixa (ou digitá-la num
   `Read-Host -AsSecureString`), nunca colá-la no chat — e apagar o CSV da pasta
   Downloads, que fica no OneDrive.
-- **Medição de audiência: fiação pronta, desligada.** `site.umami` em
+- **Medição de audiência: Umami ligado em 05/12/2026** (site criado em
+  `cloud.umami.is`, região US, ID na variável `NEXT_PUBLIC_UMAMI_ID` do
+  repositório; a página de privacidade descreve). Antes disso a fiação estava
+  pronta e desligada. `site.umami` em
   `lib/site.ts` lê `NEXT_PUBLIC_UMAMI_ID`; sem ele o layout não renderiza
   script nenhum e o site sobe sem medir nada. A variável já está declarada no
   workflow. Para ligar: criar o site em `cloud.umami.is` e pôr o ID em
