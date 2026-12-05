@@ -9,7 +9,10 @@ import {
   dataLegivel,
   fotoDaBase,
   produtoDaBase,
+  conteudoDoProduto,
+  todosOsComparativos,
 } from "@/lib/conteudo";
+import { ComparativosRelacionados } from "@/components/comparativos-relacionados";
 import { tituloSeo, ogImagem, site } from "@/lib/site";
 import { componentesMdx, opcoesMdx } from "@/components/mdx";
 import { Divulgacao } from "@/components/divulgacao";
@@ -158,6 +161,18 @@ export default async function PaginaReview({ params }: Params) {
         titulo={`Perguntas sobre ${r.produto.nome}`}
         intro="As dúvidas mais comuns antes da compra, respondidas com o que a documentação oficial declara. O site não testa produtos, e quando a ficha não informa, a resposta diz."
       />
+
+      {(() => {
+        // Primeiro os comparativos que têm este produto; sem nenhum, os da
+        // categoria, com o título dizendo que são da categoria.
+        const comEle = conteudoDoProduto(r.produto.lojas).comparativos;
+        const daCategoria = todosOsComparativos().filter((c) => c.categoria === r.categoria);
+        return comEle.length ? (
+          <ComparativosRelacionados itens={comEle} titulo={`${r.produto.nome} frente a frente`} />
+        ) : (
+          <ComparativosRelacionados itens={daCategoria} titulo="Comparativos da mesma categoria" limite={5} />
+        );
+      })()}
 
       <LevaAFicha produtos={ficha ? [ficha] : []} />
 

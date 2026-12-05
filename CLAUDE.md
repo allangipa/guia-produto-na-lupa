@@ -817,6 +817,19 @@ build quebra acima disso, e `npx tsc` e `npm run afiliados` **não** pegam: roda
 - **Description de celular** traz o processador sem o parêntese: "tela 6,7 pol,
   bateria 5.000 mAh e processador MediaTek Helio G99".
 
+### Links internos para comparativos e listas, 05/12/2026
+
+- **Medido no build:** dos 136 comparativos, 134 não recebiam link de guia e
+  134 não recebiam link de análise; as 20 listas só recebiam link da página de
+  categoria, do índice de listas e do guia da categoria. Nenhuma ficha linkava
+  para a lista em que entra.
+- **Guia** ganhou "Comparativos desta categoria" (até 12) e **análise** ganhou
+  "<produto> frente a frente", ou os cinco da categoria quando o produto não
+  tem comparativo (`components/comparativos-relacionados.tsx`).
+- **Ficha** ganhou as pílulas "Esta ficha está nas listas", pelo filtro de
+  cada recorte: 94 fichas.
+- Depois: 135 comparativos com link de guia e 68 com link de análise.
+
 ### Registro de 17 a 19/11/2026
 
 - **Search Console, 20/10 a 16/11/2026:** 71 cliques, 9,52 mil impressões, CTR

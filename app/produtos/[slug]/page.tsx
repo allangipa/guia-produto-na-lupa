@@ -18,6 +18,7 @@ import {
 import { aindaNaoSaiu } from "@/lib/specs";
 import { ogImagem, tituloSeo } from "@/lib/site";
 import { tituloProduto } from "@/lib/titulo-produto";
+import { recortesDaCategoria } from "@/lib/recortes";
 import { categoria as buscarCategoria } from "@/lib/categorias";
 import {
   conteudoDoProduto,
@@ -448,6 +449,22 @@ export default async function PaginaProduto({ params }: Params) {
       <section className="painel mt-8 p-6">
         <Fontes itens={p.fontes} />
       </section>
+
+      {/* As listas em que esta ficha entra, desde 05/12/2026: até aqui as 20
+          listas só recebiam link da página de categoria e do índice. */}
+      {(() => {
+        const listas = recortesDaCategoria(p.categoria).filter((r) => r.filtro(p));
+        return listas.length ? (
+          <nav aria-label="Listas com esta ficha" className="mt-8 flex flex-wrap items-center gap-2 text-[0.88rem]">
+            <span className="text-tinta-suave">Esta ficha está nas listas:</span>
+            {listas.map((r) => (
+              <Link key={r.slug} href={`/listas/${r.slug}`} className="pilula">
+                {r.titulo}
+              </Link>
+            ))}
+          </nav>
+        ) : null;
+      })()}
 
       {nCitam > 0 && (
         <section className="mt-12">

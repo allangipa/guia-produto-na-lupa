@@ -9,7 +9,9 @@ import {
   fotoDaBase,
   chegadaDe,
   produtoDaBase,
+  todosOsComparativos,
 } from "@/lib/conteudo";
+import { ComparativosRelacionados } from "@/components/comparativos-relacionados";
 import { tituloSeo, ogImagem, lojasDe } from "@/lib/site";
 import { categoria as buscarCategoria } from "@/lib/categorias";
 import { componentesMdx, opcoesMdx } from "@/components/mdx";
@@ -233,6 +235,12 @@ export default async function PaginaGuia({ params }: Params) {
       <div className="prosa">{content}</div>
 
       <Lacunas itens={g.lacunas} />
+
+      <ComparativosRelacionados
+        itens={todosOsComparativos().filter((c) => c.categoria === g.categoria)}
+        titulo="Comparativos desta categoria"
+        intro="Dois modelos frente a frente, ficha contra ficha, com a escolha por perfil de uso."
+      />
 
       <Perguntas itens={g.perguntas} />
 
