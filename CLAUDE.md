@@ -783,7 +783,7 @@ build quebra acima disso, e `npx tsc` e `npm run afiliados` **não** pegam: roda
 - **Conferir em janeiro** junto com as análises: filtro `/produtos/`, antes e
   depois de 05/12.
 
-### Dez comparativos pela impressão das fichas, 05/12/2026
+### Vinte comparativos pela impressão das fichas, 05/12/2026
 
 - Critério: pares sem comparativo em que as duas fichas já têm impressão no
   Search Console (06/11 a 03/12), de preferência mesma marca e linha, que é o
@@ -794,11 +794,12 @@ build quebra acima disso, e `npx tsc` e `npm run afiliados` **não** pegam: roda
   Electrolux PA31G × PC01X, WAP Robot W200 × W1000, Electrolux DC35A × RE31,
   Samsung S3 24" 120 Hz × 100 Hz, Intelbras MHDX 1308 × MHDX 1008-C.
 - Só com número que já está em `dados/`; lojas e fontes copiadas da base.
-- **Fila, mesma regra:** WAP 5100 Turbo × 5100 Turbo Ultra, MaxComfort 23.000
-  Frio × Quente/Frio, Oster OBAT641 × OBAT640, Walita RI2242 × RI2244, Deco X10
-  × X50, Electrolux MEO44 × MS37R, Philco PFR2200P × Walita NA230, Kärcher K5 ×
-  WAP Premium 2600, iPad A16 × Xiaomi Pad 7, Philco PLL10 × Electrolux LL10X.
-- **Conferir em janeiro** as impressões e os cliques dos dez.
+- **Segunda leva, mesmo dia e mesma regra:** WAP 5100 Turbo × 5100 Turbo Ultra,
+  MaxComfort 23.000 Frio × Quente/Frio, Oster OBAT641 × OBAT640, Walita RI2242 ×
+  RI2244, Deco X10 × X50, Electrolux MEO44 × MS37R, Philco PFR2200P × Walita
+  NA230, Kärcher K5 × WAP Premium 2600, iPad A16 × Xiaomi Pad 7, Philco PLL10 ×
+  Electrolux LL10X. São 20 comparativos novos no dia.
+- **Conferir em janeiro** as impressões e os cliques dos vinte.
 
 ### Registro de 17 a 19/11/2026
 
