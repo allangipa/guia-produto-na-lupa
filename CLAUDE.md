@@ -763,6 +763,26 @@ build quebra acima disso, e `npx tsc` e `npm run afiliados` **não** pegam: roda
 - **Conferir em janeiro**, com filtro de página `/reviews/` e comparação de
   datas antes e depois de 04/12.
 
+### Descrição das fichas e títulos de comparativo, 05/12/2026
+
+- **Search Console, 06/11 a 03/12:** 108 cliques, 14,5 mil impressões, CTR 0,7%,
+  posição 10. Impressões por dia de ~390 (primeira semana) para ~790 (última).
+  47 páginas com 40 ou mais impressões, posição até 10 e zero clique: 29 fichas,
+  9 comparativos, 6 análises, 1 lista, 1 guia e 1 simulador. Com CTR de 0,7%, uma página de 60 impressões
+  espera menos de um clique: zero ali é em boa parte acaso, não defeito.
+- **Descrição da ficha com rótulo de busca** (`ROTULO_BUSCA` em
+  `lib/descricao-produto.ts`): o rótulo curto do card não se explica fora dele.
+  "total 6,2 L" virou "capacidade total 6,2 L"; "noturna 10 m", "visão noturna
+  10 m"; "uso típico 14 dias", "bateria em uso típico 14 dias"; "tipo Câmera
+  Wi-Fi interna", "câmera Wi-Fi interna". Celular abre com tela, bateria e chip
+  (`ORDEM_BUSCA`). O card não mudou.
+- **16 comparativos cujo `tituloCurto` terminava em ": qual"** passaram a
+  "<categoria> A ou B: qual comprar", ou "A ou B: qual <categoria>" quando não
+  cabe em 60.
+- **As análises não mudaram**: o título delas é de 04/12 e a medição é em janeiro.
+- **Conferir em janeiro** junto com as análises: filtro `/produtos/`, antes e
+  depois de 05/12.
+
 ### Registro de 17 a 19/11/2026
 
 - **Search Console, 20/10 a 16/11/2026:** 71 cliques, 9,52 mil impressões, CTR
