@@ -783,6 +783,23 @@ build quebra acima disso, e `npx tsc` e `npm run afiliados` **não** pegam: roda
 - **Conferir em janeiro** junto com as análises: filtro `/produtos/`, antes e
   depois de 05/12.
 
+### Dez comparativos pela impressão das fichas, 05/12/2026
+
+- Critério: pares sem comparativo em que as duas fichas já têm impressão no
+  Search Console (06/11 a 03/12), de preferência mesma marca e linha, que é o
+  que rende (LED13 × LET13, P20i × P30i). Cada comparativo rende cerca de seis
+  vezes o clique de uma ficha (53 cliques em 107 páginas contra 51 em 627).
+- Publicados: WL 2660 Turbo × Combate Turbo 2600, Lenovo Tab 10.1 × Tab M9,
+  MaxComfort 12.000 × 18.000, Amazfit Bip 6 × Active Max, T-Rex 3 × Active Max,
+  Electrolux PA31G × PC01X, WAP Robot W200 × W1000, Electrolux DC35A × RE31,
+  Samsung S3 24" 120 Hz × 100 Hz, Intelbras MHDX 1308 × MHDX 1008-C.
+- Só com número que já está em `dados/`; lojas e fontes copiadas da base.
+- **Fila, mesma regra:** WAP 5100 Turbo × 5100 Turbo Ultra, MaxComfort 23.000
+  Frio × Quente/Frio, Oster OBAT641 × OBAT640, Walita RI2242 × RI2244, Deco X10
+  × X50, Electrolux MEO44 × MS37R, Philco PFR2200P × Walita NA230, Kärcher K5 ×
+  WAP Premium 2600, iPad A16 × Xiaomi Pad 7, Philco PLL10 × Electrolux LL10X.
+- **Conferir em janeiro** as impressões e os cliques dos dez.
+
 ### Registro de 17 a 19/11/2026
 
 - **Search Console, 20/10 a 16/11/2026:** 71 cliques, 9,52 mil impressões, CTR
