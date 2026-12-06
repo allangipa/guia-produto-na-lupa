@@ -910,6 +910,42 @@ Os cinco itens que sobravam da comparação com os concorrentes.
   página ia a 419 px de largura no celular. Título longo dentro de `.pilula`
   precisa de `!whitespace-normal max-w-full`.
 
+### Vencedor da linha nos comparativos que não tinham marca, 05/12/2026
+
+52 dos 136 comparativos não tinham nenhuma linha marcada com `**`; foram
+lidos linha a linha e 46 ganharam marcas (122 linhas). Ficaram 6 sem marca
+nenhuma, de propósito: Artisan Empire Red × Black Matte, Philco PMXE01 ×
+Britânia BMX40A, Samsung U8000H × LG QNED70, Taiff Unique × Mondial Ultra
+Sonic, Arno Ultragliss Plus × Electrolux ESI60 e JBL Tune 530BT × Philips
+TAH2209. Total do site depois disso: 130 de 136 com marca, 416 linhas.
+
+**A regra usada, e que vale para comparativo novo:**
+
+- Só marca quando os dois lados publicam o dado. "Não informa" não perde
+  linha: ausência é lacuna, não derrota.
+- Maior leva: capacidade, bateria, autonomia, brilho, taxa de atualização,
+  RAM, armazenamento, câmera, carga, garantia, mangueira, cabo, alcance,
+  resolução, proteção IP, velocidade de rede. Menor leva: peso de aparelho
+  que se carrega ou se veste, espessura, consumo, ruído.
+- **Não se marca:** potência em watt (não diz quem faz melhor), dimensões,
+  peso de aparelho que fica parado (geladeira, lavadora, lava-louças,
+  torradeira, ventilador), linha de "conta nossa", contagem de velocidades
+  ou de alto-falantes, e linha em que os dois lados usam unidades ou
+  métricas diferentes (250 horas contra 18 meses; MBR contra MPRT).
+- **A página manda na tabela.** Se as lacunas ou o texto dizem que o número
+  não tem condição de medição publicada ou que os dois "não estão na mesma
+  régua", a linha fica sem marca, mesmo com número maior de um lado. Foi o
+  que tirou 19 marcas na revisão: vapor dos ferros, consumo de água e de
+  energia das lavadoras, consumo da geladeira, vazão e consumo dos
+  ventiladores, pressão das lavadoras de alta pressão WAP, velocidade dos
+  SSD Kingston, bateria e carga rápida JBL × Philips, autonomia Huawei ×
+  Xiaomi, tempo de recarga i2GO × Basike, eficiência e ruído dos PowMr.
+  Mesma marca com o mesmo método presumido (Apple, Amazfit, Soundcore,
+  Freedom) ficou marcada.
+- Recurso "Sim" contra "Não" declarado dos dois lados marca o "Sim" quando
+  o recurso é ganho evidente (cesto de talheres, controle remoto, aspira
+  líquidos).
+
 ### Registro de 17 a 19/11/2026
 
 - **Search Console, 20/10 a 16/11/2026:** 71 cliques, 9,52 mil impressões, CTR
