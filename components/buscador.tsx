@@ -199,7 +199,7 @@ export function Buscador({
             {rotulo}
             {unidade ? <span className="font-normal text-tinta-suave"> ({unidade})</span> : null}
           </span>
-          <span aria-hidden className={ativa ? "text-tinta" : "text-linha"}>
+          <span aria-hidden className={ativa ? "text-tinta" : "text-tinta-suave/60"}>
             {ativa ? (ordemTabela!.dir === 1 ? "▲" : "▼") : "▲▼"}
           </span>
         </button>
