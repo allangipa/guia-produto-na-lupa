@@ -179,7 +179,7 @@ export function Consentimento() {
             aria-label="Recusar anúncios"
             className="botao botao-secundario !px-3 !py-1.5 text-[0.78rem]"
           >
-            Recusar<span className="hidden sm:inline">&nbsp;anúncios</span>
+            <span>Recusar<span className="hidden sm:inline"> anúncios</span></span>
           </button>
           <button
             type="button"
