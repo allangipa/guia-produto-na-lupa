@@ -1,3 +1,4 @@
+import { negrito } from "@/lib/texto";
 import type { Campo, Divergencia } from "@/lib/specs";
 import { valorLegivel } from "@/lib/specs";
 import type { Fonte } from "@/lib/conteudo";
@@ -101,9 +102,7 @@ export function Divergencias({
                 </p>
               )}
               {d.observacao && (
-                <p className="mt-2 text-[0.9rem] text-tinta-suave">
-                  {d.observacao}
-                </p>
+                <p className="mt-2 text-[0.9rem] text-tinta-suave" dangerouslySetInnerHTML={{ __html: negrito(d.observacao) }} />
               )}
             </li>
           );

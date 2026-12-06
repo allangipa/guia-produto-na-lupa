@@ -1,3 +1,4 @@
+import { negrito } from "@/lib/texto";
 import Link from "next/link";
 import { Foto } from "@/components/foto";
 import { Icone } from "@/components/icones";
@@ -93,9 +94,7 @@ export function EscolhaDoGuia({
 
         {ficha && <SeloTransparencia produto={ficha} className="mt-2" />}
 
-        <p className="mt-2.5 max-w-[58ch] text-[0.93rem] leading-snug text-tinta-suave">
-          {porque}
-        </p>
+        <p className="mt-2.5 max-w-[58ch] text-[0.93rem] leading-snug text-tinta-suave" dangerouslySetInnerHTML={{ __html: negrito(porque) }} />
 
         {destaques.length > 0 && (
           <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-1.5 text-[0.8rem]">

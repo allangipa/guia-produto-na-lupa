@@ -1,3 +1,4 @@
+import { negrito } from "@/lib/texto";
 /**
  * Os contras vêm primeiro, e na mesma altura visual dos prós.
  * Review que só elogia não é lido como review.
@@ -50,7 +51,7 @@ export function Lacunas({ itens }: { itens: string[] }) {
       </p>
       <ul className="mt-4 space-y-2 text-[0.95rem] text-tinta-suave">
         {itens.map((i) => (
-          <li key={i} className="max-w-[62ch]">{i}</li>
+          <li key={i} className="max-w-[62ch]" dangerouslySetInnerHTML={{ __html: negrito(i) }} />
         ))}
       </ul>
     </section>

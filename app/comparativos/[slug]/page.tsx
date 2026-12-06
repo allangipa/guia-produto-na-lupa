@@ -11,6 +11,7 @@ import {
   conteudoDoProduto,
 } from "@/lib/conteudo";
 import { ancoraDe, limparMarkdown } from "@/lib/ancora";
+import { negrito } from "@/lib/texto";
 import { IndiceSecoes } from "@/components/indice-secoes";
 import { ComparativosRelacionados } from "@/components/comparativos-relacionados";
 import { JsonLd, schemaComparativo, schemaBreadcrumb, schemaPerguntas } from "@/lib/schema";
@@ -164,7 +165,12 @@ export default async function PaginaComparativo({ params }: Params) {
               <dt className="font-medium">
                 {v.perfil}: {v.produto}
               </dt>
-              <dd className="max-w-[62ch] text-tinta-suave">{v.porque}</dd>
+              {/* O `porque` traz **negrito** em 82 dos 136 comparativos, e até
+                  05/12/2026 saía com os asteriscos na tela. */}
+              <dd
+                className="max-w-[62ch] text-tinta-suave"
+                dangerouslySetInnerHTML={{ __html: negrito(v.porque) }}
+              />
             </div>
           ))}
         </dl>

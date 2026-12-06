@@ -890,6 +890,14 @@ Os cinco itens que sobravam da comparação com os concorrentes.
   dois modelos (na falta, os da categoria) e o link para `/comparar` com os
   dois já marcados.
 
+- **Negrito em campo de dado.** O mesmo defeito dos asteriscos existia em
+  `vencedores[].porque` (82 comparativos), `divergencias[].observacao` (117
+  fichas), `escolhas[].porque` (7 guias) e `lacunas[]`: todos passam agora por
+  `negrito()`. Campo novo que for impresso na tela e aceitar `**negrito**`
+  precisa passar por ela; campo que vai para `description`, `title` ou
+  JSON-LD continua sem marcação. Varredura do `out/` em 05/12: sobrou uma
+  ocorrência, dentro de trecho de código num guia, que é texto literal.
+
 ### Registro de 17 a 19/11/2026
 
 - **Search Console, 20/10 a 16/11/2026:** 71 cliques, 9,52 mil impressões, CTR
