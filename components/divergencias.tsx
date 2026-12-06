@@ -28,7 +28,7 @@ export function Divergencias({
   const fonte = (id: string) => fontes.find((f) => f.id === id);
 
   return (
-    <section className="my-10 rounded-lg border-l-[3px] border-atencao bg-superficie p-5">
+    <section id="divergencias" className="my-10 scroll-mt-24 rounded-lg border-l-[3px] border-atencao bg-superficie p-5">
       <h2 className="titulo-ui text-lg">Onde as fontes não batem</h2>
       <p className="mt-2 max-w-[62ch] text-[0.95rem] text-tinta-suave">
         Fontes diferentes publicaram números diferentes para o mesmo dado — ou

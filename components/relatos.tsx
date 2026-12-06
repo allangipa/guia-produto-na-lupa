@@ -25,7 +25,7 @@ export function Relatos({ itens }: { itens: Relato[] }) {
   const lojas = [...new Set(itens.flatMap((r) => r.lojas))];
 
   return (
-    <section className="my-12">
+    <section id="relatos" className="my-12 scroll-mt-24">
       <h2 className="titulo-ui text-xl">O que os compradores relatam</h2>
       <p className="mt-2 max-w-[62ch] text-[0.95rem] text-tinta-suave">
         Lemos as avaliações públicas {lojas.length ? `d${lojas.length > 1 ? "as lojas" : "a loja"} ${lojas.join(" e ")}` : "das lojas"}{" "}

@@ -6,6 +6,7 @@ import { Busca } from "@/components/busca";
 import { Icone } from "@/components/icones";
 import { MenuDepartamentos } from "@/components/menu-departamentos";
 import { Marca } from "@/components/marca";
+import { IrParaBusca } from "@/components/ir-para-busca";
 
 /**
  * Cabeçalho em duas linhas, no padrão das lojas grandes.
@@ -68,7 +69,7 @@ export function SiteHeader() {
 
       </div>
 
-      <div className="relative z-50 bg-papel px-5 pb-3 md:hidden">
+      <div id="busca-celular" className="relative z-50 bg-papel px-5 pb-3 md:hidden">
         <Busca />
       </div>
 
@@ -81,6 +82,8 @@ export function SiteHeader() {
       >
         <div className="mx-auto flex max-w-[var(--largura-ferramenta)] items-center gap-2 px-5 py-2.5">
           <MenuDepartamentos grupos={grupos} />
+          {/* Só no celular: a busca rola com a página, e esta lupa leva a ela. */}
+          <IrParaBusca />
           <span aria-hidden className="mx-1 shrink-0 text-linha">|</span>
           <ul className="rolo flex gap-2 overflow-x-auto">
             <li className="shrink-0"><Link href="/simulador" className="pilula">Simulador</Link></li>

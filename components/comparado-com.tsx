@@ -107,7 +107,7 @@ export function ComparadoCom({
   const todos = [produto, ...concorrentes];
 
   return (
-    <section className="painel mt-8 p-6">
+    <section id="comparado" className="painel mt-8 scroll-mt-24 p-6">
       <h2 className="titulo-ui text-xl">Comparado com parecidos</h2>
       <p className="mt-1 max-w-[62ch] text-[0.9rem] text-tinta-suave">
         {criterio} Os campos são os mesmos para todos, e o que aparece em cinza

@@ -36,6 +36,7 @@ import { Silhueta } from "@/components/silhueta";
 import { Fontes } from "@/components/fontes";
 import { LojaCta } from "@/components/loja-cta";
 import { BarraCompra } from "@/components/barra-compra";
+import { IndiceSecoes } from "@/components/indice-secoes";
 import { Divulgacao } from "@/components/divulgacao";
 import { Icone } from "@/components/icones";
 import { PrecoAmazon } from "@/components/preco-amazon";
@@ -387,6 +388,26 @@ export default async function PaginaProduto({ params }: Params) {
         </div>
       </div>
 
+      {/* Índice da ficha, desde 05/12/2026: a ficha é a página mais numerosa
+          do site e era a única peça longa sem índice. Cada linha só entra
+          quando a seção existe nesta ficha. */}
+      <IndiceSecoes
+        rotulo="Nesta ficha"
+        secoes={[
+          { id: "transparencia", titulo: "Quanto da ficha o fabricante publica" },
+          ...(p.divergencias?.length ? [{ id: "divergencias", titulo: "Onde as fontes não batem" }] : []),
+          ...(concorrentes.length && linhasComparativo.length
+            ? [{ id: "comparado", titulo: "Comparado com parecidos" }]
+            : []),
+          { id: "ficha", titulo: "Ficha técnica completa" },
+          ...(p.relatos?.length ? [{ id: "relatos", titulo: "O que os compradores relatam" }] : []),
+          ...(p.perguntas?.length ? [{ id: "perguntas", titulo: "Dúvidas de quem vai comprar" }] : []),
+          { id: "fontes", titulo: "De onde vieram os dados" },
+          ...(nCitam > 0 ? [{ id: "onde-aparece", titulo: "Onde este produto aparece" }] : []),
+          ...(relacionados.length > 0 && cat ? [{ id: "mais-fichas", titulo: `Mais fichas em ${cat.nome}` }] : []),
+        ]}
+      />
+
       <div className="mt-8 grid gap-6 lg:grid-cols-2">
         {!p.imagem && p.specs.dimensoesMm ? (
           <section className="painel p-6">
@@ -400,7 +421,7 @@ export default async function PaginaProduto({ params }: Params) {
             </div>
           </section>
         ) : null}
-        <section id="transparencia" className="painel p-6">
+        <section id="transparencia" className="painel scroll-mt-24 p-6">
           <NotaTransparencia produto={p} campos={campos} />
         </section>
       </div>
@@ -419,7 +440,7 @@ export default async function PaginaProduto({ params }: Params) {
         criterio={criterio}
       />
 
-      <section id="ficha" className="painel mt-8 p-6">
+      <section id="ficha" className="painel mt-8 scroll-mt-24 p-6">
         <h2 className="titulo-ui text-xl">Ficha técnica completa</h2>
         <p className="mt-1 text-[0.88rem] text-tinta-suave">
           Tudo que a fonte publica, e em cinza tudo que ela não publica.
@@ -459,7 +480,7 @@ export default async function PaginaProduto({ params }: Params) {
           <nav aria-label="Listas com esta ficha" className="mt-8 flex flex-wrap items-center gap-2 text-[0.88rem]">
             <span className="text-tinta-suave">Esta ficha está nas listas:</span>
             {listas.map((r) => (
-              <Link key={r.slug} href={`/listas/${r.slug}`} className="pilula">
+              <Link key={r.slug} href={`/listas/${r.slug}`} className="pilula max-w-full !whitespace-normal !rounded-2xl leading-snug">
                 {r.titulo}
               </Link>
             ))}
@@ -468,7 +489,7 @@ export default async function PaginaProduto({ params }: Params) {
       })()}
 
       {nCitam > 0 && (
-        <section className="mt-12">
+        <section id="onde-aparece" className="mt-12 scroll-mt-24">
           <h2 className="titulo-ui text-xl">Onde este produto aparece</h2>
           <p className="mt-1 max-w-[62ch] text-[0.9rem] text-tinta-suave">
             As páginas em que esta ficha foi usada para comparar, analisar ou
@@ -543,7 +564,7 @@ export default async function PaginaProduto({ params }: Params) {
       )}
 
       {relacionados.length > 0 && cat && (
-        <section className="mt-12">
+        <section id="mais-fichas" className="mt-12 scroll-mt-24">
           {/* "Outros áudio com ficha aberta" não existe em português. O nome da
               categoria entra como nome próprio, depois de uma preposição, e aí
               serve para as oito sem concordância a resolver. */}

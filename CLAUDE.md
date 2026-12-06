@@ -898,6 +898,18 @@ Os cinco itens que sobravam da comparação com os concorrentes.
   JSON-LD continua sem marcação. Varredura do `out/` em 05/12: sobrou uma
   ocorrência, dentro de trecho de código num guia, que é texto literal.
 
+- **Lupa na navegação presa do celular (`components/ir-para-busca.tsx`).**
+  Com a busca rolando junto com a página, quem estava no meio de um texto
+  não tinha como buscar. O botão salta para o campo do topo e põe o cursor
+  nele; não abre camada nem campo novo.
+- **Índice na ficha de produto** ("Nesta ficha"), com as seções que a ficha
+  tem: transparência, divergências, comparado, ficha, relatos, perguntas,
+  fontes, onde aparece, mais fichas.
+- **Pílula de lista na ficha quebra linha.** "Esta ficha está nas listas"
+  usa o título inteiro da lista, e `.pilula` é `nowrap`: no Galaxy A07 a
+  página ia a 419 px de largura no celular. Título longo dentro de `.pilula`
+  precisa de `!whitespace-normal max-w-full`.
+
 ### Registro de 17 a 19/11/2026
 
 - **Search Console, 20/10 a 16/11/2026:** 71 cliques, 9,52 mil impressões, CTR
