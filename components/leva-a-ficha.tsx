@@ -29,7 +29,7 @@ export function LevaAFicha({ produtos }: { produtos: Produto[] }) {
   const muitas = fichas.length > 1;
 
   return (
-    <section className="my-12">
+    <section id="fichas" className="my-12 scroll-mt-24">
       <h2 className="titulo-ui text-xl">
         {muitas ? "As fichas técnicas completas" : "A ficha técnica completa"}
       </h2>

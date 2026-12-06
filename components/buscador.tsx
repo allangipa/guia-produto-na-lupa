@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import type { Campo, Produto } from "@/lib/specs";
-import { transparencia } from "@/lib/specs";
+import { transparencia, valorLegivel, destaquesDa } from "@/lib/specs";
 import { CardProduto } from "@/components/card-produto";
 import { DivulgacaoComissao, registrarClique } from "@/components/loja-cta";
 import { lojasDe, linkDaLoja, rotuloCompra } from "@/lib/site";
@@ -18,9 +18,20 @@ import { lojasDe, linkDaLoja, rotuloCompra } from "@/lib/site";
  * com `filtro: "faixa"` vira um input de mínimo (ou de máximo, quando menor é
  * melhor); um campo com `melhor` entra na ordenação. Abrir a categoria de
  * monitores depois é só declarar os campos dela.
+ *
+ * Duas visões desde 05/12/2026: cartões (a de sempre) e tabela. A tabela veio
+ * da comparação com o RTINGS ("Results Table"): uma linha por produto, o
+ * leitor escolhe as colunas entre os campos da categoria e ordena tocando no
+ * título da coluna. É a mesma lista filtrada — os filtros valem para as duas.
+ * A tabela não tem botão de loja: é ferramenta de leitura, e o nome leva à
+ * ficha, onde o botão está.
  */
 
 const LIMITE_COMPARACAO = 4;
+/** Coluna "quanto da ficha o fabricante publica", que não é um campo. */
+const COLUNA_FICHA = "__ficha";
+/** Quantas colunas a tabela abre mostrando, antes de o leitor escolher. */
+const COLUNAS_INICIAIS = 5;
 
 type Filtros = {
   marcas: string[];
@@ -69,6 +80,16 @@ export function Buscador({
   // continua sempre aberto.
   const [filtrosAbertos, setFiltrosAbertos] = useState(false);
 
+  const [visao, setVisao] = useState<"cartoes" | "tabela">("cartoes");
+  // Colunas de saída: os destaques da categoria (os mesmos três do card) e,
+  // para completar, os primeiros campos que têm "melhor" declarado.
+  const [colunas, setColunas] = useState<string[]>(() => {
+    const destaques = destaquesDa(categoria).filter((ch) => campos.some((c) => c.chave === ch));
+    const resto = campos.filter((c) => c.melhor && !destaques.includes(c.chave)).map((c) => c.chave);
+    return [...destaques, ...resto].slice(0, COLUNAS_INICIAIS);
+  });
+  const [ordemTabela, setOrdemTabela] = useState<{ chave: string; dir: 1 | -1 } | null>(null);
+
   const resultado = useMemo(() => {
     let lista = produtos.filter((p) => {
       if (filtros.marcas.length && !filtros.marcas.includes(p.marca))
@@ -114,6 +135,77 @@ export function Buscador({
 
     return lista;
   }, [produtos, filtros, ordem, campos, camposFaixa, camposBooleanos]);
+
+  // A tabela ordena pela coluna tocada; sem coluna tocada, segue a ordem dos
+  // cartões. Quem não informa o dado vai para o fim nos dois sentidos.
+  const linhasTabela = useMemo(() => {
+    if (!ordemTabela) return resultado;
+    const { chave, dir } = ordemTabela;
+    const valorDe = (p: Produto) =>
+      chave === COLUNA_FICHA ? transparencia(p, campos).nota : p.specs[chave];
+    return [...resultado].sort((a, b) => {
+      const va = valorDe(a);
+      const vb = valorDe(b);
+      const semA = va === null || va === undefined;
+      const semB = vb === null || vb === undefined;
+      if (semA || semB) return semA === semB ? 0 : semA ? 1 : -1;
+      if (typeof va === "number" && typeof vb === "number") return (va - vb) * dir;
+      return String(va).localeCompare(String(vb), "pt-BR", { numeric: true }) * dir;
+    });
+  }, [resultado, ordemTabela, campos]);
+
+  function ordenarPor(chave: string) {
+    setOrdemTabela((o) => {
+      if (o?.chave === chave) return { chave, dir: o.dir === 1 ? -1 : 1 };
+      // Primeiro toque traz o melhor para cima, quando o campo diz o que é
+      // melhor; nos demais, ordem crescente.
+      const campo = campos.find((c) => c.chave === chave);
+      const melhorMaior = chave === COLUNA_FICHA || campo?.melhor === "maior";
+      return { chave, dir: melhorMaior ? -1 : 1 };
+    });
+  }
+
+  function alternarColuna(chave: string) {
+    setColunas((c) => (c.includes(chave) ? c.filter((x) => x !== chave) : [...c, chave]));
+  }
+
+  const camposDaTabela = campos.filter((c) => colunas.includes(c.chave));
+  const gruposDeCampos = useMemo(() => {
+    const mapa = new Map<string, Campo[]>();
+    for (const c of campos) mapa.set(c.grupo, [...(mapa.get(c.grupo) ?? []), c]);
+    return [...mapa.entries()];
+  }, [campos]);
+
+  const botaoVisao = (ativo: boolean) =>
+    `px-3 py-1.5 text-[0.82rem] transition-colors ${
+      ativo ? "bg-tinta text-papel" : "text-tinta-suave hover:text-tinta"
+    }`;
+
+  const cabecalho = (chave: string, rotulo: string, unidade?: string) => {
+    const ativa = ordemTabela?.chave === chave;
+    return (
+      <th
+        key={chave}
+        scope="col"
+        aria-sort={ativa ? (ordemTabela!.dir === 1 ? "ascending" : "descending") : "none"}
+        className="border-b border-linha bg-superficie p-0 text-left align-bottom font-medium"
+      >
+        <button
+          type="button"
+          onClick={() => ordenarPor(chave)}
+          className="flex w-full items-end gap-1.5 px-3 py-2.5 text-left leading-tight hover:text-acao-escura"
+        >
+          <span>
+            {rotulo}
+            {unidade ? <span className="font-normal text-tinta-suave"> ({unidade})</span> : null}
+          </span>
+          <span aria-hidden className={ativa ? "text-tinta" : "text-linha"}>
+            {ativa ? (ordemTabela!.dir === 1 ? "▲" : "▼") : "▲▼"}
+          </span>
+        </button>
+      </th>
+    );
+  };
 
   function alternarMarca(marca: string) {
     setFiltros((f) => ({
@@ -297,14 +389,36 @@ export function Buscador({
         </div>
       </aside>
 
-      <div>
+      <div className="min-w-0">
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-linha pb-4">
         <p className="text-[0.9rem] text-tinta-suave">
           <span className="dados text-tinta">{resultado.length}</span> de{" "}
           <span className="dados">{produtos.length}</span>{" "}
           {produtos.length === 1 ? "produto" : "produtos"}
         </p>
-        <label className="flex items-center gap-2 text-[0.85rem] text-tinta-suave">
+        <div
+          role="group"
+          aria-label="Como ver os produtos"
+          className="flex overflow-hidden rounded-lg border border-linha"
+        >
+          <button
+            type="button"
+            aria-pressed={visao === "cartoes"}
+            onClick={() => setVisao("cartoes")}
+            className={botaoVisao(visao === "cartoes")}
+          >
+            Cartões
+          </button>
+          <button
+            type="button"
+            aria-pressed={visao === "tabela"}
+            onClick={() => setVisao("tabela")}
+            className={`border-l border-linha ${botaoVisao(visao === "tabela")}`}
+          >
+            Tabela
+          </button>
+        </div>
+        <label className={`items-center gap-2 text-[0.85rem] text-tinta-suave ${visao === "tabela" ? "hidden" : "flex"}`}>
           Ordenar por
           <select
             value={ordem}
@@ -321,10 +435,116 @@ export function Buscador({
         </label>
       </div>
 
-      {/* Uma divulgação para a grade toda, antes do primeiro botão de loja. */}
-      <DivulgacaoComissao plural />
+      {visao === "tabela" && (
+        <>
+          <details className="mt-4 rounded-lg border border-linha bg-papel px-4 py-3 text-[0.88rem]">
+            <summary className="cursor-pointer titulo-ui">
+              Colunas <span className="dados font-normal text-tinta-suave">({camposDaTabela.length} de {campos.length})</span>
+            </summary>
+            <div className="mt-3 grid gap-x-6 gap-y-4 sm:grid-cols-2 lg:grid-cols-3">
+              {gruposDeCampos.map(([grupo, lista]) => (
+                <fieldset key={grupo}>
+                  <legend className="pb-1 text-[0.72rem] uppercase tracking-[0.08em] text-tinta-suave">
+                    {grupo}
+                  </legend>
+                  {lista.map((c) => (
+                    <label key={c.chave} className="flex items-start gap-2 py-0.5">
+                      <input
+                        type="checkbox"
+                        checked={colunas.includes(c.chave)}
+                        onChange={() => alternarColuna(c.chave)}
+                        className="mt-1 accent-acao"
+                      />
+                      <span>{c.rotulo}</span>
+                    </label>
+                  ))}
+                </fieldset>
+              ))}
+            </div>
+          </details>
 
-      <ul className="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          <div className="painel mt-4 overflow-x-auto !p-0">
+            <table className="w-full border-collapse text-[0.88rem]">
+              <caption className="sr-only">
+                Produtos da categoria, uma linha por produto, com as colunas escolhidas
+              </caption>
+              <thead>
+                <tr>
+                  <th
+                    scope="col"
+                    className="sticky left-0 z-10 min-w-[9.5rem] border-b border-linha bg-superficie px-3 py-2.5 text-left align-bottom font-medium sm:min-w-[14rem]"
+                  >
+                    Produto
+                  </th>
+                  {cabecalho(COLUNA_FICHA, "Ficha publicada", "%")}
+                  {camposDaTabela.map((c) => cabecalho(c.chave, c.rotulo, c.unidade))}
+                  <th scope="col" className="border-b border-linha bg-superficie px-3 py-2.5 text-left align-bottom font-medium">
+                    Comparar
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                {linhasTabela.map((p) => (
+                  <tr key={p.slug} className="even:bg-superficie/50">
+                    <th
+                      scope="row"
+                      className="sticky left-0 z-10 border-b border-linha bg-papel px-3 py-2.5 text-left font-medium"
+                    >
+                      <Link href={`/produtos/${p.slug}`} className="leading-snug hover:text-acao-escura">
+                        {p.nome}
+                      </Link>
+                    </th>
+                    <td className="dados border-b border-linha px-3 py-2.5 align-top">
+                      {transparencia(p, campos).nota}
+                    </td>
+                    {camposDaTabela.map((c) => {
+                      const valor = p.specs[c.chave];
+                      const ausente = valor === null || valor === undefined;
+                      return (
+                        <td
+                          key={c.chave}
+                          className={`border-b border-linha px-3 py-2.5 align-top ${
+                            typeof valor === "number" ? "dados whitespace-nowrap" : "min-w-[8rem]"
+                          } ${ausente ? "text-ausente" : ""}`}
+                        >
+                          {typeof valor === "number"
+                            ? valor.toLocaleString("pt-BR")
+                            : ausente
+                              ? "não informa"
+                              : valorLegivel(valor, c)}
+                        </td>
+                      );
+                    })}
+                    <td className="border-b border-linha px-3 py-2.5 align-top">
+                      <input
+                        type="checkbox"
+                        aria-label={`Comparar ${p.nome}`}
+                        checked={selecionados.includes(p.slug)}
+                        onChange={() => alternarSelecao(p.slug)}
+                        disabled={
+                          !selecionados.includes(p.slug) &&
+                          selecionados.length >= LIMITE_COMPARACAO
+                        }
+                        className="accent-acao"
+                      />
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-2 max-w-[62ch] text-[0.8rem] text-tinta-suave">
+            Toque no título de uma coluna para ordenar por ela; toque de novo
+            para inverter. Quem não informa o dado vai para o fim. O nome leva
+            à ficha completa, com as fontes e os links de loja.
+          </p>
+        </>
+      )}
+
+      {/* Uma divulgação para a grade toda, antes do primeiro botão de loja. */}
+      {visao === "cartoes" && <DivulgacaoComissao plural />}
+
+      <ul className={`mt-4 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 ${visao === "cartoes" ? "grid" : "hidden"}`}>
         {resultado.map((p) => (
           <li key={p.slug} className="flex flex-col gap-2">
             <CardProduto produto={p} campos={campos} />

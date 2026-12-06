@@ -18,8 +18,9 @@ import { registrarClique } from "@/components/loja-cta";
  * - Não cobre conteúdo: o componente deixa um espaçador do tamanho dela no fim
  *   do artigo, para o rodapé não ficar por baixo.
  * - Fecha no X e não volta naquela visita à página.
- * - Fica abaixo da faixa de consentimento (z-40 contra z-50): enquanto a
- *   faixa não foi respondida, é ela que aparece.
+ * - Não divide o pé da tela com a faixa de consentimento: enquanto a faixa
+ *   não foi respondida, o <html> leva `data-faixa-cookies` e a barra não
+ *   aparece (além do z-40 contra z-50).
  *
  * Conta como um bloco de CTA no teto de três. Leva a linha de divulgação, em
  * versão curta: tela com botão não fica sem ela.
@@ -60,7 +61,7 @@ export function BarraCompra({ itens }: { itens: Item[] }) {
       <div
         ref={barra}
         hidden={escondida}
-        className="fixed inset-x-0 bottom-0 z-40 border-t border-linha bg-papel px-3 pb-[max(0.5rem,env(safe-area-inset-bottom))] pt-1.5 shadow-[0_-4px_16px_rgba(0,0,0,0.08)] sm:hidden"
+        className="fixed inset-x-0 bottom-0 z-40 border-t border-linha bg-papel px-3 pb-[max(0.5rem,env(safe-area-inset-bottom))] pt-1.5 shadow-[0_-4px_16px_rgba(0,0,0,0.08)] sm:hidden [html[data-faixa-cookies]_&]:hidden"
       >
         <div className="flex items-center justify-between gap-2">
           <p className="text-[0.66rem] leading-tight text-tinta-suave">

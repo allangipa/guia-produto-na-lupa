@@ -33,7 +33,9 @@ import { site } from "@/lib/site";
  * Compacta desde 17/10/2026: a versão anterior cobria um quinto da tela do
  * celular (cerca de 130 px) e escondia o segundo botão do herói da home. Uma
  * frase, texto menor, botões menores, e no celular os botões dividem a linha
- * com o texto quando cabem.
+ * com o texto quando cabem. Em 05/12/2026 ainda media 88 px em 375 de
+ * largura (texto em três linhas, botões embaixo): no celular a frase e os
+ * rótulos encurtaram para tudo caber numa faixa só; o desktop não mudou.
  *
  * Quando o script entra, desde 18/10/2026: no primeiro gesto do leitor
  * (rolagem, toque, tecla, mouse) ou ESPERA_MS depois do `load`, o que vier
@@ -132,6 +134,17 @@ export function Consentimento() {
     return () => window.clearInterval(t);
   }, []);
 
+  // Enquanto a faixa está à vista, o <html> leva `data-faixa-cookies`. A
+  // barra de compra do celular (components/barra-compra.tsx) lê isso e fica
+  // fora: as duas são presas ao pé da tela, e desde que a faixa encolheu
+  // (05/12/2026) a barra, mais alta, aparecia pela metade por trás dela.
+  useEffect(() => {
+    const raiz = document.documentElement;
+    if (visivel) raiz.setAttribute("data-faixa-cookies", "");
+    else raiz.removeAttribute("data-faixa-cookies");
+    return () => raiz.removeAttribute("data-faixa-cookies");
+  }, [visivel]);
+
   function escolher(v: Escolha) {
     respondido.current = true;
     gravar(v);
@@ -149,9 +162,12 @@ export function Consentimento() {
       className="fixed inset-x-0 bottom-0 z-50 border-t border-linha bg-papel/95 shadow-[0_-4px_16px_rgba(0,0,0,0.08)] backdrop-blur"
     >
       <div className="mx-auto flex max-w-[var(--largura-ferramenta)] flex-wrap items-center gap-x-5 gap-y-2 px-4 py-2 sm:px-5">
-        <p className="min-w-[14rem] flex-1 text-[0.78rem] leading-snug text-tinta-suave">
-          Cookies do Google AdSense para anúncios e medição de audiência, sem
-          cadastro.{" "}
+        <p className="min-w-0 flex-1 text-[0.74rem] leading-snug text-tinta-suave sm:min-w-[14rem] sm:text-[0.78rem]">
+          <span className="sm:hidden">Cookies de anúncios do Google.</span>
+          <span className="hidden sm:inline">
+            Cookies do Google AdSense para anúncios e medição de audiência, sem
+            cadastro.
+          </span>{" "}
           <Link href="/privacidade" className="text-tinta underline underline-offset-2">
             Privacidade
           </Link>
@@ -160,9 +176,10 @@ export function Consentimento() {
           <button
             type="button"
             onClick={() => escolher("recusar")}
+            aria-label="Recusar anúncios"
             className="botao botao-secundario !px-3 !py-1.5 text-[0.78rem]"
           >
-            Recusar anúncios
+            Recusar<span className="hidden sm:inline">&nbsp;anúncios</span>
           </button>
           <button
             type="button"

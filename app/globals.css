@@ -114,6 +114,14 @@ html {
   scroll-padding-top: 7rem;
 }
 
+/* No celular só a linha de navegação fica presa (59 px, desde 05/12/2026):
+   os 7rem pensados para o cabeçalho inteiro deixavam a âncora no meio da tela. */
+@media (max-width: 767px) {
+  html {
+    scroll-padding-top: 4.5rem;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

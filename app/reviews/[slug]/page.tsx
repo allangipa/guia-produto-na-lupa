@@ -23,6 +23,8 @@ import { LevaAFicha } from "@/components/leva-a-ficha";
 import { Fontes } from "@/components/fontes";
 import { JsonLd, schemaReview, schemaBreadcrumb, schemaPerguntas } from "@/lib/schema";
 import { Perguntas } from "@/components/perguntas";
+import { ancoraDe, limparMarkdown } from "@/lib/ancora";
+import { IndiceSecoes } from "@/components/indice-secoes";
 import { perguntasDaAnalise } from "@/lib/perguntas-analise";
 
 type Params = { params: Promise<{ slug: string }> };
@@ -139,9 +141,25 @@ export default async function PaginaReview({ params }: Params) {
       />
       </div>
 
+      <IndiceSecoes
+        rotulo="Nesta análise"
+        secoes={[
+          ...r.corpo
+            .split("\n")
+            .filter((l) => /^##\s+\S/.test(l))
+            .map((l) => l.replace(/^##\s+/, "").trim())
+            .map((t) => ({ id: ancoraDe(t), titulo: limparMarkdown(t) })),
+          { id: "nota-por-criterio", titulo: "Nota por critério" },
+          { id: "contras-e-pros", titulo: "O que pesa contra e a favor" },
+          ...(r.lacunas?.length ? [{ id: "lacunas", titulo: "O que o fabricante não informa" }] : []),
+          ...(perguntasDaAnalise(r).length ? [{ id: "perguntas", titulo: `Perguntas sobre ${r.produto.nome}` }] : []),
+          { id: "fontes", titulo: "De onde vieram os dados" },
+        ]}
+      />
+
       <div className="prosa">{content}</div>
 
-      <section className="my-12">
+      <section id="nota-por-criterio" className="my-12 scroll-mt-24">
         <h2 className="font-titulo text-xl">Nota por critério</h2>
         <EscalaCriterios criterios={r.criterios} />
       </section>

@@ -851,11 +851,44 @@ No comparativo o veredito ficava a ~900 px e o primeiro botão de loja a ~2.700
   em página que já tenha três blocos sem tirar um.
 - Não copiado dos concorrentes, de propósito: nota de 0 a 100, preço na página,
   alerta e histórico de preço, foto de especialista, faixa de anúncio no topo.
-- Ainda na lista, sem fazer: barra de diferença por linha e selo de vencedor
-  por seção na tabela, índice das seções, cabeçalho mais baixo no celular,
-  tabela da categoria com colunas à escolha, "outras fichas para comparar".
+- O resto da lista entrou no mesmo dia; ver a seção seguinte.
 - **Conferir em janeiro** no Umami: cliques por posição (`topo`, `barraFixa`,
   `fechamento`, `veredito`).
+
+### Tabela, índice, cabeçalho do celular e tabela da categoria, 05/12/2026
+
+Os cinco itens que sobravam da comparação com os concorrentes.
+
+- **`TabelaComparativa` lê o vencedor da linha no próprio dado.** O valor
+  inteiro entre `**asteriscos**` no `linhas[].valores` do frontmatter é quem
+  leva a linha: sai em `bg-realce` + peso, com a palavra "melhor", e o
+  cabeçalho da coluna conta "à frente em N linhas". **Era defeito no ar**: a
+  célula imprimia o texto cru e 84 dos 136 comparativos mostravam os
+  asteriscos. A tabela não decide sozinha quem ganha (em peso, o menor leva):
+  quem marca é quem escreve. Linha com todos marcados é empate, sem realce.
+- **Barra de proporção** na linha em que todas as células são "número +
+  unidade" com a mesma unidade ("500 nits" contra "800 nits"). Célula com
+  mais de um número ("2360 × 1640, 264 ppp") não ganha barra. Cinza, nunca
+  cor de ação. Não é nota e não soma nada.
+- **Índice das seções (`components/indice-secoes.tsx`)** em comparativo
+  ("Neste comparativo") e análise ("Nesta análise"), fechado de saída num
+  `<details>`: aberto, empurrava a tabela 330 px no celular. Seção nova que
+  entrar na página precisa de `id` e de linha no índice.
+- **Cabeçalho no celular**: só a linha de navegação fica presa (59 px); marca
+  e busca rolam com a página. Antes eram 183 px presos numa tela de 812. O
+  `<header>` usa `contents` abaixo de `md` (ver o comentário em
+  `site-header.tsx`). **Esconder o cabeçalho ao rolar e mostrar ao voltar
+  não entra**: é movimento automático.
+- **Aviso de cookies no celular**: de 88 para 50 px (frase e rótulos mais
+  curtos só abaixo de `sm`). Enquanto ele está à vista o `<html>` leva
+  `data-faixa-cookies` e a barra de compra fixa não aparece.
+- **Categoria com visão em tabela** (`components/buscador.tsx`): alternador
+  "Cartões | Tabela"; na tabela, uma linha por produto, colunas à escolha
+  entre os campos da categoria (abre com os destaques do card) e ordenação
+  tocando no título da coluna. Sem botão de loja na tabela, de propósito.
+- **"Outras comparações"** no comparativo: os comparativos que têm um dos
+  dois modelos (na falta, os da categoria) e o link para `/comparar` com os
+  dois já marcados.
 
 ### Registro de 17 a 19/11/2026
 

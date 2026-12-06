@@ -19,7 +19,7 @@ export function Fontes({ itens }: { itens: Fonte[] }) {
   if (!itens?.length) return null;
 
   return (
-    <section className="my-12 border-t border-linha pt-8">
+    <section id="fontes" className="my-12 scroll-mt-24 border-t border-linha pt-8">
       <h2 className="titulo-ui text-xl">De onde vieram os dados</h2>
       <p className="mt-2 max-w-[62ch] text-[0.95rem] text-tinta-suave">
         Nenhum produto desta página passou pelas nossas mãos. Tudo que está

@@ -10,7 +10,7 @@ export function ProsContras({
   contras: string[];
 }) {
   return (
-    <section className="my-10 grid gap-8 sm:grid-cols-2">
+    <section id="contras-e-pros" className="my-10 grid scroll-mt-24 gap-8 sm:grid-cols-2">
       <div className="rounded-lg border-l-[3px] border-atencao bg-superficie p-5">
         <h2 className="titulo-ui text-lg">O que pesa contra</h2>
         <ul className="mt-3 space-y-2 text-[0.97rem]">

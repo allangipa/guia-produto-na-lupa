@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import Link from "next/link";
 import { compileMDX } from "next-mdx-remote/rsc";
 import {
   comparativo,
@@ -7,7 +8,11 @@ import {
   dataLegivel,
   fotoDaBase,
   produtoDaBase,
+  conteudoDoProduto,
 } from "@/lib/conteudo";
+import { ancoraDe, limparMarkdown } from "@/lib/ancora";
+import { IndiceSecoes } from "@/components/indice-secoes";
+import { ComparativosRelacionados } from "@/components/comparativos-relacionados";
 import { JsonLd, schemaComparativo, schemaBreadcrumb, schemaPerguntas } from "@/lib/schema";
 import { Perguntas } from "@/components/perguntas";
 import { tituloSeo, ogImagem } from "@/lib/site";
@@ -73,6 +78,49 @@ export default async function PaginaComparativo({ params }: Params) {
   const resposta = corte > 0 ? (await mdx(c.corpo.slice(0, corte))).content : null;
   const { content } = await mdx(corte > 0 ? c.corpo.slice(corte) : c.corpo);
   const comLoja = c.concorrentes.filter((p) => lojasDe(p.lojas).length > 0);
+  const fichas = c.concorrentes
+    .map((p) => produtoDaBase([p.lojas], [p.nome]))
+    .filter((p): p is NonNullable<typeof p> => Boolean(p));
+
+  // "Outras comparações", desde 05/12/2026: os comparativos que têm um dos
+  // dois modelos e, na falta, os da categoria. Versus e TudoCelular oferecem
+  // o próximo par na própria página; aqui o comparativo era beco sem saída —
+  // quem descartava um dos dois voltava para a busca.
+  const comOsMesmos = [
+    ...new Map(
+      c.concorrentes
+        .flatMap((p) => conteudoDoProduto(p.lojas).comparativos)
+        .filter((x) => x.slug !== c.slug)
+        .map((x) => [x.slug, x] as const),
+    ).values(),
+  ];
+  const daCategoria = todosOsComparativos().filter(
+    (x) => x.categoria === c.categoria && x.slug !== c.slug,
+  );
+  const outras = comOsMesmos.length ? comOsMesmos : daCategoria;
+  // O comparador da categoria com os dois já marcados: o leitor acrescenta
+  // um terceiro sem montar a seleção do zero.
+  const noComparador =
+    fichas.length >= 2 && fichas.every((f) => f.categoria === fichas[0].categoria)
+      ? `/comparar/${fichas[0].categoria}?p=${fichas.map((f) => f.slug).join(",")}`
+      : null;
+
+  // O índice da página: as seções fixas e os `## ` do texto, com os mesmos
+  // ids que o `h2` do MDX grava (ver components/indice-secoes.tsx).
+  const secoes = [
+    { id: "quem-ganha", titulo: "Quem ganha, e para quem" },
+    { id: "tabela", titulo: "A tabela, linha por linha" },
+    ...c.corpo
+      .split("\n")
+      .filter((l) => /^##\s+\S/.test(l))
+      .map((l) => l.replace(/^##\s+/, "").trim())
+      .map((t) => ({ id: ancoraDe(t), titulo: limparMarkdown(t) })),
+    ...(c.lacunas?.length ? [{ id: "lacunas", titulo: "O que o fabricante não informa" }] : []),
+    ...(c.perguntas?.length ? [{ id: "perguntas", titulo: "Perguntas de quem compara os dois" }] : []),
+    ...(outras.length || noComparador ? [{ id: "outras-comparacoes", titulo: "Outras comparações" }] : []),
+    ...(comLoja.length ? [{ id: "onde-comprar", titulo: "Onde comprar cada um" }] : []),
+    { id: "fontes", titulo: "De onde vieram os dados" },
+  ];
 
   return (
     <article className="mx-auto max-w-[var(--largura-prosa)] px-5 py-12">
@@ -108,7 +156,7 @@ export default async function PaginaComparativo({ params }: Params) {
 
       </header>
 
-      <section className="mb-8 mt-8 border-y border-linha py-6">
+      <section id="quem-ganha" className="mb-8 mt-8 scroll-mt-24 border-y border-linha py-6">
         <h2 className="font-titulo text-xl">Quem ganha, e para quem</h2>
         <dl className="mt-4 space-y-4">
           {c.vencedores.map((v) => (
@@ -169,6 +217,8 @@ export default async function PaginaComparativo({ params }: Params) {
         </figure>
       )}
 
+      <IndiceSecoes rotulo="Neste comparativo" secoes={secoes} />
+
       <TabelaComparativa produtos={c.concorrentes} linhas={c.linhas} />
 
       {resposta && <div className="prosa">{resposta}</div>}
@@ -183,14 +233,34 @@ export default async function PaginaComparativo({ params }: Params) {
         intro="As dúvidas mais comuns de quem está entre os dois modelos, respondidas com os números das fichas oficiais. Quando a ficha não informa, a resposta diz."
       />
 
-      <LevaAFicha
-        produtos={c.concorrentes
-          .map((p) => produtoDaBase([p.lojas], [p.nome]))
-          .filter((p): p is NonNullable<typeof p> => Boolean(p))}
-      />
+      <LevaAFicha produtos={fichas} />
 
-      {c.concorrentes.map((p) => (
-        <div key={p.nome}>
+      {(outras.length > 0 || noComparador) && (
+        <div id="outras-comparacoes" className="scroll-mt-24">
+          <ComparativosRelacionados
+            itens={outras}
+            titulo={comOsMesmos.length ? "Outras comparações com estes modelos" : "Outros comparativos da categoria"}
+            intro={
+              comOsMesmos.length
+                ? "Se um dos dois saiu da sua lista, o outro já foi posto frente a frente com estes."
+                : undefined
+            }
+            limite={comOsMesmos.length ? 8 : 5}
+          />
+          {noComparador && (
+            <p className="-mt-4 mb-10 max-w-[62ch] text-[0.95rem]">
+              Quer pôr um terceiro modelo na mesa?{" "}
+              <Link href={noComparador} className="underline decoration-linha underline-offset-4 hover:decoration-acao">
+                Abrir o comparador com estes dois já marcados
+              </Link>{" "}
+              e acrescentar até mais dois da categoria.
+            </p>
+          )}
+        </div>
+      )}
+
+      {c.concorrentes.map((p, i) => (
+        <div key={p.nome} id={i === 0 ? "onde-comprar" : undefined} className="scroll-mt-24">
           <h2 className="mt-10 font-titulo text-xl">{p.nome}</h2>
           <p className="mt-1 max-w-[62ch] text-tinta-suave">{p.linhaResumo}</p>
           <LojaCta lojas={p.lojas} produto={p.nome} posicao="fechamento" />
