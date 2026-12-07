@@ -126,3 +126,28 @@ e "Ideias de decoração: home office"): varanda-01 e office-01 (06/12),
 varanda-02 e office-02 (07/12), varanda-03 e office-03 (08/12), varanda às
 12:00 e home office às 20:00. Com ela, 18 pins na fila do Pinterest até
 08/12.
+
+## Anúncio pago (desde 05/12/2026)
+
+Campanha "Venda dez/2026 | cliques para afiliado" (Consideração,
+Performance+, R$ 10 por dia, saldo pré-pago por Pix), com dois grupos:
+"Natal: decoração (Mercado Livre)" e "Já provados: Oster e Philco (site)".
+"Aplicar parâmetros de URL" desligado: os links já levam UTM. Nos dois
+primeiros dias, clique de saída a cerca de R$ 0,35, quase todo no Natal.
+
+Anúncio Performance+ não se edita nem se troca um a um: pausa-se na lista de
+anúncios, e o novo entra pela edição do grupo (Anúncios → Selecionar Pins →
+Salvar edições).
+
+## Pins de cena para análise (desde 06/12/2026)
+
+`scripts/pins-cena.mjs`: cena gerada por IA mostrando o uso (o café na
+caneca, não a ficha) e, por cima, as informações úteis da análise, com link
+para a própria análise. Nasceu do pin pago da Oster, um vídeo sobre o
+"consumo" da cafeteira que o Allan achou que "não vende": "uma cafeteira se
+vende mostrando um bom café e informando coisas úteis". O script para se um
+número das linhas não estiver no MDX da análise.
+
+Primeiro: `oster-ocaf300-cafe` (cena "c", escolhida entre três), publicado em
+06/12 na pasta "Café em casa: cafeteiras" e posto no lugar do vídeo, que foi
+pausado.
