@@ -127,6 +127,18 @@ varanda-02 e office-02 (07/12), varanda-03 e office-03 (08/12), varanda às
 12:00 e home office às 20:00. Com ela, 18 pins na fila do Pinterest até
 08/12.
 
+Quarta leva, **mesa posta de Natal e Ano-Novo** (07/12/2026, pasta "Mesa
+posta: Natal e Ano-Novo"): taças, talheres e pratos tirados dos mais vendidos
+do Mercado Livre (Louça e Faqueiros), só de loja oficial. mesa-01 e mesa-02
+(09/12), mesa-03 e mesa-04 (10/12), mesa-05 e mesa-06 (11/12), 12:00 e
+20:00. A taça Pítia ficou de fora: a ficha do anúncio se contradiz.
+
+Com as mesmas cenas, dois Reels de 16 s para o Instagram
+(`scripts/reels-mesa.mjs` → `social/reels/<id>/`): "reel-mesa-natal"
+(mesa-01, 03, 05) e "reel-mesa-reveillon" (02, 04, 06), sem áudio — o Allan
+escolhe a música no app. Legenda em `legenda.txt`. No Instagram o link na
+legenda não é clicável: os três links vão na bio ou nos Stories.
+
 ## Anúncio pago (desde 05/12/2026)
 
 Campanha "Venda dez/2026 | cliques para afiliado" (Consideração,

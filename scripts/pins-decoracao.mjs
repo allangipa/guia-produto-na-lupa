@@ -336,6 +336,90 @@ const PINS = [
       "Ideia para a mesa de trabalho parecer arrumada: um deskpad grande e liso embaixo do teclado e do mouse. O parecido do link é preto, mede 90 × 40 cm, tem 2 mm, é de couro sintético com base antiderrapante, pelo anúncio.",
     alt: "Mesa de home office vista de cima com deskpad preto grande sob teclado, mouse e caderno. Imagem gerada por IA.",
   },
+
+  // Mesa posta de Natal e Ano-Novo (pedido do Allan em 07/12/2026: "para
+  // festas de fim de ano as pessoas costumam comprar taças, talheres e
+  // pratos"). Produtos tirados das listas de mais vendidos do Mercado Livre
+  // em 07/12/2026 (Louça e Faqueiros). A taça de vinho Pítia ficou de fora:
+  // a ficha diz 370 ml e 450 ml e cita Bohemia sendo de outra marca.
+  {
+    id: "mesa-01-tacas-diamond",
+    chapeu: "Mesa de Natal",
+    titulo: "Taças lapidadas que brilham na luz do pisca-pisca",
+    item: "Jogo de 6 taças de vidro Diamond, 340 ml, 16,8 cm, vão à lava-louças",
+    anuncio: "https://www.mercadolivre.com.br/p/MLB79741099",
+    link: "https://meli.la/1jt56Xk",
+    pasta: "Mesa posta: Natal e Ano-Novo",
+    tituloPin: "Taças Diamond na mesa de Natal: brilho de cristal em vidro",
+    descricao:
+      "Ideia de mesa de Natal: taças de vidro lapidado com cara de cristal, para água, suco ou vinho. O jogo parecido do link tem 6 taças de 340 ml, 16,8 cm de altura e vai à lava-louças, pelo anúncio. Um dos mais vendidos de louça do Mercado Livre.",
+    alt: "Mesa de Natal à noite com taças de vidro lapidado com água e suco vermelho, guirlanda de pinheiro e luzes ao fundo. Imagem gerada por IA.",
+  },
+  {
+    id: "mesa-02-champanhe",
+    chapeu: "Réveillon",
+    titulo: "Taças finas de champanhe para o brinde da virada",
+    item: "Jogo de 6 taças de champanhe Bohemia em cristal, 220 ml, 24 cm",
+    anuncio: "https://www.mercadolivre.com.br/p/MLB24440801",
+    link: "https://meli.la/2WREGQw",
+    pasta: "Mesa posta: Natal e Ano-Novo",
+    tituloPin: "Taças de champanhe de cristal para o brinde de Ano-Novo",
+    descricao:
+      "Ideia para o Réveillon: taças altas e finas de champanhe, que seguram as bolhas, para o brinde da meia-noite. O jogo parecido do link tem 6 taças Bohemia de cristal, 220 ml e 24 cm de altura, pelo anúncio.",
+    alt: "Duas mãos brindando com taças finas de champanhe, com fogos de artifício desfocados na janela e confete dourado na mesa. Imagem gerada por IA.",
+  },
+  {
+    id: "mesa-03-talheres-buzios",
+    chapeu: "Mesa de Natal",
+    titulo: "Talheres clássicos de inox para a ceia",
+    item: "Faqueiro Tramontina Búzios, 24 peças em aço inox, para 6 pessoas",
+    anuncio: "https://www.mercadolivre.com.br/p/MLB35141848",
+    link: "https://meli.la/18D2hmE",
+    pasta: "Mesa posta: Natal e Ano-Novo",
+    tituloPin: "Faqueiro Tramontina Búzios 24 peças: talheres de inox para a ceia de Natal",
+    descricao:
+      "Ideia de mesa de Natal com talheres clássicos, inteiros de aço inox. O faqueiro do link é o Tramontina Búzios de 24 peças: 6 garfos, 6 colheres de mesa, 6 colheres de chá e 6 facas de churrasco de 4 polegadas, e vai à lava-louças, pelo anúncio.",
+    alt: "Lugar posto de Natal com prato branco, guardanapo verde e talheres de inox ao lado, com alecrim e enfeites vermelhos. Imagem gerada por IA.",
+  },
+  {
+    id: "mesa-04-talheres-dourados",
+    chapeu: "Réveillon",
+    titulo: "Talheres dourados para uma mesa branca e dourada",
+    item: "Faqueiro dourado de inox, 24 peças com maleta, para 6 pessoas",
+    anuncio: "https://www.mercadolivre.com.br/p/MLB34282631",
+    link: "https://meli.la/1WRhdjo",
+    pasta: "Mesa posta: Natal e Ano-Novo",
+    tituloPin: "Talheres dourados na mesa de Réveillon: branco e dourado",
+    descricao:
+      "Ideia de mesa de Ano-Novo em branco e dourado: talheres dourados sobre prato branco. O faqueiro parecido do link tem 24 peças de inox na cor dourada (6 garfos, 6 facas, 6 colheres e 6 colheres de sobremesa), vem em maleta e vai à lava-louças, pelo anúncio.",
+    alt: "Mesa de Ano-Novo com prato branco sobre sousplat dourado, talheres dourados, guardanapo branco e confete dourado. Imagem gerada por IA.",
+  },
+  {
+    id: "mesa-05-jantar-unni",
+    chapeu: "Mesa de Natal",
+    titulo: "Louça bege com borda marrom para o almoço de Natal",
+    item: "Jogo de jantar e chá Oxford Unni Brisa, 20 peças de cerâmica",
+    anuncio: "https://www.mercadolivre.com.br/p/MLB33795714",
+    link: "https://meli.la/2P7dtb3",
+    pasta: "Mesa posta: Natal e Ano-Novo",
+    tituloPin: "Jogo de jantar Oxford Unni Brisa 20 peças na mesa de Natal",
+    descricao:
+      "Ideia de almoço de Natal com louça bege e bordas marrons, que combina com pinheiro e madeira. O jogo do link é o Oxford Unni Brisa: 4 pratos rasos, 4 fundos, 4 de sobremesa e 4 xícaras com pires, em cerâmica, e vai à lava-louças, pelo anúncio.",
+    alt: "Mesa de almoço de Natal com pratos de cerâmica bege de borda marrom, xícara com pires, galhos de pinheiro e pinhas. Imagem gerada por IA.",
+  },
+  {
+    id: "mesa-06-pratos-ryo",
+    chapeu: "Réveillon",
+    titulo: "Pratos de porcelana com cara de feito à mão",
+    item: "Jogo de 6 pratos rasos Oxford Ryo Maresia, 27,5 cm, porcelana",
+    anuncio: "https://www.mercadolivre.com.br/p/MLB23544122",
+    link: "https://meli.la/2B97Uf8",
+    pasta: "Mesa posta: Natal e Ano-Novo",
+    tituloPin: "Pratos Oxford Ryo Maresia: mesa de Ano-Novo em tons de areia",
+    descricao:
+      "Ideia de mesa de Ano-Novo em tons de areia, branco e marrom, com pratos de formato orgânico. O jogo do link é o Oxford Ryo Maresia: 6 pratos rasos de porcelana de 27,5 cm, com o filete aplicado à mão, e vai à lava-louças, pelo anúncio.",
+    alt: "Pratos de porcelana de formato orgânico em off-white e marrom com salada, sobre mesa de madeira clara com flores brancas e velas. Imagem gerada por IA.",
+  },
 ];
 
 /* ---------------------------------------------------------------- fontes */
