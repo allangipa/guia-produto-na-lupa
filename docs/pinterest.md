@@ -135,9 +135,16 @@ do Mercado Livre (Louça e Faqueiros), só de loja oficial. mesa-01 e mesa-02
 
 Com as mesmas cenas, dois Reels de 16 s para o Instagram
 (`scripts/reels-mesa.mjs` → `social/reels/<id>/`): "reel-mesa-natal"
-(mesa-01, 03, 05) e "reel-mesa-reveillon" (02, 04, 06), sem áudio — o Allan
-escolhe a música no app. Legenda em `legenda.txt`. No Instagram o link na
-legenda não é clicável: os três links vão na bio ou nos Stories.
+(mesa-01, 03, 05) e "reel-mesa-reveillon" (02, 04, 06), sem áudio. Legenda em
+`legenda.txt`. No Instagram o link na legenda não é clicável: os três links
+vão na bio ou nos Stories.
+
+Publicados pela agenda do Instagram (`ig/agenda.json`, a rotina na nuvem que
+posta pelo Composio): `public/ig/2026-12-10-mesa-natal-reel/` (10/12, 19:00) e
+`public/ig/2026-12-14-mesa-reveillon-reel/` (14/12, 19:00), dias sem outro
+Reel. Pela API não se escolhe música da biblioteca do Instagram, então cada
+um ganhou uma trilha instrumental original de 16 s do Eleven Music
+(ElevenLabs), sem reivindicação de direitos, mixada a cerca de −14 LUFS.
 
 ## Anúncio pago (desde 05/12/2026)
 
