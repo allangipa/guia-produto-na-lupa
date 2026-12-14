@@ -158,6 +158,33 @@ Anúncio Performance+ não se edita nem se troca um a um: pausa-se na lista de
 anúncios, e o novo entra pela edição do grupo (Anúncios → Selecionar Pins →
 Salvar edições).
 
+## Domínio bloqueado como spam (desde 14/12/2026)
+
+Em 14/12/2026 o Pinterest passou a recusar todo link para
+guiaprodutonalupa.com.br ("Este link foi bloqueado porque pode levar a um
+spam"), no pin da Philco e no da Oster. O site estava normal: 200, sem
+redirecionamento, e respondendo ao robô do Pinterest. Não se corrige pelo site;
+o caminho oficial é o recurso no suporte do Pinterest
+(help.pinterest.com/contact, motivo "site bloqueado"), que fica com o Allan.
+
+Enquanto isso, os três pins que levavam ao site (dos 71 do perfil; os outros
+levam ao Mercado Livre ou ao Instagram) passaram a levar direto à Amazon, com a
+etiqueta `guiaprodutona-20`, link inteiro e sem encurtador:
+
+| pin | destino |
+|---|---|
+| 817684876141231602, Oster OCAF300 (cena) | amazon.com.br/dp/B093HGNHR2 |
+| 817684876140920219, Oster OCAF300 (ficha) | amazon.com.br/dp/B093HGNHR2 |
+| 817684876140666016, Philco PFR2200P (ficha) | amazon.com.br/dp/B08R93TVRG |
+
+Trocar o link apaga as métricas antigas do pin (o Pinterest avisa). A descrição
+trocou "comprando pela análise" por "Link de afiliado da Amazon: comprando por
+ele, você paga o mesmo preço. Como Associado da Amazon, o Guia Produto na Lupa
+ganha com compras qualificadas." A imagem continua dizendo "Análise completa em
+guiaprodutonalupa.com.br" (imagem de pin publicado não se troca). Condição da
+Amazon: o perfil do Pinterest tem de estar na lista de sites do painel de
+Associados. Pin novo não leva link do site até o domínio ser liberado.
+
 ## Pins de cena para análise (desde 06/12/2026)
 
 `scripts/pins-cena.mjs`: cena gerada por IA mostrando o uso (o café na
