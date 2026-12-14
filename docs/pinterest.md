@@ -183,7 +183,8 @@ ele, você paga o mesmo preço. Como Associado da Amazon, o Guia Produto na Lupa
 ganha com compras qualificadas." A imagem continua dizendo "Análise completa em
 guiaprodutonalupa.com.br" (imagem de pin publicado não se troca). Condição da
 Amazon: o perfil do Pinterest tem de estar na lista de sites do painel de
-Associados. Pin novo não leva link do site até o domínio ser liberado.
+Associados — cadastrado pelo Allan em 14/12/2026 (`https://br.pinterest.com/allangipa`,
+ao lado do site, do Instagram e do YouTube). Pin novo não leva link do site até o domínio ser liberado.
 
 ## Pins de cena para análise (desde 06/12/2026)
 
