@@ -176,7 +176,7 @@ o caminho oficial é o recurso no suporte do Pinterest
 (help.pinterest.com/contact, motivo "site bloqueado"), que fica com o Allan.
 Enviado em 14/12/2026 ("Um Pin do meu site foi bloqueado como spam", link da
 home); a resposta vem por e-mail. Se for negado com resposta automática,
-reenviar pedindo revisão manual.
+reenviar pedindo revisão manual. **Negado em 14/12/2026, 16:03** (pinbot@legal.pinterest.com, "viola as Diretrizes da Comunidade", sem dizer qual). Daqui em diante o Pinterest trabalha só com link direto para Amazon e Mercado Livre; nenhum pin novo aponta para o site.
 
 Enquanto isso, os três pins que levavam ao site (dos 71 do perfil; os outros
 levam ao Mercado Livre ou ao Instagram) passaram a levar direto à Amazon, com a
