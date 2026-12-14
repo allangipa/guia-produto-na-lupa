@@ -166,6 +166,9 @@ spam"), no pin da Philco e no da Oster. O site estava normal: 200, sem
 redirecionamento, e respondendo ao robô do Pinterest. Não se corrige pelo site;
 o caminho oficial é o recurso no suporte do Pinterest
 (help.pinterest.com/contact, motivo "site bloqueado"), que fica com o Allan.
+Enviado em 14/12/2026 ("Um Pin do meu site foi bloqueado como spam", link da
+home); a resposta vem por e-mail. Se for negado com resposta automática,
+reenviar pedindo revisão manual.
 
 Enquanto isso, os três pins que levavam ao site (dos 71 do perfil; os outros
 levam ao Mercado Livre ou ao Instagram) passaram a levar direto à Amazon, com a
