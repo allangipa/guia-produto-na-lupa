@@ -154,6 +154,14 @@ Performance+, R$ 10 por dia, saldo pré-pago por Pix), com dois grupos:
 "Aplicar parâmetros de URL" desligado: os links já levam UTM. Nos dois
 primeiros dias, clique de saída a cerca de R$ 0,35, quase todo no Natal.
 
+Em 14/12/2026: o grupo "Já provados" teve os três anúncios pausados (domínio do
+site bloqueado; o grupo gastou R$ 4,13, 15 cliques) e entrou o grupo
+"Réveillon: mesa posta (Mercado Livre)" (ID 2680093417508), cópia do de Natal
+com mesa-02, mesa-04 e mesa-06, interesse "Véspera de Ano Novo" e palavras-chave
+mesa de réveillon, mesa posta ano novo, decoração de ano novo, taças de
+champanhe. O de Natal (R$ 80,23, 259 cliques, ~R$ 0,31) fica até 20/12, quando
+a entrega do Mercado Livre deixa de chegar antes do Natal; aí se pausa à mão.
+
 Anúncio Performance+ não se edita nem se troca um a um: pausa-se na lista de
 anúncios, e o novo entra pela edição do grupo (Anúncios → Selecionar Pins →
 Salvar edições).
