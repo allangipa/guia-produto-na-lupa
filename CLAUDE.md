@@ -18,6 +18,27 @@ Motivo: o diagnóstico de 14/12/2026 mostrou que todos os concorrentes de
 análise têm pessoa com nome, e "a publicação" sem dono pesava na confiança. Toda análise nasce
 da documentação oficial do fabricante — ficha técnica, manual, termos de garantia.
 
+**Nota de 0 a 10 retirada em 15/12/2026, decisão do Allan, pelo mesmo motivo
+do Vortyn.** O concorrente Vortyn tirou todas as notas em novembro de 2026
+porque "um número passa a impressão de um teste físico que não fazemos"
+(vortyn.com.br/metodologia), e o Allan respondeu "pode fazer o mesmo que o
+concorrente Vortyn fez". O diagnóstico de 14/12/2026 mostrou o problema aqui:
+as análises emitiam `Product` + `Review` com `reviewRating` (ex.: 5,8 de 10),
+que podia virar estrela na busca, e o leitor lia o número como nota do
+aparelho quando ele media a documentação. Saíram do site e do código: a nota
+final, as notas e os pesos por critério (`notaPonderada`, `PESOS_CRITERIOS`,
+`notaLegivel`), o `reviewRating` e o par Product + Review do JSON-LD (a
+análise declara `Article`), o número nos cartões da home e de /reviews, a
+"Nota da ficha" do veredito e a explicação dos pesos na /metodologia, que
+ganhou a seção "Por que não damos nota". As 51 análises perderam `nota:` e
+`peso:` dos critérios, e as frases do corpo que citavam a nota foram
+reescritas. **Ficam**: os cinco critérios como avaliação em texto ("Critério
+por critério"), o veredito, prós e contras, "compre se / não compre se" e o
+**% da ficha publicada** (selo e nota de transparência, /transparencia), que
+mede o que a marca publica e não passa por julgamento nosso. As regras
+antigas da nota estão abaixo, marcadas como revogadas, e não foram apagadas.
+`verificarCriterios()` quebra o build se `nota:` ou `peso:` voltarem.
+
 No ar em https://guiaprodutonalupa.com.br
 
 ## Stack
@@ -99,7 +120,7 @@ Duas consequências práticas:
 /guias/<slug>          pilar "melhores X" — um pick por perfil de leitor
 /comparativos/<slug>   duelo direto, vencedor definido por perfil
 /reviews/<slug>        análise individual
-/metodologia           critérios de nota e como o site ganha dinheiro
+/metodologia           critérios, por que não há nota e como o site ganha dinheiro
 /sobre                 o que o site é, o método e o que ele não faz
 /contato               e-mail e para que escrever (desde 02/10/2026)
 /privacidade           LGPD, AdSense, afiliados
@@ -249,7 +270,18 @@ Console: quase toda busca que traz o site é "modelo + ficha técnica"):
   envelhece sozinha. No lugar, o fato da ficha que separa os produtos (SATA ×
   NVMe, câmera interna × externa, 1,3 kg × 1,6 kg). Ficam os usos figurados ("a
   lacuna mais cara", "o preço do 1 ms") e o custo de operação (luz, água, refil).
-- Nota editorial de 0 a 10 por critério ponderado, documentada em `/metodologia`.
+- **Avaliação por critério, em texto, sem nota, desde 15/12/2026.** Toda
+  análise passa pelos cinco critérios (`CRITERIOS` em `lib/conteudo.ts`), cada
+  um com o comentário do que a ficha declara e omite. Nenhum número de 0 a 10,
+  nem final nem por critério, nem "nota da ficha", nem estrela, em página ou
+  em JSON-LD. Ao escrever análise nova, não citar nota nem "o que segura a
+  nota"; dizer o que pesa contra e a favor. O único número que o site dá a um
+  produto é o % da ficha publicada (transparência). Voltar com nota é decisão
+  do Allan.
+- ~~Nota editorial de 0 a 10 por critério ponderado~~ **REVOGADO em
+  15/12/2026 (decisão do Allan, mesmo motivo do Vortyn; ver o topo).** O
+  texto abaixo fica como histórico. Nota editorial de 0 a 10 por critério
+  ponderado, documentada em `/metodologia`.
   Os critérios avaliam só o que a documentação oficial permite julgar — não
   existe nota de durabilidade real, desempenho real ou conforto.
 
@@ -266,13 +298,16 @@ Console: quase toda busca que traz o site é "modelo + ficha técnica"):
   documentação sustenta pior: quase toda ficha é omissa ali, e critério em que
   todos empatam em branco carrega pouca informação.
 
-  **A nota não se digita.** É derivada dos critérios em `notaPonderada()`, e
+  **A nota não se digita** (revogado com a nota em 15/12/2026; a lição vale
+  para qualquer número derivado). É derivada dos critérios em `notaPonderada()`, e
   `nota:` não existe mais no frontmatter. Os pesos moram em `PESOS_CRITERIOS`,
   em `lib/conteudo.ts`, e `verificarCriterios()` quebra o build quando falta
   critério, sobra critério, o nome não é um dos cinco, o peso não é o publicado
   ou a soma não dá 1.
 
-  **Nota não se cita por posição.** Escrever "a segunda mais alta do site" numa
+  **Nota não se cita por posição** (a nota saiu em 15/12/2026; a regra
+  continua valendo para qualquer comparação, como "a ficha mais completa").
+  Escrever "a segunda mais alta do site" numa
   análise cria uma afirmação que a próxima análise torna falsa, sem ninguém
   tocar no arquivo. Aconteceu em 26/09/2026: a ST27 dizia "a segunda mais alta",
   a torradeira WAP entrou com 6,98 e empurrou a ST27 para terceiro no mesmo
@@ -357,13 +392,25 @@ Console: quase toda busca que traz o site é "modelo + ficha técnica"):
   tela que o "Comprar na Amazon" tinha duas aparências no site.
 - A linha de comissão (`DivulgacaoComissao`) aparece **uma vez por bloco**, não
   uma vez por botão. Nunca uma tela com botão e sem ela.
-- JSON-LD com `Product` + `Review` usando a nota editorial. **Sem
-  `aggregateRating`** até existir avaliação real de leitores no site.
+- **Análise declara `Article`, desde 15/12/2026** (`schemaReview` em
+  `lib/schema.tsx`): headline, description, datas, image, `author` e
+  `publisher` Organization, `about` como `Thing` (não `Product`) e
+  `citation` com as fontes. Sem `reviewRating`, sem `Review`, sem `Product`,
+  sem `aggregateRating`. Motivo: sem nota, o Review fica sem o campo que o
+  Google exige para o trecho de avaliação, e Product sem review, preço ou
+  agregado é o mesmo erro que tirou o Product da ficha em 01/10/2026.
+  `positiveNotes`/`negativeNotes` só valem dentro desse Review e saíram com
+  ele; os prós e contras continuam na página.
+- ~~JSON-LD com `Product` + `Review` usando a nota editorial~~ **REVOGADO em
+  15/12/2026.** Era: JSON-LD com `Product` + `Review` usando a nota
+  editorial. **Sem `aggregateRating`** até existir avaliação real de
+  leitores no site (esta parte continua valendo).
 - **`Product` só na análise, e sem `offers`.** Decisão de 01/10/2026, depois de
   o relatório "Trechos de produto" do Search Console acusar erro crítico nas
   fichas: "O campo lowPrice não foi encontrado (em offers)". O Google só aceita
   Product com preço, review ou aggregateRating; a ficha não tem nenhum dos três
-  (preço depende da API fechada, nota só a análise tem, agregado não existe),
+  (preço depende da API fechada, nota só a análise tinha, e desde 15/12/2026
+  nem ela, agregado não existe),
   e oferta sem preço é erro, não saída. A ficha declara `ItemPage`; as
   ferramentas do simulador, `WebPage` (WebApplication exige nota agregada). O
   Product da ficha volta quando houver preço da API com horário da consulta.
@@ -1897,7 +1944,9 @@ TAH2209. Total do site depois disso: 130 de 136 com marca, 416 linhas.
   tamanho de uma categoria, reler guia, comparativos e análises dela. Padrão copiado de
   Zoom, Promobit e Panelas e Cozinha, que fecham o guia com H2 em forma de
   pergunta (`docs/concorrentes-2026-10-17.md`).
-- **A análise abre com o veredito, desde 17/10/2026.** Até então: título,
+- **A análise abre com o veredito, desde 17/10/2026.** (Desde 15/12/2026 o
+  card não tem nota: veredito, selo de transparência, as duas listas e a
+  foto. Onde o texto abaixo diz "nota", é histórico.) Até então: título,
   subtítulo, foto em largura inteira, selo, e só depois a nota com "compre
   se" e "não compre se" — a resposta ficava abaixo da dobra, enquanto
   TudoCelular e TechTudo abrem com a nota (`docs/concorrentes-2026-10-17.md`).
@@ -2233,7 +2282,8 @@ TAH2209. Total do site depois disso: 130 de 136 com marca, 416 linhas.
   prazo está em `garantiaMeses` das fichas cobertas, com a tabela como fonte.
   **Sistema mesh (Deco, Halo) fica sem número**: nenhuma das duas tabelas
   nomeia mesh, e enquadrar o Deco como "roteador Wi-Fi" seria leitura nossa.
-  Na nota editorial, prazo só nos termos vale o mesmo que doze meses na página
+  (Revogado em 15/12/2026 junto com a nota; o critério de garantia continua
+  em texto.) Na nota editorial, prazo só nos termos vale o mesmo que doze meses na página
   (5,0): mais prazo, mas fora de onde o comprador lê. Ficha sem prazo nenhum
   fica entre 2,0 e 3,0 — o Soundcore P30i tinha 4,5 e desceu para 2,5 no
   mesmo dia. Antes de escrever "nenhum fabricante declara garantia", procurar

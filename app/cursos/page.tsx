@@ -53,7 +53,7 @@ export default function ListaDeCursos() {
       </p>
       <p className="mt-3 max-w-[62ch] text-[0.85rem] text-tinta-suave">
         Contém links de afiliado da Hotmart: o site recebe comissão e você paga
-        o mesmo preço. Curso não recebe nota.{" "}
+        o mesmo preço.{" "}
         <Link href="/metodologia" className="underline underline-offset-4">
           Como avaliamos
         </Link>

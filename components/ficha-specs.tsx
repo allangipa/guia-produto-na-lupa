@@ -98,8 +98,8 @@ export function NotaTransparencia({
       </div>
       <p className="mt-3 max-w-[62ch] text-[0.95rem] text-tinta-suave">
         {t.preenchidos} de {t.total} campos comparáveis estão na documentação
-        oficial. Esta é a única nota do site que não passa por julgamento nosso:
-        ou o dado está publicado, ou não está.
+        oficial. É o único número que o site dá a um produto, e ele não passa
+        por julgamento nosso: ou o dado está publicado, ou não está.
       </p>
 
       {t.ausentes.length > 0 && (

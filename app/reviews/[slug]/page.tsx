@@ -16,7 +16,7 @@ import { ComparativosRelacionados } from "@/components/comparativos-relacionados
 import { tituloSeo, ogImagem, site } from "@/lib/site";
 import { componentesMdx, opcoesMdx } from "@/components/mdx";
 import { Divulgacao } from "@/components/divulgacao";
-import { VereditoRapido, EscalaCriterios } from "@/components/veredito";
+import { VereditoRapido, AvaliacaoPorCriterio } from "@/components/veredito";
 import { ProsContras, Lacunas } from "@/components/pros-contras";
 import { LojaCta } from "@/components/loja-cta";
 import { LevaAFicha } from "@/components/leva-a-ficha";
@@ -105,8 +105,8 @@ export default async function PaginaReview({ params }: Params) {
         <Divulgacao atualizadoEm={dataLegivel(r.atualizadoEm)} />
         {/* Menor no celular, de propósito: com o título em 3xl e o subtítulo em
             lg, o card do veredito começava a 757 px numa tela de 812 (medido
-            em 17/10/2026) — a nota ficava abaixo da dobra justamente onde a
-            maioria lê. No desktop os tamanhos não mudam. */}
+            em 17/10/2026) — o veredito ficava abaixo da dobra justamente onde
+            a maioria lê. No desktop os tamanhos não mudam. */}
         <h1 className="mt-3 font-titulo text-[1.65rem] leading-[1.15] tracking-tight sm:text-4xl sm:leading-[1.12]">
           {r.titulo}
         </h1>
@@ -119,13 +119,13 @@ export default async function PaginaReview({ params }: Params) {
           {r.subtitulo}
         </p>
 
-      {/* O veredito na primeira tela, desde 17/10/2026: nota, selo, "compre
-          se", "não compre se" e a foto ao lado, num card só. Até então a foto
-          ocupava a largura inteira e a nota ficava abaixo da dobra. A foto vem
+      {/* O veredito na primeira tela, desde 17/10/2026: veredito, selo,
+          "compre se", "não compre se" e a foto ao lado, num card só. Até então
+          a foto ocupava a largura inteira e o veredito ficava abaixo da dobra.
+          Sem nota de 0 a 10 desde 15/12/2026. A foto vem
           da base quando o frontmatter não traz — o mesmo casamento que alimenta
           o cartão de compartilhamento. */}
       <VereditoRapido
-        nota={r.nota}
         veredito={r.veredito}
         para={r.para}
         naoPara={r.naoPara}
@@ -149,7 +149,7 @@ export default async function PaginaReview({ params }: Params) {
             .filter((l) => /^##\s+\S/.test(l))
             .map((l) => l.replace(/^##\s+/, "").trim())
             .map((t) => ({ id: ancoraDe(t), titulo: limparMarkdown(t) })),
-          { id: "nota-por-criterio", titulo: "Nota por critério" },
+          { id: "criterio-por-criterio", titulo: "Critério por critério" },
           { id: "contras-e-pros", titulo: "O que pesa contra e a favor" },
           ...(r.lacunas?.length ? [{ id: "lacunas", titulo: "O que o fabricante não informa" }] : []),
           ...(perguntasDaAnalise(r).length ? [{ id: "perguntas", titulo: `Perguntas sobre ${r.produto.nome}` }] : []),
@@ -159,9 +159,9 @@ export default async function PaginaReview({ params }: Params) {
 
       <div className="prosa">{content}</div>
 
-      <section id="nota-por-criterio" className="my-12 scroll-mt-24">
-        <h2 className="font-titulo text-xl">Nota por critério</h2>
-        <EscalaCriterios criterios={r.criterios} />
+      <section id="criterio-por-criterio" className="my-12 scroll-mt-24">
+        <h2 className="font-titulo text-xl">Critério por critério</h2>
+        <AvaliacaoPorCriterio criterios={r.criterios} />
       </section>
 
       <ProsContras pros={r.pros} contras={r.contras} />

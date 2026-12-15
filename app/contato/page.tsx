@@ -74,7 +74,7 @@ export default function Contato() {
           <li>
             <strong>Pautas e parcerias.</strong> Sugestão de produto ou
             categoria para comparar é bem-vinda. Nenhuma marca paga por
-            análise, nota ou posição em comparativo, e isso não está à venda.
+            análise ou posição em comparativo, e isso não está à venda.
           </li>
           <li>
             <strong>Experiência com o produto.</strong> Se você tem um dos

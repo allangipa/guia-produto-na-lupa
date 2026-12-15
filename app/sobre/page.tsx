@@ -101,14 +101,14 @@ export default function Sobre() {
           Por comissão de afiliado da Amazon, do Mercado Livre e, nos cursos, da
           Hotmart. Se você compra
           por um link daqui, o site recebe uma porcentagem e você paga
-          exatamente o mesmo preço. Nenhuma marca paga por análise, por nota ou
-          por posição em comparativo, e quando um produto não vale a compra a
+          exatamente o mesmo preço. Nenhuma marca paga por análise ou por
+          posição em comparativo, e quando um produto não vale a compra a
           análise diz isso — inclusive quando é o que mais renderia comissão.
         </p>
         <p>
           Desde outubro de 2026 o site também exibe anúncios do Google AdSense.
           Quem escolhe os anúncios é o Google, não nós, e nenhum anunciante
-          compra espaço no texto, na nota ou na ordem de um comparativo. Como os
+          compra espaço no texto ou na ordem de um comparativo. Como os
           cookies de anúncio funcionam, e como recusá-los, está em{" "}
           <Link href="/privacidade">Privacidade</Link>.
         </p>

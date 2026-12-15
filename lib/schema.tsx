@@ -13,71 +13,52 @@ const EDITORA = {
 };
 
 /**
- * Gera Product + Review com a NOTA EDITORIAL (reviewRating).
+ * Análise: `Article`, desde 15/12/2026. Até ali era `Product` + `Review` com
+ * `reviewRating` (a nota editorial de 0 a 10), que o Google podia mostrar como
+ * estrelas no resultado.
  *
- * Não geramos aggregateRating de propósito: agregado exige avaliações reais
- * de terceiros coletadas no site. Inventar ratingCount para forçar as estrelinhas
- * no Google é o caminho mais curto para uma ação manual. Quando houver um sistema
- * real de notas de leitores, aggregateRating entra aqui — e só então.
+ * A nota saiu do site (decisão do Allan, mesmo motivo do Vortyn: um número
+ * passa a impressão de um teste físico que não fazemos), e sem ela o par
+ * Product + Review não fecha. Para o Google, `reviewRating` é obrigatório no
+ * Review do trecho de avaliação, e o Product só é válido com `offers`,
+ * `review` ou `aggregateRating`. Review sem nota vira erro no Search Console,
+ * e Product sem review e sem preço é o mesmo erro que tirou o Product da ficha
+ * em 01/10/2026. Prós e contras (`positiveNotes`/`negativeNotes`) só valem
+ * dentro desse Review, e por isso saem junto; continuam visíveis na página.
+ *
+ * O que a página é, sem forçar: um artigo editorial sobre um produto, como o
+ * comparativo. `about` vai como `Thing`, e não `Product`, pela mesma razão
+ * das páginas de categoria e de comparativo: todo Product declarado é
+ * validado e cobrado de preço ou nota. Nada de `aggregateRating`.
  */
 export function schemaReview(r: Review) {
   return {
     "@context": "https://schema.org",
-    "@type": "Product",
-    name: r.produto.nome,
-    brand: { "@type": "Brand", name: r.produto.marca },
-    description: r.produto.linhaResumo,
-    // O Google não exibe rich result de produto sem imagem. Sai do ar junto
-    // com a foto quando a análise ainda não tem uma licenciada.
+    "@type": "Article",
+    headline: r.titulo,
+    description: r.descricao ?? r.subtitulo,
+    datePublished: r.publicadoEm,
+    dateModified: r.atualizadoEm,
+    mainEntityOfPage: `${site.url}/reviews/${r.slug}/`,
     ...(r.produto.imagem
       ? { image: `${site.url}${r.produto.imagem.src}` }
       : {}),
-    // Sem `offers`, desde 01/10/2026. O AggregateOffer saía sem preço, e o
-    // Search Console marca isso como erro crítico ("lowPrice não foi
-    // encontrado"): oferta sem preço não é oferta para o Google. A `review`
-    // basta para o Product ser válido, e é ela que dá o trecho com a nota.
-    review: {
-      "@type": "Review",
-      name: r.titulo,
-      datePublished: r.publicadoEm,
-      dateModified: r.atualizadoEm,
-      // Autoria é da publicação, não de uma pessoa: ninguém aqui teve o produto
-      // na mão, e assinar com nome próprio sugeriria experiência que não houve.
-      author: { "@type": "Organization", name: site.editor.nome, url: site.url },
-      publisher: EDITORA,
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: r.nota,
-        bestRating: 10,
-        worstRating: 0,
-      },
-      // As páginas oficiais que sustentam a análise, declaradas ao buscador.
-      ...(r.fontes?.length
-        ? {
-            citation: r.fontes.map((f) => ({
-              "@type": "WebPage",
-              name: f.titulo,
-              url: f.url,
-            })),
-          }
-        : {}),
-      positiveNotes: {
-        "@type": "ItemList",
-        itemListElement: r.pros.map((p, i) => ({
-          "@type": "ListItem",
-          position: i + 1,
-          name: p,
-        })),
-      },
-      negativeNotes: {
-        "@type": "ItemList",
-        itemListElement: r.contras.map((c, i) => ({
-          "@type": "ListItem",
-          position: i + 1,
-          name: c,
-        })),
-      },
-    },
+    // Autoria é da publicação, não de uma pessoa: ninguém aqui teve o produto
+    // na mão, e assinar com nome próprio sugeriria experiência que não houve.
+    author: { "@type": "Organization", name: site.editor.nome, url: site.url },
+    publisher: EDITORA,
+    about: { "@type": "Thing", name: r.produto.nome },
+    inLanguage: "pt-BR",
+    // As páginas oficiais que sustentam a análise, declaradas ao buscador.
+    ...(r.fontes?.length
+      ? {
+          citation: r.fontes.map((f) => ({
+            "@type": "WebPage",
+            name: f.titulo,
+            url: f.url,
+          })),
+        }
+      : {}),
   };
 }
 
@@ -88,7 +69,7 @@ export function schemaReview(r: Review) {
  * dois — declarar Product aqui faria o buscador escolher um dos dois como
  * assunto, e nenhum dos dois é.
  *
- * Vale a mesma regra do `schemaReview`: nada de `aggregateRating`. Agregado
+ * Vale a mesma regra da análise (`schemaReview`): nada de `aggregateRating`. Agregado
  * exige avaliação real de terceiro coletada no site, e forçar estrelinha é o
  * caminho curto para uma ação manual.
  */
@@ -199,7 +180,7 @@ export function schemaCategoria(
  * só aceita Product com preço, com review ou com aggregateRating, e a ficha não
  * pode ter nenhum dos três:
  *   - preço só sai da Product Advertising API, com horário, e ela está fechada;
- *   - a ficha não tem nota editorial (quem tem é a análise, em `schemaReview`);
+ *   - a ficha não tem nota editorial (e, desde 15/12/2026, nenhuma página tem);
  *   - agregado exige avaliação real de leitor, que o site não tem.
  * Antes disso (26/09) a saída foi oferta sem preço, que trocou um erro por
  * outro. Não há como declarar Product honesto aqui; declarar a página é.

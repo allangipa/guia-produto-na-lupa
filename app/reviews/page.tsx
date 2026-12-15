@@ -6,14 +6,15 @@ import {
   todosOsReviews,
   dataLegivel,
   fotoDaBase,
-  notaLegivel,
+  produtoDaBase,
 } from "@/lib/conteudo";
 import { Foto } from "@/components/foto";
+import { SeloTransparencia } from "@/components/selo-transparencia";
 
 export const metadata: Metadata = {
   title: "Análises",
   description:
-    "Análises de tecnologia e acessórios feitas pela documentação oficial do fabricante, com nota de 0 a 10 por critério e o que a ficha não responde.",
+    "Análises de tecnologia e acessórios feitas pela documentação oficial do fabricante, critério por critério, com o que a ficha não responde.",
   // A capa e a foto do produto da analise mais recente, a mesma do cartao.
   openGraph: {
     type: "website",
@@ -34,15 +35,10 @@ export const metadata: Metadata = {
  * Duas coisas mudaram em 26/09/2026. A primeira é a foto, que não existia aqui
  * nem nas próprias análises, embora a ficha do mesmo produto tivesse uma.
  *
- * A segunda é a nota. Ela vinha como texto mono miúdo ao lado da data — o
- * número mais trabalhoso do site, derivado de cinco critérios ponderados, com
- * o peso visual de um rodapé. Agora é o primeiro elemento do cartão.
- *
- * A nota não leva cor. A primeira versão pintava de `atencao` tudo entre 5 e 7,
- * e como quase toda nota do site cai nessa faixa a página virou uma parede de
- * âmbar — além de usar errado o token: `atencao` é de contra e de divergência
- * entre fontes, e uma nota é medição, não alerta. Tamanho e peso bastam para
- * ela ser o primeiro elemento que o olho pega.
+ * A segunda era a nota de 0 a 10, que virou o primeiro elemento do cartão.
+ * Saiu em 15/12/2026 (decisão do Allan): o leitor a lia como nota do aparelho,
+ * e ela media a documentação. No lugar fica o selo de transparência, que diz
+ * o que mede ("da ficha publicada"), quando o produto está na base.
  */
 
 export default function ListaReviews() {
@@ -57,8 +53,9 @@ export default function ListaReviews() {
       />
       <h1 className="font-titulo text-3xl tracking-tight">Análises</h1>
       <p className="mt-2 max-w-[62ch] text-tinta-suave">
-        Nota de 0 a 10 por critério ponderado, a partir do que a documentação
-        oficial permite julgar.{" "}
+        Cada produto passa pelos mesmos cinco critérios, avaliados pelo que a
+        documentação oficial permite julgar. Sem nota: o site não testa
+        produtos.{" "}
         <Link
           href="/metodologia"
           className="underline decoration-linha underline-offset-4 hover:decoration-acao"
@@ -72,6 +69,7 @@ export default function ListaReviews() {
         {reviews.map((r) => {
           const foto =
             r.produto.imagem ?? fotoDaBase([r.produto.lojas], [r.produto.nome]);
+          const ficha = produtoDaBase([r.produto.lojas], [r.produto.nome]);
           return (
             <li key={r.slug} className="cartao group relative flex flex-col">
               {foto && (
@@ -86,11 +84,8 @@ export default function ListaReviews() {
               )}
 
               <div className="flex flex-1 flex-col p-4">
-                <div className="flex items-baseline gap-2">
-                  <span className="dados text-2xl font-semibold leading-none">
-                    {notaLegivel(r.nota)}
-                  </span>
-                  <span className="text-[0.72rem] text-tinta-suave">de 10</span>
+                <div className="flex items-center gap-2">
+                  {ficha && <SeloTransparencia produto={ficha} />}
                   <span className="ml-auto font-dado text-[0.72rem] text-tinta-suave">
                     {dataLegivel(r.atualizadoEm)}
                   </span>

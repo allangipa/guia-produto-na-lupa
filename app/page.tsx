@@ -5,7 +5,6 @@ import {
   todosOsComparativos,
   todosOsGuias,
   fotoDaBase,
-  notaLegivel,
   dataLegivel,
 } from "@/lib/conteudo";
 import { categorias, posicaoNaHome } from "@/lib/categorias";
@@ -186,7 +185,6 @@ export default function Home() {
       titulo: g.titulo,
       sub: g.subtitulo,
       data: g.atualizadoEm,
-      nota: undefined as number | undefined,
       // Todas as escolhas viram candidatas: a foto e escolhida depois, ja
       // sabendo o que os outros cartoes da faixa estao mostrando.
       fotos: g.escolhas
@@ -199,7 +197,6 @@ export default function Home() {
       titulo: c.titulo,
       sub: c.subtitulo,
       data: c.atualizadoEm,
-      nota: undefined as number | undefined,
       fotos: c.concorrentes
         .map((p) => p.imagem ?? fotoDaBase([p.lojas], [p.nome]))
         .filter(Boolean)
@@ -211,7 +208,6 @@ export default function Home() {
       titulo: r.titulo,
       sub: r.subtitulo,
       data: r.atualizadoEm,
-      nota: r.nota as number | undefined,
       fotos: [r.produto.imagem ?? fotoDaBase([r.produto.lojas], [r.produto.nome])].filter(Boolean),
     })),
   ];
@@ -443,12 +439,6 @@ export default function Home() {
                 <div className="flex flex-1 flex-col p-5">
                   <div className="flex items-center gap-2">
                     <span className="pastilha pastilha-neutra">{e.tipo}</span>
-                    {e.nota !== undefined && (
-                      <span className="dados text-[0.95rem] font-semibold">
-                        {notaLegivel(e.nota)}
-                        <span className="ml-1 text-[0.7rem] font-normal text-tinta-suave">de 10</span>
-                      </span>
-                    )}
                   </div>
                   <span className="mt-3 line-clamp-2 titulo-ui text-[1.05rem] leading-snug">
                     <Link href={e.href} className="after:absolute after:inset-0 group-hover:text-acao-forte">

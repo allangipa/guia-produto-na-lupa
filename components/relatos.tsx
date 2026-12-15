@@ -31,7 +31,7 @@ export function Relatos({ itens }: { itens: Relato[] }) {
         Lemos as avaliações públicas {lojas.length ? `d${lojas.length > 1 ? "as lojas" : "a loja"} ${lojas.join(" e ")}` : "das lojas"}{" "}
         e reunimos abaixo só o que aparece de forma repetida, escrito com nossas
         palavras. Não reproduzimos avaliações nem notas de terceiros, e elas não
-        entram em nenhuma nota deste site.
+        entram em nenhum número deste site.
       </p>
 
       {[

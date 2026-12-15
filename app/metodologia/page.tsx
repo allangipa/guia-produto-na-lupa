@@ -5,7 +5,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Como avaliamos",
   description:
-    "Os critérios de nota, o que dá para avaliar pela ficha do fabricante, o que não dá, e como o site ganha dinheiro.",
+    "Os critérios de avaliação, o que dá para avaliar pela ficha do fabricante, o que não dá, e como o site ganha dinheiro.",
   alternates: { canonical: "/metodologia" },
 };
 
@@ -44,43 +44,63 @@ export default function Metodologia() {
 
         <h2>Os critérios que dá para avaliar assim</h2>
         <p>
-          A nota final não é média simples: cada critério tem seu peso, o peso
-          está escrito abaixo e repetido em cada análise, ao lado do critério.
-          Os critérios são estes porque são os que a documentação oficial
-          permite comparar com honestidade. A transparência pesa mais aqui do
-          que pesaria numa publicação que testa produto — é de propósito, e é o
-          eixo deste site: marca que publica dado desfavorável ganha por isso.
-          A nota não é digitada por ninguém: ela é calculada a partir dos cinco
-          critérios, e o build recusa análise cujos pesos não batam com os desta
-          página.
+          Toda análise passa pelos mesmos cinco critérios, porque são os que a
+          documentação oficial permite comparar com honestidade. Em cada um, a
+          análise escreve o que a ficha declara, o que ela deixa de fora e como
+          isso se compara com as outras fichas da categoria. A transparência é o
+          eixo deste site: marca que publica dado desfavorável conta a favor
+          dela, e não contra.
         </p>
         <ul>
           <li>
-            <strong>O que a especificação entrega</strong> <span className="dados text-tinta-suave">30%</span> — o que está prometido
+            <strong>O que a especificação entrega</strong> — o que está prometido
             para a tarefa principal, comparado ao que a concorrência promete pelo
             mesmo dinheiro.
           </li>
           <li>
-            <strong>Materiais e construção declarados</strong> <span className="dados text-tinta-suave">10%</span> — o que o
+            <strong>Materiais e construção declarados</strong> — o que o
             fabricante afirma sobre material, vedação, resistência e o que ele
             evita afirmar.
           </li>
           <li>
-            <strong>Compatibilidade e limites</strong> <span className="dados text-tinta-suave">20%</span> — o que precisa existir
+            <strong>Compatibilidade e limites</strong> — o que precisa existir
             para o produto funcionar como anunciado, e o que deixa de funcionar
             fora dessas condições.
           </li>
           <li>
-            <strong>Garantia e suporte no Brasil</strong> <span className="dados text-tinta-suave">15%</span> — prazo, cobertura,
+            <strong>Garantia e suporte no Brasil</strong> — prazo, cobertura,
             rede autorizada e disponibilidade de peças, conforme o que a marca
             assume por escrito.
           </li>
           <li>
-            <strong>Transparência da documentação</strong> <span className="dados text-tinta-suave">25%</span> — quanto o fabricante
-            informa e quanto ele omite. Marca que publica dado desfavorável pontua
-            mais alto que marca que só publica o que convém.
+            <strong>Transparência da documentação</strong> — quanto o fabricante
+            informa e quanto ele omite. Marca que publica dado desfavorável sai
+            na frente de marca que só publica o que convém.
           </li>
         </ul>
+
+        <h2>Por que não damos nota</h2>
+        <p>
+          Nenhuma análise traz nota de 0 a 10, nem no produto nem em cada
+          critério. Um número desses passa a impressão de um teste que não
+          fazemos: quem lê “5,8 de 10” entende uma nota do aparelho, e o que
+          estaria sendo medido é a documentação. Por isso a avaliação fica em
+          texto, critério por critério, com o “compre se” e o “não compre se”
+          no topo.
+        </p>
+        <p>
+          O único número que o site dá a um produto é a porcentagem da ficha
+          publicada: dos campos que se comparam na categoria, quantos o
+          fabricante preenche na documentação oficial. Ele mede o que a marca
+          publica, não o aparelho, e não passa por julgamento nosso. O ranking
+          por marca está em{" "}
+          <Link href="/transparencia">Transparência</Link>.
+        </p>
+        <p>
+          Até 15 de dezembro de 2026 as análises traziam uma nota de 0 a 10,
+          calculada a partir destes cinco critérios. Ela saiu de todas as
+          páginas nessa data, pelo motivo acima.
+        </p>
 
         <h2>O que não fazemos</h2>
         <p>
@@ -105,7 +125,7 @@ export default function Metodologia() {
         <p>
           Por comissão de afiliado da Amazon e do Mercado Livre. Se você compra
           por um link daqui, o site recebe uma porcentagem e você paga o mesmo
-          preço. Nenhuma marca paga por análise, por nota ou por posição em
+          preço. Nenhuma marca paga por análise ou por posição em
           comparativo — e, quando um produto não vale a compra, a análise diz
           isso, mesmo sendo o que mais renderia comissão.
         </p>
@@ -118,11 +138,11 @@ export default function Metodologia() {
           como fazemos com a ficha de um aparelho. Só entra produtor
           identificável pelo nome e com histórico que dá para conferir fora da
           página de venda, com o conteúdo publicado e o prazo de garantia
-          escrito. Curso não recebe nota.
+          escrito.
         </p>
         <p>
           O site também exibe anúncios do Google AdSense, escolhidos pelo
-          Google. Anunciante não compra nota, posição nem texto; os detalhes
+          Google. Anunciante não compra análise, posição nem texto; os detalhes
           sobre os cookies de anúncio estão em{" "}
           <Link href="/privacidade">Privacidade</Link>.
         </p>

@@ -70,7 +70,7 @@ export default async function PaginaCurso({ params }: Params) {
           >
             Dados da página de venda
           </Link>{" "}
-          · Contém link de afiliado · Curso não recebe nota
+          · Contém link de afiliado
         </p>
       </header>
 

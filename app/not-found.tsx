@@ -16,7 +16,7 @@ export default function NaoEncontrada() {
     { href: "/categorias", nome: "Categorias", texto: "Todas as fichas, por departamento." },
     { href: "/guias", nome: "Guias de compra", texto: "As escolhas de cada categoria, por perfil." },
     { href: "/comparativos", nome: "Comparativos", texto: "Dois produtos lado a lado, campo a campo." },
-    { href: "/reviews", nome: "Análises", texto: "Um produto por vez, com nota por critério." },
+    { href: "/reviews", nome: "Análises", texto: "Um produto por vez, critério por critério." },
   ];
   return (
     <div className="mx-auto max-w-[var(--largura-prosa)] px-5 py-12">
