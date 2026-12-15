@@ -209,3 +209,12 @@ número das linhas não estiver no MDX da análise.
 Primeiro: `oster-ocaf300-cafe` (cena "c", escolhida entre três), publicado em
 06/12 na pasta "Café em casa: cafeteiras" e posto no lugar do vídeo, que foi
 pausado.
+
+## Página /links (desde 14/12/2026)
+
+Os itens de decoração e mesa posta dos pins estão também em
+guiaprodutonalupa.com.br/links, lidos de `scripts/pins-decoracao-dados.mjs`
+(os dados saíram de dentro de `pins-decoracao.mjs` para os dois usarem o
+mesmo link). Serve à bio do Instagram. **No Pinterest ela não entra**: com o
+domínio bloqueado, o endereço é recusado como qualquer outro do site; os pins
+seguem com link direto da loja.

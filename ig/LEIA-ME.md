@@ -8,3 +8,12 @@ em `01.jpg`…`NN.jpg`, Reel em `reel.mp4` + `capa.jpg`, e `legenda.txt` nos doi
 Instagram" roda todo dia às 12h e às 19h de Brasília, publica pelo Composio (conta
 `instagram_acne-capote`) o item de hoje com `estado: pronto` cuja hora já chegou, marca
 `publicado` com o permalink e faz push. Para cancelar um post: `estado: cancelado`.
+
+## destinos.json: o "link da bio"
+
+A bio do Instagram aponta para https://guiaprodutonalupa.com.br/links/. Essa página lista os
+posts `publicado` de `agenda.json` e leva cada um à página do site indicada em
+`destinos.json` (chave: a pasta do post; `href`: o caminho no site; `tipo`: análise,
+comparativo, guia, simulador, ficha ou lista). **Todo post novo ganha uma linha em
+`destinos.json`**: sem ela o post não aparece em /links, e destino que não existe para o
+build. A rotina que publica não precisa mexer nesse arquivo.

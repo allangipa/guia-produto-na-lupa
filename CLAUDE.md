@@ -2286,3 +2286,28 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+## Página /links, 14/12/2026
+
+`/links` é o "link da bio" do Instagram e a lista dos itens dos pins de
+decoração. Pedido do Allan em 14/12/2026, depois de o Pinterest bloquear o
+domínio: "criar a parte link do site para conter os produtos que estão sendo
+oferecidos no Pinterest e Instagram".
+
+- **Nada é escrito à mão na página.** Os vídeos vêm de `ig/agenda.json` (só
+  `publicado`) com o destino em `ig/destinos.json`; os itens vêm de
+  `scripts/pins-decoracao-dados.mjs`, o mesmo arquivo dos pins. Link de
+  afiliado não se redigita.
+- **Reel novo precisa de uma linha em `ig/destinos.json`** (pasta → página do
+  site). Sem a linha ele não aparece; com destino que não existe, o build para.
+- **Miniaturas:** `npm run links` gera `public/links/`. Sem miniatura o item
+  sai só com texto.
+- **Sazonal sai sozinho:** `VALE_ATE` em `app/links/page.tsx` tira os itens de
+  Natal depois de 25/12 e os de Réveillon depois de 31/12, no build seguinte.
+- **Exceção à regra dos três blocos de compra:** aqui há um link por item,
+  porque a página é a lista. Em troca: cartão de texto, sem botão cheio, e a
+  divulgação de afiliado e o aviso de imagem de IA antes da lista.
+- **`noindex` e fora do sitemap.**
+- **Não serve ao Pinterest enquanto o domínio estiver bloqueado**: qualquer
+  endereço do site é recusado lá, este também. Não criar espelho da página em
+  outro domínio para contornar o bloqueio.
