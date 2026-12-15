@@ -363,6 +363,8 @@
     "modelo": "FW010142",
     "categoria": "aspiradores",
     "resumo": "A mesma página publica “Vácuo (Pa): 2400” e “Vácuo (mbar): 2400”. As duas leituras são cem vezes diferentes.",
+    "tituloBusca": "WAP Robot W1000: ficha técnica, 2.400 Pa e 160 min",
+    "descricaoBusca": "Robô aspirador WAP Robot W1000: sucção de 2.400 Pa, 160 min de autonomia, filtro HEPA e 65 dB. Ficha oficial com fonte e a unidade que a WAP troca.",
     "atualizadoEm": "2026-09-18",
     "specs": {
       "tipo": "Robô",

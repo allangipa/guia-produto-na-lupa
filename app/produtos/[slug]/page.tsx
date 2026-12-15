@@ -72,10 +72,11 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     // "Nome: ficha tecnica, <termos da categoria>", ate 60 caracteres; ver
     // lib/titulo-produto.ts. Nome comprido demais fica so o nome, que e o que
     // a pessoa digitou na busca.
-    title: tituloSeo(tituloProduto(p.nome, p.categoria)),
+    // `tituloBusca`/`descricaoBusca` escritos à mão vencem a regra (15/12/2026).
+    title: tituloSeo(p.tituloBusca ?? tituloProduto(p.nome, p.categoria)),
     // Números da ficha na frente, depois a entrega (lib/descricao-produto.ts,
     // 18/10/2026). O resumo crítico continua no topo da página e no og.
-    description: descricaoProduto(p),
+    description: p.descricaoBusca ?? descricaoProduto(p),
     alternates: { canonical: `/produtos/${p.slug}` },
     openGraph: {
       title: tituloProduto(p.nome, p.categoria),

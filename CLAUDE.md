@@ -150,6 +150,11 @@ Console: quase toda busca que traz o site é "modelo + ficha técnica"):
   entrega. Sem ela, a description é o `subtitulo`.
 - Fichas de produto não têm frontmatter: o `<title>` sai de
   `lib/titulo-produto.ts` ("Nome: ficha técnica, <termos da categoria>").
+- **Exceção escrita à mão, desde 15/12/2026:** `tituloBusca` e `descricaoBusca`
+  no objeto do produto em `dados/<categoria>.json` vencem as duas regras
+  automáticas (60 e 160 caracteres, o build confere em `lib/produtos.ts`). Só
+  para ficha com muita impressão e pouco clique; o texto não acompanha mudança
+  de número na base. Hoje em 8 fichas (rodada de CTR de 15/12, Search Console).
 - **A description da ficha sai da base, desde 18/10/2026**
   (`lib/descricao-produto.ts`): nome, até três números publicados (numéricos
   antes de texto, destaques da categoria primeiro) e a entrega — "Ficha

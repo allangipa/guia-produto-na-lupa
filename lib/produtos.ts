@@ -3,6 +3,7 @@ import path from "node:path";
 import type { Produto } from "./specs";
 import { asinDe, dadosAmazon } from "./amazon";
 import { verificarVariantes } from "./variantes-conferir";
+import { LIMITE_DESCRICAO, LIMITE_TITULO } from "./site";
 
 /**
  * Leitura da base de produtos. Só de servidor: usa `node:fs`, então nada que
@@ -37,6 +38,27 @@ function verificarResumos(produtos: Produto[]) {
       `Marcacao de markdown no \`resumo\` de: ${comMarcacao.join(", ")}. ` +
         `O resumo e impresso como texto puro e vai inteiro para a meta description — ` +
         `os asteriscos apareceriam na pagina e no resultado de busca. Escreva sem marcacao.`,
+    );
+  }
+}
+
+/**
+ * `tituloBusca` e `descricaoBusca` escritos à mão (15/12/2026) seguem os mesmos
+ * limites do frontmatter: 60 no título e 160 na descrição. Passou, o build
+ * quebra, como em `verificarTitulos()` de lib/conteudo.ts.
+ */
+function verificarBusca(produtos: Produto[]) {
+  const erros = produtos.flatMap((p) => [
+    ...(p.tituloBusca && p.tituloBusca.length > LIMITE_TITULO
+      ? [`tituloBusca de "${p.slug}" (${p.tituloBusca.length})`]
+      : []),
+    ...(p.descricaoBusca && p.descricaoBusca.length > LIMITE_DESCRICAO
+      ? [`descricaoBusca de "${p.slug}" (${p.descricaoBusca.length})`]
+      : []),
+  ]);
+  if (erros.length) {
+    throw new Error(
+      `Acima do limite (${LIMITE_TITULO} no título, ${LIMITE_DESCRICAO} na descrição): ${erros.join("; ")}.`,
     );
   }
 }
@@ -100,6 +122,7 @@ function lerTodos(): Produto[] {
     .filter((f) => f.endsWith(".json"))
     .flatMap((f) => produtosDaCategoria(f.replace(/\.json$/, "")));
   verificarResumos(todos);
+  verificarBusca(todos);
   verificarVariantes(
     todos.map((p) => p.imagem?.src).filter((s): s is string => Boolean(s)),
   );

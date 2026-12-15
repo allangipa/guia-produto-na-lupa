@@ -104,6 +104,15 @@ export type Produto = {
   modelo: string;
   categoria: string;
   resumo: string;
+  /**
+   * <title> e meta description escritos à mão, desde 15/12/2026. Opcionais:
+   * sem eles valem as regras de `lib/titulo-produto.ts` e
+   * `lib/descricao-produto.ts`. Só para fichas com muita impressão e pouco
+   * clique no Search Console; o texto não se atualiza sozinho quando o número
+   * da base muda. Limites de 60 e 160 caracteres, conferidos no build.
+   */
+  tituloBusca?: string;
+  descricaoBusca?: string;
   specs: Record<string, ValorSpec>;
   lojas: Loja;
   imagem?: Imagem;

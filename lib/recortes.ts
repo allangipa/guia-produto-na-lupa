@@ -267,9 +267,9 @@ export const recortes: Recorte[] = [
     titulo: "Air fryers que funcionam em 220 V",
     subtitulo:
       "A primeira coisa que a busca pergunta sobre air fryer é a tomada. E a resposta está escrita de quatro jeitos diferentes: “220 V”, “127 V ou 220 V”, “110 V” e “127 V”.",
-    tituloBusca: "Air fryer 220 V: quais ligam e o que é “127 V ou 220 V”",
+    tituloBusca: "Air fryer 220V: quais modelos ligam e o falso bivolt",
     descricaoBusca:
-      "Air fryer 220 V: as que só existem nessa tensão e as vendidas em duas versões. “127 V ou 220 V” não é bivolt: a tensão se escolhe na hora da compra.",
+      "Air fryer 220V: as fichas que declaram 220 V, só nessa tensão ou em duas versões. “127 V ou 220 V” não é bivolt: a tensão se escolhe na hora da compra.",
     buscaQueOrigina: "air fryer 220v",
     posicaoNaSugestao: "1ª sugestão para “air fryer”",
     criterio:

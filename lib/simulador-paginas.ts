@@ -104,10 +104,10 @@ export const PAGINAS: Record<Foco, PaginaFerramenta> = {
     categoria: { slug: "purificadores", nome: "Purificadores de água" },
   },
   cooktop: {
-    seo: "Disjuntor do cooktop de indução: corrente e instalação",
+    seo: "Disjuntor para cooktop de indução: calcule a corrente em A",
     h1: "Cooktop de indução: a corrente e o disjuntor",
     descricao:
-      "Veja a corrente que o cooktop de indução puxa na sua tensão e o disjuntor que o fabricante declara — a conta que a maioria das fichas não faz.",
+      "Um cooktop de 7.400 W puxa 34 A em 220 V, acima dos 20 A da maior tomada. Calcule a corrente do seu modelo e veja o disjuntor que o fabricante declara.",
     intro: [
       "Corrente é potência dividida por tensão: um cooktop de 7.400 W puxa 34 ampères a 220 V. Acima de 20 A não há tomada no padrão brasileiro, e a ligação é direta, num circuito só dele.",
       "O simulador dá a corrente e o disjuntor que o fabricante declara, quando declara. O dimensionamento do disjuntor e do fio é trabalho do eletricista, pela NBR 5410 — e a página diz isso em vez de fingir que sabe.",
