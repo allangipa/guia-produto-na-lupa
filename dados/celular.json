@@ -367,10 +367,10 @@
     "slug": "samsung-galaxy-a17",
     "nome": "Samsung Galaxy A17",
     "marca": "Samsung",
-    "modelo": "SM-A175",
+    "modelo": "SM-A175F",
     "categoria": "celular",
-    "resumo": "O Android avulso mais vendido da Amazon Brasil em 14/09/2026, 2º da lista atrás de um combo com relógio: tela AMOLED de 6,7\", 5.000 mAh e carga de 25 W por menos de um terço de um iPhone. A Samsung publica mAh e garantia, os dois que a Apple omite, e não publica horas de vídeo, brilho nem taxa de atualização — os 90 Hz e os 4 GB de RAM saíram da listagem da Amazon.",
-    "atualizadoEm": "2026-09-14",
+    "resumo": "O Android avulso mais vendido da Amazon Brasil em 14/09/2026, 2º da lista atrás de um combo com relógio: tela AMOLED de 6,7\", 5.000 mAh e carga de 25 W. Esta ficha é a do modelo 4G (SM-A175F), com NFC, e a Samsung declara até 6 atualizações do Android e 6 anos de atualizações de segurança. A mesma página diz Exynos 1330 na tabela e Helio G99 no texto, e não publica horas de vídeo, brilho nem taxa de atualização: os 90 Hz saíram da listagem da Amazon.",
+    "atualizadoEm": "2026-12-15",
     "imagem": {
       "src": "/produtos/samsung-galaxy-a17.webp",
       "alt": "Samsung Galaxy A17 preto, frente e verso, com três câmeras traseiras em coluna",
@@ -383,9 +383,9 @@
       "resolucao": "2340 × 1080 (FHD+), Super AMOLED",
       "taxaHz": 90,
       "brilhoPicoNits": null,
-      "chip": "Samsung Exynos 1330 (octa-core até 2,4 GHz)",
+      "chip": null,
       "memoriaRamGb": 4,
-      "armazenamento": "128 GB ou 256 GB, mais microSD até 2 TB",
+      "armazenamento": "128 GB com 4 GB de RAM, ou 256 GB com 8 GB, mais microSD até 2 TB",
       "cameraPrincipalMp": 50,
       "teleobjetiva": "Não tem; ultra-angular de 5 MP e macro de 2 MP",
       "cameraFrontalMp": 13,
@@ -412,18 +412,26 @@
     "fontes": [
       {
         "id": "samsung-a17-oficial",
-        "titulo": "Galaxy A17 — página oficial na Samsung Shop Brasil",
+        "titulo": "Galaxy A17 (SM-A175F), 128 GB: página oficial na Samsung Shop Brasil",
         "url": "https://shop.samsung.com/br/galaxy-a17/p",
         "tipo": "fabricante",
-        "oQueSaiuDaqui": "Tela Super AMOLED de 6,7\" 1080 × 2340, Exynos 1330 até 2,4 GHz, 128 ou 256 GB, microSD até 2 TB, câmeras de 50 + 5 + 2 MP com estabilização óptica, frontal de 13 MP, 5.000 mAh, carga rápida de 25 W, sem carga sem fio, nano SIM dual, IP54, 164,4 × 77,9 × 7,5 mm, 192 g e 12 meses de garantia. A tabela não declara taxa de atualização, brilho nem versão do USB.",
-        "consultadaEm": "2026-09-14"
+        "oQueSaiuDaqui": "Modelo SM-A175F/DS, rede 4G, tela Super AMOLED de 6,7\" 1080 × 2340, octa-core até 2,4 GHz, 4 GB de RAM e 128 GB, microSD até 2 TB, câmeras de 50 + 5 + 2 MP com estabilização óptica, frontal de 13 MP, 5.000 mAh, carga rápida de 25 W, sem carga sem fio, nano SIM com dois chips, NFC, Bluetooth 5.3, IP54, Android 15 com One UI 7.0, 164,4 × 77,9 × 7,5 mm, 192 g, homologação Anatel 030872500953 e 12 meses de garantia. O texto da página declara até 6 atualizações do Android e até 6 anos de atualizações de segurança. O processador não fecha: a tabela diz Samsung Exynos 1330 e o texto da mesma página diz Helio G99 Octa-Core de 6 nm (ver a divergência). A tabela não declara taxa de atualização, brilho nem versão do USB. Releitura de 15/12/2026; na consulta de 14/09 a página não trazia a rede, a RAM, o NFC nem as atualizações, e o texto não citava o Helio G99.",
+        "consultadaEm": "2026-12-15"
+      },
+      {
+        "id": "samsung-a17-256-oficial",
+        "titulo": "Galaxy A17 (SM-A175F), 256 GB: página oficial na Samsung Shop Brasil",
+        "url": "https://shop.samsung.com/br/galaxy-a17-256gb/p",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Mesmo modelo SM-A175F, rede 4G, com 256 GB e 8 GB de RAM. A tabela também diz Exynos 1330.",
+        "consultadaEm": "2026-12-15"
       },
       {
         "id": "amazon-a17",
         "titulo": "Galaxy A17 — página do produto na Amazon Brasil",
         "url": "https://www.amazon.com.br/dp/B0FPYV6K68",
         "tipo": "varejo",
-        "oQueSaiuDaqui": "Taxa de atualização de 90 Hz, 4 GB de RAM e Android 15. A listagem chama o chip de \"MediaTek Helio G99\"; a Samsung declara Exynos 1330 — adotamos o fabricante.",
+        "oQueSaiuDaqui": "Taxa de atualização de 90 Hz e Android 15. A listagem chama o chip de \"MediaTek Helio G99\". Até 15/12/2026 os 4 GB de RAM também saíam daqui; desde a releitura daquela data, a RAM é a que a Samsung declara.",
         "consultadaEm": "2026-09-14"
       }
     ],
@@ -431,9 +439,9 @@
       {
         "campo": "chip",
         "fonteAdotada": "samsung-a17-oficial",
-        "valorDivergente": "MediaTek Helio G99",
-        "fonteDivergente": "amazon-a17",
-        "observacao": "A Samsung declara Exynos 1330; a Amazon lista Helio G99. Adotamos o fabricante — é o nome do processador que decide se o aparelho recebe as atualizações prometidas."
+        "valorDivergente": "Exynos 1330 na tabela, Helio G99 no texto",
+        "fonteDivergente": "samsung-a17-oficial",
+        "observacao": "Na releitura de 15/12/2026 a página da Samsung se contradiz: a tabela diz **Samsung Exynos 1330**, octa-core até 2,4 GHz, e o texto da mesma página diz **Helio G99 Octa-Core de 6 nm**, o mesmo nome que a listagem da Amazon usa. São processadores de fabricantes diferentes. Sem saber qual vale para o modelo 4G, o campo ficou em branco. Até 15/12 esta ficha adotava o Exynos 1330 da tabela, porque só a Amazon falava em Helio G99."
       }
     ]
   },

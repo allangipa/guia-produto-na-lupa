@@ -446,7 +446,7 @@
     "marca": "Midea",
     "categoria": "ar-condicionado",
     "resumo": "Publica o IDRS, o índice sazonal do INMETRO: 7,60 Wh por Wh. É a medida oficial de eficiência, e nenhuma outra marca desta lista publica.",
-    "atualizadoEm": "2026-09-26",
+    "atualizadoEm": "2026-12-15",
     "specs": {
       "tipo": "Split Hi Wall",
       "capacidadeBtus": 9000,
@@ -463,7 +463,7 @@
       "tensao": "220 V",
       "pesoEvaporadoraKg": 7.0,
       "dimensoesEvaporadoraMm": "286 × 723 × 199 mm (A × L × P)",
-      "garantiaMeses": 24,
+      "garantiaMeses": 12,
       "garantiaCompressorMeses": null
     },
     "naoSeAplica": [],
@@ -482,8 +482,8 @@
         "titulo": "Split 9000 BTUs Inverter AI Ecomaster Frio Midea — ficha oficial da Midea Brasil",
         "url": "https://www.midea.com.br/ar-condicionado-9000-btus-inverter-ai-ecomaster-frio-midea/p",
         "tipo": "fabricante",
-        "oQueSaiuDaqui": "Capacidade, ciclo, classificação energética, consumo de energia em kWh/ano, IDRS em Wh/Wh, fluido refrigerante, compressor, vazão de ar, tensão, produto conectado, peso e medidas da evaporadora e da condensadora em campos separados. A garantia aparece em dois campos: \"Garantia do Produto: 90 dias (Prazo Legal)\" e \"Garantia Estendida ou Adicional: três meses de prazo legal mais vinte e um meses de garantia estendida, totalizando 2 anos de garantia\" — a ficha adota os 24 meses, que é o prazo que a marca diz entregar. Não publica área do ambiente nem nível de ruído. A foto principal da página traz o nome de arquivo do modelo de 12.000 BTU (38EZVCA12M5), inclusive nas páginas dos modelos de 9.000 e 18.000 — a mesma imagem serve a capacidades diferentes.",
-        "consultadaEm": "2026-09-26"
+        "oQueSaiuDaqui": "Capacidade, ciclo, classificação energética, consumo de energia em kWh/ano, IDRS em Wh/Wh, fluido refrigerante, compressor, vazão de ar, tensão, produto conectado, peso e medidas da evaporadora e da condensadora em campos separados. A garantia aparece em dois campos: \"Garantia do Produto: 12 meses (1 ano)\" e \"Garantia Estendida ou Adicional: 12 meses de garantia podendo chegar a 36 meses com instalação realizada por técnico credenciado\". A ficha adota os 12 meses, que valem sem condição; os 36 dependem de quem instala. Não publica área do ambiente nem nível de ruído. A foto principal da página traz o nome de arquivo do modelo de 12.000 BTU (38EZVCA12M5), inclusive nas páginas dos modelos de 9.000 e 18.000 — a mesma imagem serve a capacidades diferentes. Releitura de 15/12/2026, que conferiu a garantia: na consulta de 26/09 o campo do produto dizia \"90 dias (Prazo Legal)\" e o da garantia estendida somava 2 anos, e a ficha trazia 24 meses. O consumo de 286,8 kWh/ano e o IDRS de 7,60 Wh/Wh continuam os mesmos.",
+        "consultadaEm": "2026-12-15"
       },
       {
         "id": "inmetro-pbe-ar",
@@ -506,7 +506,7 @@
       {
         "campo": "garantiaCompressorMeses",
         "valorDivergente": "Selo \"10 ANOS DE GARANTIA NO COMPRESSOR\" no produto",
-        "observacao": "A **foto oficial da Midea** mostra um selo colado na unidade interna e outro na externa com os dizeres \"10 anos de garantia no compressor\". A tabela técnica da mesma página declara \"Garantia do Produto: 90 dias (Prazo Legal)\" e, em campo separado, 21 meses de garantia estendida que totalizam 2 anos — e **não traz campo nenhum de garantia do compressor**. O campo ficou vazio nesta ficha: ler um prazo de garantia a partir de um adesivo numa fotografia seria trocar a fonte pela nossa interpretação, e é justamente o tipo de número que precisa estar escrito para valer. A Electrolux, na mesma lista, declara os dez anos de compressor em campo próprio.",
+        "observacao": "A **foto oficial da Midea** mostra um selo colado na unidade interna e outro na externa com os dizeres \"10 anos de garantia no compressor\". A tabela técnica da mesma página declara, desde a releitura de 15/12/2026, 12 meses de garantia do produto, que chegam a 36 com instalação por técnico credenciado, e **não traz campo nenhum de garantia do compressor**. O campo ficou vazio nesta ficha: ler um prazo de garantia a partir de um adesivo numa fotografia seria trocar a fonte pela nossa interpretação, e é justamente o tipo de número que precisa estar escrito para valer. A Electrolux, na mesma lista, declara os dez anos de compressor em campo próprio.",
         "fonteAdotada": "midea-ecomaster-9000-oficial",
         "fonteDivergente": "midea-ecomaster-9000-oficial"
       }
@@ -589,7 +589,7 @@
     "marca": "Midea",
     "categoria": "ar-condicionado",
     "resumo": "O campo de IDRS desta ficha traz 382,5, que é um valor de consumo anual e não um índice — e o campo de consumo ficou vazio. Os dois trocaram de lugar.",
-    "atualizadoEm": "2026-09-26",
+    "atualizadoEm": "2026-12-15",
     "specs": {
       "tipo": "Split Hi Wall",
       "capacidadeBtus": 12000,
@@ -606,7 +606,7 @@
       "tensao": "220 V",
       "pesoEvaporadoraKg": 7.5,
       "dimensoesEvaporadoraMm": "286 × 723 × 199 mm (A × L × P)",
-      "garantiaMeses": 24,
+      "garantiaMeses": 12,
       "garantiaCompressorMeses": null
     },
     "naoSeAplica": [],
@@ -624,8 +624,8 @@
         "titulo": "Split 12000 BTUs Inverter AI Ecomaster Frio Midea — ficha oficial da Midea Brasil",
         "url": "https://www.midea.com.br/ar-condicionado-split-12000-btus-inverter-ai-ecomaster-frio-midea/p",
         "tipo": "fabricante",
-        "oQueSaiuDaqui": "Capacidade, ciclo, classificação energética, consumo de energia em kWh/ano, IDRS em Wh/Wh, fluido refrigerante, compressor, vazão de ar, tensão, produto conectado, peso e medidas da evaporadora e da condensadora em campos separados. A garantia aparece em dois campos: \"Garantia do Produto: 90 dias (Prazo Legal)\" e \"Garantia Estendida ou Adicional: três meses de prazo legal mais vinte e um meses de garantia estendida, totalizando 2 anos de garantia\" — a ficha adota os 24 meses, que é o prazo que a marca diz entregar. Não publica área do ambiente nem nível de ruído. A foto principal da página traz o nome de arquivo do modelo de 12.000 BTU (38EZVCA12M5), inclusive nas páginas dos modelos de 9.000 e 18.000 — a mesma imagem serve a capacidades diferentes.",
-        "consultadaEm": "2026-09-26"
+        "oQueSaiuDaqui": "Capacidade, ciclo, classificação energética, consumo de energia em kWh/ano, IDRS em Wh/Wh, fluido refrigerante, compressor, vazão de ar, tensão, produto conectado, peso e medidas da evaporadora e da condensadora em campos separados. A garantia aparece em dois campos: \"Garantia do Produto: 12 meses (1 ano)\" e \"Garantia Estendida ou Adicional: 12 meses de garantia podendo chegar a 36 meses com instalação realizada por técnico credenciado\". A ficha adota os 12 meses, que valem sem condição; os 36 dependem de quem instala. Não publica área do ambiente nem nível de ruído. A foto principal da página traz o nome de arquivo do modelo de 12.000 BTU (38EZVCA12M5), inclusive nas páginas dos modelos de 9.000 e 18.000 — a mesma imagem serve a capacidades diferentes. Releitura de 15/12/2026, que conferiu a garantia: na consulta de 26/09 o campo do produto dizia \"90 dias (Prazo Legal)\" e o da garantia estendida somava 2 anos, e a ficha trazia 24 meses. O campo de IDRS continua com 382,5.",
+        "consultadaEm": "2026-12-15"
       },
       {
         "id": "inmetro-pbe-ar",
@@ -655,7 +655,7 @@
       {
         "campo": "garantiaCompressorMeses",
         "valorDivergente": "Selo \"10 ANOS DE GARANTIA NO COMPRESSOR\" no produto",
-        "observacao": "A **foto oficial da Midea** mostra um selo colado na unidade interna e outro na externa com os dizeres \"10 anos de garantia no compressor\". A tabela técnica da mesma página declara \"Garantia do Produto: 90 dias (Prazo Legal)\" e, em campo separado, 21 meses de garantia estendida que totalizam 2 anos — e **não traz campo nenhum de garantia do compressor**. O campo ficou vazio nesta ficha: ler um prazo de garantia a partir de um adesivo numa fotografia seria trocar a fonte pela nossa interpretação, e é justamente o tipo de número que precisa estar escrito para valer. A Electrolux, na mesma lista, declara os dez anos de compressor em campo próprio.",
+        "observacao": "A **foto oficial da Midea** mostra um selo colado na unidade interna e outro na externa com os dizeres \"10 anos de garantia no compressor\". A tabela técnica da mesma página declara, desde a releitura de 15/12/2026, 12 meses de garantia do produto, que chegam a 36 com instalação por técnico credenciado, e **não traz campo nenhum de garantia do compressor**. O campo ficou vazio nesta ficha: ler um prazo de garantia a partir de um adesivo numa fotografia seria trocar a fonte pela nossa interpretação, e é justamente o tipo de número que precisa estar escrito para valer. A Electrolux, na mesma lista, declara os dez anos de compressor em campo próprio.",
         "fonteAdotada": "midea-ecomaster-12000-oficial",
         "fonteDivergente": "midea-ecomaster-12000-oficial"
       }

@@ -276,15 +276,15 @@
     "marca": "Electrolux",
     "modelo": "LL08S",
     "categoria": "lavaloucas",
-    "resumo": "Oito serviços em 60 cm de altura, para ficar em cima da bancada. O campo de consumo de água desta ficha traz a palavra “Sim” no lugar do número.",
-    "atualizadoEm": "2026-09-18",
+    "resumo": "Oito serviços com 60,5 cm de altura, e a Electrolux marca o campo Tipo como \"Piso\". Lista 7 programas. O campo de consumo de água desta ficha traz a palavra “Sim” no lugar do número.",
+    "atualizadoEm": "2026-12-15",
     "specs": {
       "servicos": 8,
-      "tipoInstalacao": null,
+      "tipoInstalacao": "Piso",
       "consumoAguaL": null,
       "consumoEnergiaKwh": null,
       "classificacaoEnergetica": null,
-      "programas": null,
+      "programas": 7,
       "temperaturaMaxC": 70,
       "cestoTalheres": true,
       "travaPainel": false,
@@ -305,8 +305,8 @@
         "titulo": "Electrolux LL08S — página oficial da Electrolux",
         "url": "https://loja.electrolux.com.br/lava-loucas-8-servicos-inox-electrolux-ll08s-/p",
         "tipo": "fabricante",
-        "oQueSaiuDaqui": "Capacidade de 8 serviços, temperatura da água de 70 °C, cesto para talheres, sem trava de painel, painel de botão, programas Aquajet de pré-lavagem, rápido de 1 hora, delicado, ECO e dia-a-dia, função higienizar, 55 × 60,5 × 50 cm, 23,5 kg, 127 V ou 220 V e garantia de 12 meses. O consumo de água não entrou: ver a divergência. A Electrolux publica consumo de água por ciclo, temperatura, cesto de talheres, trava do painel, painel, medidas e peso do produto e da embalagem separados. **Não publica consumo de energia nem classificação energética** em nenhum modelo.",
-        "consultadaEm": "2026-09-18"
+        "oQueSaiuDaqui": "Capacidade de 8 serviços, tipo \"Piso\", temperatura da água de 70 °C, cesto para talheres, sem trava de painel, painel de botão, 7 programas (Aquajet de pré-lavagem, rápido de 1 hora, delicado, ECO, dia-a-dia, turbo e higieniza 70°), adiar início em até 24 h, 55 cm de largura, 60,5 cm de altura e 50 cm de profundidade, 23,5 kg, 127 V ou 220 V e garantia de 12 meses. O número de programas é a contagem da lista que a própria Electrolux publica no campo Programas. O consumo de água não entrou: ver a divergência. A classificação energética vem como \"Não se aplica\", e a Electrolux **não publica consumo de energia**. Releitura de 15/12/2026; na consulta de 18/09 a página listava cinco programas e a função higienizar, e não trazia o campo Tipo.",
+        "consultadaEm": "2026-12-15"
       },
       {
         "id": "amazon-B084Q157JX",
@@ -324,6 +324,13 @@
         "valorDivergente": "“Sim”",
         "fonteDivergente": "Electrolux",
         "observacao": "O campo “Consumo de água (L/ciclo)” desta ficha está preenchido com a palavra “Sim”. É resposta de campo de sim-ou-não colocada num campo de medida: em todos os outros modelos da mesma marca esse campo traz um número de litros. Sem o número, o campo ficou em branco."
+      },
+      {
+        "campo": "tipoInstalacao",
+        "fonteAdotada": "electrolux-ll08s-oficial",
+        "valorDivergente": "Altura de 60,5 cm",
+        "fonteDivergente": "electrolux-ll08s-oficial",
+        "observacao": "O campo Tipo da página diz **\"Piso\"**, desde a releitura de 15/12/2026. A altura declarada, 60,5 cm, é a das compactas desta base, e as lava-louças de piso da mesma marca têm 84,5 cm. A ficha registra o que a Electrolux escreve; a Electrolux não diz o que o campo quer dizer."
       }
     ],
     "imagem": {
@@ -446,8 +453,8 @@
     "marca": "Brastemp",
     "modelo": "BLF08BS",
     "categoria": "lavaloucas",
-    "resumo": "Oito serviços de bancada — sobe em cima da pia e dispensa o vão. Gasta 0,95 kWh por ciclo, mais que as de dez serviços da mesma marca.",
-    "atualizadoEm": "2026-09-18",
+    "resumo": "Oito serviços de bancada, com 31 kg e 63 × 51 × 65 cm, em 127 V ou 220 V: não é bivolt. Gasta 0,95 kWh por ciclo, mais que as de dez serviços da mesma marca.",
+    "atualizadoEm": "2026-12-15",
     "specs": {
       "servicos": 8,
       "tipoInstalacao": "Bancada",
@@ -459,9 +466,9 @@
       "cestoTalheres": null,
       "travaPainel": null,
       "painel": null,
-      "tensao": null,
-      "pesoKg": null,
-      "dimensoesMm": null,
+      "tensao": "127 V ou 220 V",
+      "pesoKg": 31,
+      "dimensoesMm": "510 × 630 × 650",
       "garantiaMeses": 12
     },
     "naoSeAplica": [],
@@ -475,8 +482,8 @@
         "titulo": "Brastemp BLF08BS — página oficial da Brastemp",
         "url": "https://www.brastemp.com.br/lava-loucas-brastemp-8-servicos-cinza-blf08bs/p",
         "tipo": "fabricante",
-        "oQueSaiuDaqui": "Capacidade de 8 serviços, instalação de bancada, consumo aproximado de energia de 0,95 kWh, eficiência energética A, tomada inferior esquerda e garantia de 12 meses. Os 5 programas saíram da contagem da lista nominal que a própria Brastemp publica — dia-a-dia, pesado, delicado, rápido e econômico —, já que a ficha não traz o número. A Brastemp publica consumo de energia, eficiência energética, tipo de instalação e programas. **Não publica consumo de água** — e as medidas vêm como faixas de filtro, não como valores do produto.",
-        "consultadaEm": "2026-09-18"
+        "oQueSaiuDaqui": "Capacidade de 8 serviços, instalação de bancada, consumo aproximado de energia de 0,95 kWh, eficiência energética A, tomada inferior esquerda, 31 kg sem embalagem, 63 × 51 × 65 cm (altura × largura × profundidade) sem embalagem e garantia de 12 meses. A tensão sai do texto de instalação: \"Este produto não é bivolt\", com a voltagem de 127 ou 220 V indicada na etiqueta do cabo. Os 5 programas saíram da contagem da lista nominal que a própria Brastemp publica (dia-a-dia, pesado, delicado, rápido e econômico), já que a ficha não traz o número. **Não publica consumo de água.** Releitura de 15/12/2026; na consulta de 18/09 a página trazia as medidas só como faixas de filtro e não trazia o peso do produto.",
+        "consultadaEm": "2026-12-15"
       },
       {
         "id": "amazon-B0BTFCXSMS",
