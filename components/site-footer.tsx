@@ -25,13 +25,14 @@ export function SiteFooter() {
             a fonte de cada número declarada e uma nota de transparência por
             produto.
           </p>
-          {/* A primeira frase é a declaração que o contrato de Associados exige,
-              nesta redação. As outras são nossas. */}
+          {/* A primeira frase é a declaração que as Políticas do Programa de
+              Associados da Amazon BR exigem (Requisitos, cl. 3(b)), na voz do
+              site: mantém "Programa de Associados da Amazon" e "compras
+              qualificadas". Desde 15/12/2026 é um texto só, sem `{site.nome}`
+              no meio: a interpolação partia a frase com comentários no HTML, e
+              quem procurava a declaração no código da página não achava. */}
           <p className="mt-4 max-w-[44ch] text-[0.82rem] text-white/75">
-            Como Associado da Amazon, o {site.nome} recebe por compras
-            qualificadas. Também participamos dos programas de afiliados do
-            Mercado Livre e da Hotmart. Comprando por um link daqui, o site recebe comissão
-            sem custo extra para você — e isso não muda o que escrevemos.
+            {`Como participante do Programa de Associados da Amazon e do programa de afiliados do Mercado Livre, o ${site.nome} é remunerado pelas compras qualificadas. Também participa do programa de afiliados da Hotmart. Comprando por um link daqui, você paga o mesmo preço, e a comissão não muda o que escrevemos.`}
           </p>
         </div>
 

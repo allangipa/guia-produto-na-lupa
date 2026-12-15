@@ -2112,8 +2112,13 @@ TAH2209. Total do site depois disso: 130 de 136 com marca, 416 linhas.
   de divulgação abaixo do botão continua dizendo que o preço muda e que quem
   manda é o da loja; é ela que impede o botão de virar promessa. O motivo está
   escrito no docstring de `components/loja-cta.tsx`.
-- O rodapé carrega a declaração exigida pelo contrato: "Como Associado da
-  Amazon, … recebe por compras qualificadas". Não remover nem parafrasear.
+- O rodapé (`components/site-footer.tsx`, em toda página) carrega a declaração
+  exigida pelas Políticas do Programa de Associados BR (Requisitos, cl. 3(b)):
+  "Como participante do Programa de Associados da Amazon e do programa de
+  afiliados do Mercado Livre, o Guia Produto na Lupa é remunerado pelas compras
+  qualificadas." Desde 15/12/2026, texto único em template string (com
+  `{site.nome}` no meio do JSX a frase saía partida no HTML). Não remover nem
+  parafrasear; junto do botão continua a linha curta de `DivulgacaoComissao`.
 - **Integração com a Creators API está pronta e desligada.**
   `scripts/amazon-sync.mjs` lê os ASINs de `dados/*.json`, chama `getItems`
   (OAuth via Login with Amazon, `x-marketplace: www.amazon.com.br`, lotes de
