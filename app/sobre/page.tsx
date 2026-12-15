@@ -94,7 +94,8 @@ export default function Sobre() {
 
         <h2>Como o site se sustenta</h2>
         <p>
-          Por comissão de afiliado da Amazon e do Mercado Livre. Se você compra
+          Por comissão de afiliado da Amazon, do Mercado Livre e, nos cursos, da
+          Hotmart. Se você compra
           por um link daqui, o site recebe uma porcentagem e você paga
           exatamente o mesmo preço. Nenhuma marca paga por análise, por nota ou
           por posição em comparativo, e quando um produto não vale a compra a

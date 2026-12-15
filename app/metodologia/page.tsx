@@ -5,7 +5,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Como avaliamos",
   description:
-    "Os critérios de nota, o que conseguimos testar, o que não conseguimos, e como o site ganha dinheiro.",
+    "Os critérios de nota, o que dá para avaliar pela ficha do fabricante, o que não dá, e como o site ganha dinheiro.",
   alternates: { canonical: "/metodologia" },
 };
 

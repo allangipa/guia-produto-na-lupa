@@ -51,8 +51,13 @@ function barras(valores: string[]): number[] | null {
 }
 
 /**
- * No celular a tabela rola na horizontal com a coluna de critérios travada,
- * então o leitor nunca perde a referência do que está comparando.
+ * Com dois produtos (os 136 comparativos de hoje), abaixo de `sm` o critério
+ * vira uma linha de título acima dos dois valores, e os dois cabem na tela
+ * sem rolagem. Até 14/12/2026 a tabela tinha 544 px numa área de 333 (tela de
+ * 375), com a coluna do critério presa em 160 px: só um produto aparecia.
+ *
+ * Com três produtos ou mais continua como era: a tabela rola na horizontal
+ * com a coluna de critérios travada, e o aviso de arrastar fica embaixo.
  *
  * Desde 05/12/2026 (comparação com Versus e RTINGS): o valor que leva a linha
  * sai em realce e peso, com a palavra "melhor"; cada coluna diz em quantas
@@ -76,12 +81,20 @@ export function TabelaComparativa({
   const temPlacar = placar.some((n) => n > 0);
   const proporcao = linhas.map((l) => barras(l.valores));
   const temBarra = proporcao.some(Boolean);
+  // Dois produtos cabem lado a lado no celular; três ou mais, não.
+  const compacta = produtos.length <= 2;
+  // Some no celular só na tabela compacta, onde o critério sobe para o título.
+  const soDesktop = compacta ? "max-sm:hidden" : "";
 
   return (
     <section id="tabela" className="my-10 scroll-mt-24">
       {titulo && <h2 className="font-titulo text-xl">{titulo}</h2>}
       <div className="mt-4 overflow-x-auto rounded-lg border border-linha">
-        <table className="w-full min-w-[34rem] border-collapse text-[0.93rem]">
+        <table
+          className={`w-full border-collapse text-[0.93rem] ${
+            compacta ? "max-sm:table-fixed sm:min-w-[34rem]" : "min-w-[34rem]"
+          }`}
+        >
           <caption className="sr-only">
             {titulo ?? "Comparativo entre os produtos analisados"}
           </caption>
@@ -89,7 +102,7 @@ export function TabelaComparativa({
             <tr>
               <th
                 scope="col"
-                className="sticky left-0 z-10 w-40 border-b border-linha bg-superficie p-3 text-left align-bottom font-medium"
+                className={`sticky left-0 z-10 w-40 border-b border-linha bg-superficie p-3 text-left align-bottom font-medium ${soDesktop}`}
               >
                 Critério
               </th>
@@ -98,8 +111,8 @@ export function TabelaComparativa({
                   scope="col"
                   key={p.nome}
                   className={`border-b border-linha p-3 text-left align-bottom font-medium ${
-                    i === destaque ? "bg-acao/8" : "bg-superficie"
-                  }`}
+                    compacta ? "max-sm:[overflow-wrap:anywhere]" : ""
+                  } ${i === destaque ? "bg-acao/8" : "bg-superficie"}`}
                 >
                   <span className="block text-[0.78rem] font-normal text-tinta-suave">
                     {p.marca}
@@ -116,12 +129,26 @@ export function TabelaComparativa({
               ))}
             </tr>
           </thead>
-          <tbody>
-            {linhas.map((linha, l) => (
-              <tr key={linha.criterio} className="even:bg-superficie/50">
+          {/* Um <tbody> por critério: no celular o título da linha é o
+              cabeçalho do grupo (scope="rowgroup"). A listra par sai do
+              índice, porque a linha de título entraria na conta do `even:`. */}
+          {linhas.map((linha, l) => (
+            <tbody key={linha.criterio} className={l % 2 === 1 ? "bg-superficie/50" : ""}>
+              {compacta && (
+                <tr className="sm:hidden">
+                  <th
+                    scope="rowgroup"
+                    colSpan={produtos.length}
+                    className="px-3 pt-2.5 text-left text-[0.8rem] font-medium text-tinta-suave"
+                  >
+                    {linha.criterio}
+                  </th>
+                </tr>
+              )}
+              <tr>
                 <th
                   scope="row"
-                  className="sticky left-0 z-10 border-b border-linha bg-papel p-3 text-left font-medium"
+                  className={`sticky left-0 z-10 border-b border-linha bg-papel p-3 text-left font-medium ${soDesktop}`}
                 >
                   {linha.criterio}
                 </th>
@@ -132,6 +159,8 @@ export function TabelaComparativa({
                     <td
                       key={`${linha.criterio}-${i}`}
                       className={`border-b border-linha p-3 align-top ${
+                        compacta ? "max-sm:px-3 max-sm:pb-2.5 max-sm:pt-1 max-sm:[overflow-wrap:anywhere]" : ""
+                      } ${
                         leva ? "bg-realce font-semibold" : i === destaque ? "bg-acao/5" : ""
                       } ${ausente ? "text-ausente" : ""}`}
                     >
@@ -157,8 +186,8 @@ export function TabelaComparativa({
                   );
                 })}
               </tr>
-            ))}
-          </tbody>
+            </tbody>
+          ))}
         </table>
       </div>
       {(temPlacar || temBarra) && (
@@ -167,9 +196,11 @@ export function TabelaComparativa({
           {temBarra && "A barra mostra só a proporção entre os dois números: em peso e espessura, por exemplo, quem leva é o menor."}
         </p>
       )}
-      <p className="mt-2 text-[0.8rem] text-tinta-suave sm:hidden">
-        Arraste a tabela para o lado para ver todas as colunas.
-      </p>
+      {!compacta && (
+        <p className="mt-2 text-[0.8rem] text-tinta-suave sm:hidden">
+          Arraste a tabela para o lado para ver todas as colunas.
+        </p>
+      )}
     </section>
   );
 }

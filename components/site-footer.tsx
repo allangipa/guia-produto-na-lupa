@@ -29,8 +29,8 @@ export function SiteFooter() {
               nesta redação. As outras são nossas. */}
           <p className="mt-4 max-w-[44ch] text-[0.82rem] text-white/75">
             Como Associado da Amazon, o {site.nome} recebe por compras
-            qualificadas. Também participamos do programa de afiliados do
-            Mercado Livre. Comprando por um link daqui, o site recebe comissão
+            qualificadas. Também participamos dos programas de afiliados do
+            Mercado Livre e da Hotmart. Comprando por um link daqui, o site recebe comissão
             sem custo extra para você — e isso não muda o que escrevemos.
           </p>
         </div>
