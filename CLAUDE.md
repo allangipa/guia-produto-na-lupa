@@ -4,10 +4,18 @@ Site de análises de tecnologia e acessórios, monetizado por afiliados da Amazo
 do Mercado Livre. Irmão do viagemnalupa.com.br, que é HTML estático puro e
 compartilha a mesma família tipográfica.
 
-**O site não testa produtos e não tem autor-pessoa.** Allan é o dono, mas não
-aparece no site: nada é assinado com nome próprio, não há foto dele, e nenhuma
-página diz ou sugere que alguém usou o produto. A autoria é da publicação
-(`Organization` no JSON-LD, `site.editor` em `lib/site.ts`). Toda análise nasce
+**O site não testa produtos e não tem autor-pessoa.** Nenhuma análise é
+assinada com nome próprio, não há foto do dono, e nenhuma página diz ou sugere
+que alguém usou o produto. A autoria é da publicação (`Organization` no
+JSON-LD, `site.editor` em `lib/site.ts`).
+
+**Responsável com nome, desde 15/12/2026 (decisão do Allan).** O site passa a
+dizer quem o mantém: "Allan Vitor Marques de Oliveira" (`site.editor.responsavel`),
+no /sobre ("Quem responde"), no /privacidade e como `founder` da Organization
+da home. Ele **responde** pelo site e pelo método; **não assina** análise e não
+aparece como quem usou produto. `author` continua `Organization` em todo lugar.
+Motivo: o diagnóstico de 14/12/2026 mostrou que todos os concorrentes de
+análise têm pessoa com nome, e "a publicação" sem dono pesava na confiança. Toda análise nasce
 da documentação oficial do fabricante — ficha técnica, manual, termos de garantia.
 
 No ar em https://guiaprodutonalupa.com.br

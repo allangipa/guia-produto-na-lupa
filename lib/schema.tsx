@@ -323,6 +323,9 @@ export function schemaHome() {
         url: raiz,
         description: site.editor.resumo,
         email: site.editor.contato,
+        // Responsável com nome desde 15/12/2026. Só aqui, como `founder`:
+        // `author` das páginas continua sendo a Organization.
+        founder: { "@type": "Person", name: site.editor.responsavel },
         logo: {
           "@type": "ImageObject",
           url: `${site.url}/marca/emblema-1080.png`,

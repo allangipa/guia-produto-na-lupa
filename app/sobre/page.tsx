@@ -77,11 +77,15 @@ export default function Sobre() {
 
         <h2>Quem responde</h2>
         <p>
-          As análises são assinadas pela publicação, não por uma pessoa. Como
-          ninguém aqui testou os produtos, uma assinatura pessoal sugeriria uma
-          autoridade de uso que não existe — quem responde pelo conteúdo é o
-          método, e o método está descrito em{" "}
-          <Link href="/metodologia">Como avaliamos</Link>.
+          O {site.nome} é mantido por {site.editor.responsavel}, que responde
+          pelo conteúdo e pelas correções. Ele não testa os produtos: confere as
+          fichas oficiais, as fontes e as contas de cada página pelo método
+          descrito em <Link href="/metodologia">Como avaliamos</Link>.
+        </p>
+        <p>
+          As análises continuam assinadas pela publicação, não por uma pessoa.
+          Como ninguém aqui usou os produtos, uma assinatura pessoal sugeriria
+          uma autoridade de uso que não existe.
         </p>
         <p>
           Erro apontado por leitor é corrigido no texto, com a data da revisão na

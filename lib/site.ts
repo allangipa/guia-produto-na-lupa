@@ -4,14 +4,18 @@ export const site = {
     "Comparação de fichas técnicas oficiais de tecnologia, acessórios e casa, para quem já está quase comprando e quer saber o que o fabricante deixa de fora.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://guiaprodutonalupa.com.br",
   /**
-   * Quem responde pelo conteúdo é a publicação, não uma pessoa: este site não
+   * As análises são assinadas pela publicação, não por uma pessoa: este site não
    * testa produtos e não tem repórter em campo, então assinar com nome próprio
-   * sugeriria uma experiência de primeira mão que não existe. O Google não exige
-   * autor-pessoa; exige saber quem responde e por qual método — daí o /sobre
-   * descrever o processo, e o e-mail de contato ser real.
+   * sugeriria uma experiência de primeira mão que não existe.
+   *
+   * Desde 15/12/2026 (decisão do Allan), a publicação tem um RESPONSÁVEL com
+   * nome, citado no /sobre, no /privacidade e como `founder` da Organization no
+   * JSON-LD. Ele responde pelo site e pelo método; não é autor de análise e não
+   * aparece como quem usou o produto. `author` continua `Organization`.
    */
   editor: {
     nome: "Guia Produto na Lupa",
+    responsavel: "Allan Vitor Marques de Oliveira",
     resumo:
       "Publicação independente que compara fichas técnicas oficiais, na mesma unidade, e mede a transparência de cada fabricante.",
     contato: "contato@guiaprodutonalupa.com.br",

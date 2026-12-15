@@ -42,7 +42,8 @@ export default function Privacidade() {
       <div className="prosa mt-10">
         <h2>Quem é o responsável</h2>
         <p>
-          O {site.nome} é uma publicação independente. Para qualquer questão
+          O {site.nome} é uma publicação independente, mantida por{" "}
+          {site.editor.responsavel}. Para qualquer questão
           sobre dados, correção de conteúdo ou remoção, escreva para{" "}
           <a href={`mailto:${site.editor.contato}`}>{site.editor.contato}</a>.
           Respondemos no mesmo endereço.
