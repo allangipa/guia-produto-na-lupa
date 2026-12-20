@@ -442,13 +442,13 @@
     "marca": "Electrolux",
     "modelo": "MEO44",
     "categoria": "microondas",
-    "resumo": "Trinta e quatro litros com tira odor e manter aquecido. A Electrolux publica aqui uma faixa de potência — \"1.400 a 1.650 W\" — em vez de um número.",
-    "atualizadoEm": "2026-09-18",
+    "resumo": "Trinta e quatro litros com tira odor e manter aquecido, e 1.400 W declarados pela Electrolux, sem dizer se é o consumo da tomada ou a potência que chega ao alimento.",
+    "atualizadoEm": "2026-12-20",
     "specs": {
       "tipoInstalacao": "Bancada",
       "capacidadeTotalL": 34,
       "capacidadeUtilL": null,
-      "potenciaW": null,
+      "potenciaW": 1400,
       "niveisPotencia": null,
       "grill": false,
       "receitasPreProgramadas": null,
@@ -472,8 +472,8 @@
         "titulo": "Electrolux MEO44 — página oficial da Electrolux",
         "url": "https://loja.electrolux.com.br/micro-ondas-de-bancada-34l-meo44-branco-funcao-tira-odor-e-manter-aquecido-electrolux/p",
         "tipo": "fabricante",
-        "oQueSaiuDaqui": "Capacidade total de 34 L, 53,9 cm de largura, 30,0 cm de altura e 42,4 cm de profundidade, 15,3 kg, sem grill, trava de segurança, display digital, classificação energética A e garantia de 1 ano. O campo de potência desta página traz uma faixa de filtro, \"1400-1650W\", e não um valor do produto — por isso o campo de potência ficou vazio. Não publica volume útil, prato nem níveis. A Electrolux publica capacidade total, tipo de instalação, classificação energética, medidas do produto e da embalagem separadas, peso e diâmetro do prato quando existe — e não publica volume útil nem níveis de potência em nenhum modelo.",
-        "consultadaEm": "2026-09-18"
+        "oQueSaiuDaqui": "Capacidade total de 34 L, 53,9 cm de largura, 30,0 cm de altura e 42,4 cm de profundidade, 15,3 kg, sem grill, trava de segurança, display digital, classificação energética A, garantia de 1 ano e potência de 1400 W, num valor só, sem dizer se é o consumo da tomada ou a potência que chega ao alimento. Na consulta de 18/09/2026 o campo de potência trazia só a faixa de filtro \"1400-1650W\", e a potência ficou vazia na ficha até a releitura de 20/12/2026, quando a página passou a declarar \"Potência 1400W\". Na releitura de 20/12/2026 a página mostrava o produto como indisponível. Não publica volume útil, prato nem níveis. A Electrolux publica capacidade total, tipo de instalação, classificação energética, medidas do produto e da embalagem separadas, peso e diâmetro do prato quando existe — e não publica volume útil nem níveis de potência em nenhum modelo.",
+        "consultadaEm": "2026-12-20"
       },
       {
         "id": "amazon-B0792XQTH6",

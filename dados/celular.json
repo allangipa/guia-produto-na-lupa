@@ -370,7 +370,7 @@
     "modelo": "SM-A175F",
     "categoria": "celular",
     "resumo": "O Android avulso mais vendido da Amazon Brasil em 14/09/2026, 2º da lista atrás de um combo com relógio: tela AMOLED de 6,7\", 5.000 mAh e carga de 25 W. Esta ficha é a do modelo 4G (SM-A175F), com NFC, e a Samsung declara até 6 atualizações do Android e 6 anos de atualizações de segurança. A mesma página diz Exynos 1330 na tabela e Helio G99 no texto, e não publica horas de vídeo, brilho nem taxa de atualização: os 90 Hz saíram da listagem da Amazon.",
-    "atualizadoEm": "2026-12-15",
+    "atualizadoEm": "2026-12-20",
     "imagem": {
       "src": "/produtos/samsung-galaxy-a17.webp",
       "alt": "Samsung Galaxy A17 preto, frente e verso, com três câmeras traseiras em coluna",
@@ -415,8 +415,8 @@
         "titulo": "Galaxy A17 (SM-A175F), 128 GB: página oficial na Samsung Shop Brasil",
         "url": "https://shop.samsung.com/br/galaxy-a17/p",
         "tipo": "fabricante",
-        "oQueSaiuDaqui": "Modelo SM-A175F/DS, rede 4G, tela Super AMOLED de 6,7\" 1080 × 2340, octa-core até 2,4 GHz, 4 GB de RAM e 128 GB, microSD até 2 TB, câmeras de 50 + 5 + 2 MP com estabilização óptica, frontal de 13 MP, 5.000 mAh, carga rápida de 25 W, sem carga sem fio, nano SIM com dois chips, NFC, Bluetooth 5.3, IP54, Android 15 com One UI 7.0, 164,4 × 77,9 × 7,5 mm, 192 g, homologação Anatel 030872500953 e 12 meses de garantia. O texto da página declara até 6 atualizações do Android e até 6 anos de atualizações de segurança. O processador não fecha: a tabela diz Samsung Exynos 1330 e o texto da mesma página diz Helio G99 Octa-Core de 6 nm (ver a divergência). A tabela não declara taxa de atualização, brilho nem versão do USB. Releitura de 15/12/2026; na consulta de 14/09 a página não trazia a rede, a RAM, o NFC nem as atualizações, e o texto não citava o Helio G99.",
-        "consultadaEm": "2026-12-15"
+        "oQueSaiuDaqui": "Modelo SM-A175F/DS, rede 4G, tela Super AMOLED de 6,7\" 1080 × 2340, octa-core até 2,4 GHz, 4 GB de RAM e 128 GB, microSD até 2 TB, câmeras de 50 + 5 + 2 MP com estabilização óptica, frontal de 13 MP, 5.000 mAh, carga rápida de 25 W, sem carga sem fio, nano SIM com dois chips, NFC, Bluetooth 5.3, IP54, Android 15 com One UI 7.0, 164,4 × 77,9 × 7,5 mm, 192 g na tabela (o texto da mesma página diz 190 g, ver a divergência), homologação Anatel 030872500953 e 12 meses de garantia. O texto da página declara até 6 atualizações do Android e até 6 anos de atualizações de segurança. O processador não fecha: a tabela diz Samsung Exynos 1330 e o texto da mesma página diz Helio G99 Octa-Core de 6 nm (ver a divergência). A tabela não declara taxa de atualização, brilho nem versão do USB. Releitura de 15/12/2026; na consulta de 14/09 a página não trazia a rede, a RAM, o NFC nem as atualizações, e o texto não citava o Helio G99. Na releitura de 20/12/2026 a tabela continua com 192 g e o texto passou a dizer \"apenas 190g\"; a taxa de atualização segue fora da tabela e do texto, e \"90Hz\" aparece só nas palavras-chave da página.",
+        "consultadaEm": "2026-12-20"
       },
       {
         "id": "samsung-a17-256-oficial",
@@ -442,6 +442,13 @@
         "valorDivergente": "Exynos 1330 na tabela, Helio G99 no texto",
         "fonteDivergente": "samsung-a17-oficial",
         "observacao": "Na releitura de 15/12/2026 a página da Samsung se contradiz: a tabela diz **Samsung Exynos 1330**, octa-core até 2,4 GHz, e o texto da mesma página diz **Helio G99 Octa-Core de 6 nm**, o mesmo nome que a listagem da Amazon usa. São processadores de fabricantes diferentes. Sem saber qual vale para o modelo 4G, o campo ficou em branco. Até 15/12 esta ficha adotava o Exynos 1330 da tabela, porque só a Amazon falava em Helio G99."
+      },
+      {
+        "campo": "pesoG",
+        "fonteAdotada": "samsung-a17-oficial",
+        "valorDivergente": "190 g no texto da página",
+        "fonteDivergente": "samsung-a17-oficial",
+        "observacao": "Na releitura de 20/12/2026 a página da Samsung dá dois pesos: a tabela de especificações diz **192 g** e o texto de divulgação da mesma página diz **apenas 190g**. A ficha mantém os 192 g da tabela, que é o campo de especificação, e deixa os 190 g do texto à vista aqui."
       }
     ]
   },
@@ -937,12 +944,12 @@
     "modelo": "SM-A075M/DS",
     "categoria": "celular",
     "resumo": "O único desta lista sem 5G — a Samsung declara rede 4G. Tela grande de 6,7\" mas em HD+ e LCD, e a única resolução abaixo de Full HD entre os 20.",
-    "atualizadoEm": "2026-09-18",
+    "atualizadoEm": "2026-12-20",
     "specs": {
       "formato": "Barra",
       "telaPol": 6.7,
       "resolucao": "1600 × 720 (HD+), PLS LCD",
-      "taxaHz": null,
+      "taxaHz": 90,
       "brilhoPicoNits": null,
       "chip": "MediaTek Helio G99 (6 nm, octa-core até 2,2 GHz)",
       "memoriaRamGb": 4,
@@ -999,8 +1006,8 @@
         "titulo": "Samsung Galaxy A07 — página oficial na Samsung Shop Brasil",
         "url": "https://shop.samsung.com/br/galaxy-a07/p",
         "tipo": "fabricante",
-        "oQueSaiuDaqui": "Tela PLS LCD de 6,7\" 720 × 1600 (HD+), Helio G99 de 6 nm octa-core até 2,2 GHz, 4 GB de RAM com até 4 GB de RAM Plus, 128 GB com microSD até 2 TB, câmeras de 50 MP f/1.8 e 2 MP de profundidade, frontal de 8 MP f/2.2, vídeo em Full HD a 30 fps, 5000 mAh, carregamento rápido de 25 W, sem carregamento sem fio, rede 4G, sem NFC, Bluetooth 5.3, Android 15 com One UI 7, IP54, 167,4 × 77,4 × 7,6 mm, 184 g, homologação Anatel 032302500953 e 12 meses. A Samsung não declara taxa de atualização, brilho nem material.",
-        "consultadaEm": "2026-09-18"
+        "oQueSaiuDaqui": "Tela PLS LCD de 6,7\" 720 × 1600 (HD+), Helio G99 de 6 nm octa-core até 2,2 GHz, 4 GB de RAM com até 4 GB de RAM Plus, 128 GB com microSD até 2 TB, câmeras de 50 MP f/1.8 e 2 MP de profundidade, frontal de 8 MP f/2.2, vídeo em Full HD a 30 fps, 5000 mAh, carregamento rápido de 25 W, sem carregamento sem fio, rede 4G, sem NFC, Bluetooth 5.3, Android 15 com One UI 7, IP54, 167,4 × 77,4 × 7,6 mm, 184 g, homologação Anatel 032302500953 e 12 meses. O texto da página declara tela com taxa de atualização de 90 Hz e até 6 atualizações do Android e até 6 anos de atualizações de segurança; a tabela não traz a taxa de atualização. A Samsung não declara brilho nem material. Releitura de 20/12/2026; na consulta de 18/09 a página não declarava a taxa de atualização nem o prazo de atualizações.",
+        "consultadaEm": "2026-12-20"
       },
       {
         "id": "amazon-a07",
