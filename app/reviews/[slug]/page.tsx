@@ -183,7 +183,7 @@ export default async function PaginaReview({ params }: Params) {
       {(() => {
         // Primeiro os comparativos que têm este produto; sem nenhum, os da
         // categoria, com o título dizendo que são da categoria.
-        const comEle = conteudoDoProduto(r.produto.lojas).comparativos;
+        const comEle = conteudoDoProduto(r.produto.lojas, r.produto.nome).comparativos;
         const daCategoria = todosOsComparativos().filter((c) => c.categoria === r.categoria);
         return comEle.length ? (
           <ComparativosRelacionados itens={comEle} titulo={`${r.produto.nome} frente a frente`} />

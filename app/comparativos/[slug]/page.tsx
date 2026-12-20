@@ -90,7 +90,7 @@ export default async function PaginaComparativo({ params }: Params) {
   const comOsMesmos = [
     ...new Map(
       c.concorrentes
-        .flatMap((p) => conteudoDoProduto(p.lojas).comparativos)
+        .flatMap((p) => conteudoDoProduto(p.lojas, p.nome).comparativos)
         .filter((x) => x.slug !== c.slug)
         .map((x) => [x.slug, x] as const),
     ).values(),

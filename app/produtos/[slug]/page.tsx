@@ -167,7 +167,7 @@ export default async function PaginaProduto({ params }: Params) {
   );
   // A ficha era um beco sem saida: nem o leitor nem o buscador descobriam,
   // daqui, que existe um comparativo deste mesmo produto.
-  const citam = conteudoDoProduto(p.lojas);
+  const citam = conteudoDoProduto(p.lojas, p.nome);
   const nCitam = citam.reviews.length + citam.comparativos.length + citam.guias.length;
 
   // As peças da MESMA CATEGORIA que não citam este produto.

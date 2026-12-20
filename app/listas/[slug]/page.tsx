@@ -59,7 +59,7 @@ export default async function PaginaRecorte({ params }: Params) {
   // Comparativos que põem frente a frente algum produto desta lista.
   const comparativos: Comparativo[] = [];
   for (const p of produtos) {
-    for (const c of conteudoDoProduto(p.lojas).comparativos) {
+    for (const c of conteudoDoProduto(p.lojas, p.nome).comparativos) {
       if (!comparativos.some((x) => x.slug === c.slug)) comparativos.push(c);
     }
   }

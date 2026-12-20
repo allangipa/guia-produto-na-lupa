@@ -288,8 +288,35 @@ export function todosOsReviews(): Review[] {
   return ler<Review>("reviews", "review");
 }
 
+/**
+ * COMPARATIVO NÃO LEVA LINK DO MERCADO LIVRE
+ *
+ * Desde 20/12/2026, decisão do Allan ("Tira os 115 links"). A cláusula 5.3
+ * dos Termos do Programa de Afiliados do Mercado Livre
+ * (mercadolivre.com.br/ajuda/30228) proíbe publicidade que compare os
+ * produtos com outros produtos, e um comparativo é exatamente isso. O link
+ * continua na base (`dados/`), nas análises e nos guias; só sai daqui.
+ *
+ * Duas travas: `verificarComparativosSemMercadoLivre()`, no fim do arquivo,
+ * quebra o build se um MDX de comparativo trouxer o link; e esta função tira
+ * a chave das lojas de qualquer jeito, para nenhum componente que receba um
+ * comparativo (botão, barra de compra, cartão) chegar a desenhar o botão.
+ */
+const LOJAS_FORA_DO_COMPARATIVO = ["mercadolivre"];
+
+function semLojasProibidas(lojas: Loja | undefined): Loja {
+  const limpo: Loja = {};
+  for (const [k, v] of Object.entries(lojas ?? {})) {
+    if (!LOJAS_FORA_DO_COMPARATIVO.includes(k)) limpo[k] = v;
+  }
+  return limpo;
+}
+
 export function todosOsComparativos(): Comparativo[] {
-  return ler<Comparativo>("comparativos", "comparativo");
+  return ler<Comparativo>("comparativos", "comparativo").map((c) => ({
+    ...c,
+    concorrentes: (c.concorrentes ?? []).map((x) => ({ ...x, lojas: semLojasProibidas(x.lojas) })),
+  }));
 }
 
 export function todosOsGuias(): Guia[] {
@@ -347,12 +374,20 @@ function mesmaLoja(a: Loja | undefined, b: Loja | undefined): boolean {
   return !!a?.mercadolivre && a.mercadolivre === b?.mercadolivre;
 }
 
-export function conteudoDoProduto(lojas?: Loja) {
+/**
+ * `nome` é a reserva para o comparativo: desde 20/12/2026 ele não carrega o
+ * link do Mercado Livre, e o concorrente que só tinha esse link (painéis e
+ * inversores) passou a casar com a base pelo nome exato, como em
+ * `produtoDaBase`.
+ */
+export function conteudoDoProduto(lojas?: Loja, nome?: string) {
   const vazio = { reviews: [] as Review[], comparativos: [] as Comparativo[], guias: [] as Guia[] };
-  if (!asinDe(lojas?.amazon) && !lojas?.mercadolivre) return vazio;
+  if (!asinDe(lojas?.amazon) && !lojas?.mercadolivre && !nome) return vazio;
   return {
     reviews: todosOsReviews().filter((r) => mesmaLoja(lojas, r.produto.lojas)),
-    comparativos: todosOsComparativos().filter((c) => c.concorrentes.some((x) => mesmaLoja(lojas, x.lojas))),
+    comparativos: todosOsComparativos().filter((c) =>
+      c.concorrentes.some((x) => mesmaLoja(lojas, x.lojas) || (!!nome && x.nome === nome)),
+    ),
     guias: todosOsGuias().filter((g) => g.escolhas.some((e) => mesmaLoja(lojas, e.lojas))),
   };
 }
@@ -635,6 +670,30 @@ function verificarCursos() {
 }
 
 verificarCursos();
+
+/**
+ * Nenhum MDX de comparativo pode trazer link do Mercado Livre: nem na loja do
+ * concorrente, nem nas fontes, nem no corpo. Ver o comentário de
+ * `todosOsComparativos()`. Vale para os comparativos que ainda vão nascer.
+ */
+function verificarComparativosSemMercadoLivre() {
+  const dir = path.join(RAIZ, "comparativos");
+  if (!fs.existsSync(dir)) return;
+  const proibido = /meli\.la|mercadolivre\.com|mercadolibre\.com|mercadolivre\s*:/i;
+  const achados = fs
+    .readdirSync(dir)
+    .filter((f) => f.endsWith(".mdx") && proibido.test(fs.readFileSync(path.join(dir, f), "utf8")));
+  if (achados.length) {
+    throw new Error(
+      `Comparativo com link do Mercado Livre: ${achados.slice(0, 5).join(", ")}` +
+        `${achados.length > 5 ? ` e mais ${achados.length - 5}` : ""}. ` +
+        `A clausula 5.3 dos termos de afiliado do Mercado Livre proibe publicidade comparando produtos; ` +
+        `o link fica na base, nas analises e nos guias, nunca em content/comparativos/.`,
+    );
+  }
+}
+
+verificarComparativosSemMercadoLivre();
 
 export function dataLegivel(iso: string): string {
   return new Date(`${iso}T12:00:00`).toLocaleDateString("pt-BR", {
