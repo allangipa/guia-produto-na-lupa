@@ -1,4 +1,4 @@
-import { lojasDe } from "./site";
+import { lojasDe, semLojasDaComparacao } from "./site";
 import { todosOsProdutos, type Produto } from "./produtos";
 import { SLUGS as SLUGS_CAMERAS } from "./simulador-cameras";
 import type { Foco } from "./simulador";
@@ -31,7 +31,10 @@ export const CATEGORIAS_DO_FOCO: Record<Foco, string[]> = {
  */
 function leve(p: Produto): Produto {
   const { slug, nome, marca, modelo, categoria, specs, lojas, imagem, naoSeAplica, atualizadoEm } = p;
-  return { slug, nome, marca, modelo, categoria, specs, lojas, imagem, naoSeAplica, atualizadoEm, resumo: "", fontes: [] };
+  // Sem Mercado Livre (lib/site.ts, LOJAS_FORA_DA_COMPARACAO). A escolha do
+  // que entra na base continua pelas lojas completas, em baseDoFoco: tirar
+  // antes mudaria o que o simulador recomenda.
+  return { slug, nome, marca, modelo, categoria, specs, lojas: semLojasDaComparacao(lojas), imagem, naoSeAplica, atualizadoEm, resumo: "", fontes: [] };
 }
 
 export function baseDoFoco(foco: Foco): Record<string, Produto> {

@@ -3,7 +3,7 @@ import path from "node:path";
 import matter from "gray-matter";
 import { todosOsProdutos } from "./produtos";
 import { aindaNaoSaiu } from "./specs";
-import { LIMITE_DESCRICAO, LIMITE_TITULO, LOJAS } from "./site";
+import { LIMITE_DESCRICAO, LIMITE_TITULO, LOJAS, semLojasDaComparacao } from "./site";
 import { CURSOS } from "./cursos";
 
 /**
@@ -302,20 +302,10 @@ export function todosOsReviews(): Review[] {
  * a chave das lojas de qualquer jeito, para nenhum componente que receba um
  * comparativo (botão, barra de compra, cartão) chegar a desenhar o botão.
  */
-const LOJAS_FORA_DO_COMPARATIVO = ["mercadolivre"];
-
-function semLojasProibidas(lojas: Loja | undefined): Loja {
-  const limpo: Loja = {};
-  for (const [k, v] of Object.entries(lojas ?? {})) {
-    if (!LOJAS_FORA_DO_COMPARATIVO.includes(k)) limpo[k] = v;
-  }
-  return limpo;
-}
-
 export function todosOsComparativos(): Comparativo[] {
   return ler<Comparativo>("comparativos", "comparativo").map((c) => ({
     ...c,
-    concorrentes: (c.concorrentes ?? []).map((x) => ({ ...x, lojas: semLojasProibidas(x.lojas) })),
+    concorrentes: (c.concorrentes ?? []).map((x) => ({ ...x, lojas: semLojasDaComparacao(x.lojas) })),
   }));
 }
 

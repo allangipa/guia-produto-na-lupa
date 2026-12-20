@@ -178,6 +178,51 @@ export function linkDaLoja(chave: string, url: string): string {
  * "magalu" sumiria da tela sem erro nenhum, e o link de afiliado sumiria
  * junto.
  */
+/**
+ * ONDE O MERCADO LIVRE NÃO ENTRA
+ *
+ * Desde 20/12/2026, decisão do Allan. A cláusula 5.3 dos Termos do Programa
+ * de Afiliados do Mercado Livre (mercadolivre.com.br/ajuda/30228) proíbe
+ * publicidade que compare os produtos com outros produtos. Por isso o link
+ * do Mercado Livre sai de toda página que põe produtos lado a lado para
+ * escolher entre eles: comparativos, o comparador (/comparar), a grade das
+ * categorias, o simulador e o bloco de escolhas da home. Continua na base
+ * (`dados/`), na ficha de cada produto, nas análises e nos guias, que a
+ * pessoa decidiu manter.
+ *
+ * Sai também dos dados que essas páginas embutem no HTML, e não só do botão:
+ * um componente de cliente recebe o produto inteiro, e o link iria junto.
+ * `scripts/sem-ml-na-comparacao.mjs` roda depois do build e quebra a
+ * publicação se sobrar link do Mercado Livre nessas rotas.
+ */
+export const LOJAS_FORA_DA_COMPARACAO = ["mercadolivre"];
+
+export function semLojasDaComparacao(
+  lojas: Record<string, string | undefined> | undefined,
+): Record<string, string | undefined> {
+  const limpo: Record<string, string | undefined> = {};
+  for (const [k, v] of Object.entries(lojas ?? {})) {
+    if (!LOJAS_FORA_DA_COMPARACAO.includes(k)) limpo[k] = v;
+  }
+  return limpo;
+}
+
+const URL_DO_MERCADO_LIVRE = /meli\.la|mercadoli[vb]re\./i;
+
+/**
+ * O mesmo objeto, com as lojas limpas. Serve a produto da base e a escolha de
+ * guia. Tira também as fontes que são anúncio do Mercado Livre: o comparador
+ * e a grade não mostram fonte, mas recebem o produto inteiro e o endereço iria
+ * para o HTML. A ficha do produto continua citando essas fontes.
+ */
+export function paraComparacao<
+  T extends { lojas?: Record<string, string | undefined>; fontes?: { url?: string | null }[] },
+>(x: T): T {
+  const limpo = { ...x, lojas: semLojasDaComparacao(x.lojas) };
+  if (x.fontes) limpo.fontes = x.fontes.filter((f) => !URL_DO_MERCADO_LIVRE.test(f.url ?? ""));
+  return limpo;
+}
+
 export function lojasDe(lojas: Record<string, string | undefined>) {
   return Object.entries(lojas)
     .filter(([chave, url]) => url && LOJAS[chave])

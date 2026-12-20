@@ -19,6 +19,7 @@ import { CHAMADAS, FOCOS, hrefDoFoco } from "@/lib/simulador";
 import { DESTAQUE_DA_HOME } from "@/lib/destaque-home";
 import { JsonLd, schemaHome } from "@/lib/schema";
 import { LojaCta, DivulgacaoComissao } from "@/components/loja-cta";
+import { paraComparacao } from "@/lib/site";
 
 /**
  * A home era a única página sem `canonical` — todas as outras declaram a sua.
@@ -154,8 +155,10 @@ export default function Home() {
   const proximos = destaques;
   const guiaHeroi = guias.find((g) => g.slug === DESTAQUE_DA_HOME.guia);
   const comparativoHeroi = comparativos.find((c) => c.slug === DESTAQUE_DA_HOME.comparativo);
+  // Sem Mercado Livre: o bloco põe as escolhas lado a lado (lib/site.ts,
+  // LOJAS_FORA_DA_COMPARACAO). A foto é achada antes, com as lojas completas.
   const escolhasHeroi = (guiaHeroi?.escolhas ?? [])
-    .map((e) => ({ ...e, foto: fotoDaBase([e.lojas], [e.produto]) }))
+    .map((e) => ({ ...paraComparacao(e), foto: fotoDaBase([e.lojas], [e.produto]) }))
     .filter((e) => e.foto)
     .slice(0, 4);
 

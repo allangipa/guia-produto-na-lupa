@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "postbuild": "node scripts/sem-ml-na-comparacao.mjs",
     "start": "next start",
     "amazon:sync": "node scripts/amazon-sync.mjs",
     "amazon:simular": "node scripts/amazon-sync.mjs --simular",

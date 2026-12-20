@@ -6,7 +6,7 @@ import { categorias, categoria as buscar } from "@/lib/categorias";
 import { conteudoDaCategoria } from "@/lib/conteudo";
 import { recortesDaCategoria, produtosDoRecorte } from "@/lib/recortes";
 import { produtosDaCategoria, camposDa } from "@/lib/produtos";
-import { tituloSeo, ogImagem } from "@/lib/site";
+import { tituloSeo, ogImagem, paraComparacao } from "@/lib/site";
 import { JsonLd, schemaCategoria, schemaBreadcrumb } from "@/lib/schema";
 import { Buscador } from "@/components/buscador";
 
@@ -110,7 +110,7 @@ export default async function PaginaCategoria({ params }: Params) {
       {produtos.length > 0 && (
         <>
           <Buscador
-            produtos={produtos}
+            produtos={produtos.map(paraComparacao)}
             campos={camposDa(c.slug)}
             categoria={c.slug}
           />

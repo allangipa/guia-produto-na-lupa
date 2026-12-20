@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { categorias, categoria as buscar } from "@/lib/categorias";
 import { produtosDaCategoria, camposDa } from "@/lib/produtos";
-import { tituloSeo, ogImagem } from "@/lib/site";
+import { tituloSeo, ogImagem, paraComparacao } from "@/lib/site";
 import { Comparador } from "@/components/comparador";
 
 type Params = { params: Promise<{ categoria: string }> };
@@ -99,7 +99,7 @@ export default async function PaginaComparar({ params }: Params) {
       )}
 
       <Comparador
-        produtos={produtos}
+        produtos={produtos.map(paraComparacao)}
         campos={camposDa(c.slug)}
         categoria={c.slug}
       />
