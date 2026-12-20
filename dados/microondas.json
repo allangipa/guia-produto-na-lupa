@@ -224,12 +224,12 @@
     "modelo": "ME23B",
     "categoria": "microondas",
     "resumo": "O mesmo ME23 em branco — e a ficha dele traz três medidas que não fecham com as do irmão prateado, apesar de a Electrolux descrever os dois como o mesmo produto.",
-    "atualizadoEm": "2026-09-18",
+    "atualizadoEm": "2026-12-20",
     "specs": {
       "tipoInstalacao": "Bancada",
       "capacidadeTotalL": 23,
       "capacidadeUtilL": null,
-      "potenciaW": null,
+      "potenciaW": 1100,
       "niveisPotencia": null,
       "grill": null,
       "receitasPreProgramadas": null,
@@ -253,8 +253,8 @@
         "titulo": "Electrolux ME23B Efficient — página oficial da Electrolux",
         "url": "https://loja.electrolux.com.br/me23b-me23b-forno-micr-bra-127-60/p",
         "tipo": "fabricante",
-        "oQueSaiuDaqui": "Capacidade total de 23 L, 49,4 cm de largura, 31,3 cm de altura e 35,2 cm de profundidade, instalação de bancada e classificação energética A. Esta página é a mais pobre das três do mesmo modelo: não traz potência, peso, prato, trava nem garantia. As medidas publicadas aqui são as mesmas que as outras páginas da Electrolux dão como medidas da embalagem do ME23 — a ficha reproduz o que esta página declara como medida do produto. A Electrolux publica capacidade total, tipo de instalação, classificação energética, medidas do produto e da embalagem separadas, peso e diâmetro do prato quando existe — e não publica volume útil nem níveis de potência em nenhum modelo.",
-        "consultadaEm": "2026-09-18"
+        "oQueSaiuDaqui": "Capacidade total de 23 L, 49,4 cm de largura, 31,3 cm de altura e 35,2 cm de profundidade, instalação de bancada e classificação energética A. Esta página é a mais pobre das três do mesmo modelo: não traz peso, prato, trava nem garantia. Potência de 1100 W, num valor só, sem dizer se é o consumo da tomada ou a potência que chega ao alimento. A página também traz um campo \"Potências\" com a faixa \"900-1300W\", que é filtro da loja e não valor do produto. Na consulta de 18/09/2026 a página não trazia a potência, e o campo ficou vazio na ficha até a releitura de 20/12/2026, quando a página passou a declarar \"Potência 1100W\". As medidas publicadas aqui são as mesmas que as outras páginas da Electrolux dão como medidas da embalagem do ME23 — a ficha reproduz o que esta página declara como medida do produto. A Electrolux publica capacidade total, tipo de instalação, classificação energética, medidas do produto e da embalagem separadas, peso e diâmetro do prato quando existe — e não publica volume útil nem níveis de potência em nenhum modelo.",
+        "consultadaEm": "2026-12-20"
       },
       {
         "id": "amazon-B0B8KWNK12",
@@ -279,12 +279,12 @@
     "modelo": "ME23P",
     "categoria": "microondas",
     "resumo": "A ficha mais completa da Electrolux na categoria: é a única dela que declara painel, display, prato giratório e grill — e diz que grill não tem.",
-    "atualizadoEm": "2026-09-18",
+    "atualizadoEm": "2026-12-20",
     "specs": {
       "tipoInstalacao": "Bancada",
       "capacidadeTotalL": 23,
       "capacidadeUtilL": null,
-      "potenciaW": null,
+      "potenciaW": 1100,
       "niveisPotencia": null,
       "grill": false,
       "receitasPreProgramadas": null,
@@ -308,8 +308,8 @@
         "titulo": "Electrolux ME23P Efficient — página oficial da Electrolux",
         "url": "https://loja.electrolux.com.br/micro-ondas-electrolux-preto-23l-efficient-me23p/p",
         "tipo": "fabricante",
-        "oQueSaiuDaqui": "Capacidade total de 23 L, 46,1 × 29 × 35,2 cm, prato giratório de 27,0 cm, painel eletrônico com display digital, sem grill, trava de segurança, 127 V/220 V, 11,2 kg e classificação energética A. É a única página de micro-ondas da Electrolux que declara o tipo de painel e o grill. Não publica potência, volume útil, níveis nem garantia. A Electrolux publica capacidade total, tipo de instalação, classificação energética, medidas do produto e da embalagem separadas, peso e diâmetro do prato quando existe — e não publica volume útil nem níveis de potência em nenhum modelo.",
-        "consultadaEm": "2026-09-18"
+        "oQueSaiuDaqui": "Capacidade total de 23 L, 46,1 × 29 × 35,2 cm, prato giratório de 27,0 cm, painel eletrônico com display digital, sem grill, trava de segurança, 127 V/220 V, 11,2 kg e classificação energética A. É a única página de micro-ondas da Electrolux que declara o tipo de painel e o grill. Não publica volume útil, níveis nem garantia. Potência de 1100 W, num valor só, sem dizer se é o consumo da tomada ou a potência que chega ao alimento. A página também traz um campo \"Potências\" com a faixa \"900-1300W\", que é filtro da loja e não valor do produto. Na consulta de 18/09/2026 a página não trazia a potência, e o campo ficou vazio na ficha até a releitura de 20/12/2026, quando a página passou a declarar \"Potência 1100W\". Na releitura de 20/12/2026 a página mostrava o produto como indisponível. A Electrolux publica capacidade total, tipo de instalação, classificação energética, medidas do produto e da embalagem separadas, peso e diâmetro do prato quando existe — e não publica volume útil nem níveis de potência em nenhum modelo.",
+        "consultadaEm": "2026-12-20"
       },
       {
         "id": "amazon-B0B8LCYYX7",
@@ -334,12 +334,12 @@
     "modelo": "ME36S",
     "categoria": "microondas",
     "resumo": "Trinta e seis litros de caixa, o maior da categoria — e nenhuma informação sobre quanto disso é aproveitável.",
-    "atualizadoEm": "2026-09-18",
+    "atualizadoEm": "2026-12-20",
     "specs": {
       "tipoInstalacao": "Bancada",
       "capacidadeTotalL": 36,
       "capacidadeUtilL": null,
-      "potenciaW": null,
+      "potenciaW": 1600,
       "niveisPotencia": null,
       "grill": null,
       "receitasPreProgramadas": null,
@@ -363,8 +363,8 @@
         "titulo": "Electrolux ME36S Efficient — página oficial da Electrolux",
         "url": "https://loja.electrolux.com.br/micro-ondas-electrolux-prata-36l-efficient-me36s/p",
         "tipo": "fabricante",
-        "oQueSaiuDaqui": "Capacidade total de 36 L, 52 cm de largura, 32 cm de altura e 41 cm de profundidade, 15,2 kg, prato giratório, trava de segurança, display digital, instalação de bancada e classificação energética A. Não publica potência, volume útil, diâmetro do prato, níveis nem garantia. A Electrolux publica capacidade total, tipo de instalação, classificação energética, medidas do produto e da embalagem separadas, peso e diâmetro do prato quando existe — e não publica volume útil nem níveis de potência em nenhum modelo.",
-        "consultadaEm": "2026-09-18"
+        "oQueSaiuDaqui": "Capacidade total de 36 L, 52 cm de largura, 32 cm de altura e 41 cm de profundidade, 15,2 kg, prato giratório, trava de segurança, display digital, instalação de bancada e classificação energética A. Não publica volume útil, diâmetro do prato, níveis nem garantia. Potência de 1600 W, num valor só, sem dizer se é o consumo da tomada ou a potência que chega ao alimento. A página também traz um campo \"Potências\" com a faixa \"1400-1650W\", que é filtro da loja e não valor do produto. Na consulta de 18/09/2026 a página não trazia a potência, e o campo ficou vazio na ficha até a releitura de 20/12/2026, quando a página passou a declarar \"Potência 1600W\". A Electrolux publica capacidade total, tipo de instalação, classificação energética, medidas do produto e da embalagem separadas, peso e diâmetro do prato quando existe — e não publica volume útil nem níveis de potência em nenhum modelo.",
+        "consultadaEm": "2026-12-20"
       },
       {
         "id": "amazon-B0B8P4QTSD",
@@ -389,12 +389,12 @@
     "modelo": "MT30S",
     "categoria": "microondas",
     "resumo": "Vinte litros e 9,83 kg — o mais leve desta lista. É um dos poucos Electrolux que declara prazo de garantia: um ano.",
-    "atualizadoEm": "2026-09-18",
+    "atualizadoEm": "2026-12-20",
     "specs": {
       "tipoInstalacao": "Bancada",
       "capacidadeTotalL": 20,
       "capacidadeUtilL": null,
-      "potenciaW": null,
+      "potenciaW": 1300,
       "niveisPotencia": null,
       "grill": false,
       "receitasPreProgramadas": null,
@@ -417,8 +417,8 @@
         "titulo": "Electrolux MT30S — página oficial da Electrolux",
         "url": "https://loja.electrolux.com.br/micro-ondas-tira-odor-electrolux-mt30s/p",
         "tipo": "fabricante",
-        "oQueSaiuDaqui": "Capacidade total de 20 L, 45,8 cm de largura, 26,25 cm de altura e 34,8 cm de profundidade, 9,83 kg, sem grill, display digital, instalação de bancada, classificação energética A e garantia do produto de 1 ano. Não publica potência, volume útil, prato nem níveis. A Electrolux publica capacidade total, tipo de instalação, classificação energética, medidas do produto e da embalagem separadas, peso e diâmetro do prato quando existe — e não publica volume útil nem níveis de potência em nenhum modelo.",
-        "consultadaEm": "2026-09-18"
+        "oQueSaiuDaqui": "Capacidade total de 20 L, 45,8 cm de largura, 26,25 cm de altura e 34,8 cm de profundidade, 9,83 kg, sem grill, display digital, instalação de bancada, classificação energética A e garantia do produto de 1 ano. Não publica volume útil, prato nem níveis. Potência de 1300 W, num valor só, sem dizer se é o consumo da tomada ou a potência que chega ao alimento. A página também traz um campo \"Potências\" com a faixa \"900-1300W\", que é filtro da loja e não valor do produto. Na consulta de 18/09/2026 a página não trazia a potência, e o campo ficou vazio na ficha até a releitura de 20/12/2026, quando a página passou a declarar \"Potência 1300W\". A Electrolux publica capacidade total, tipo de instalação, classificação energética, medidas do produto e da embalagem separadas, peso e diâmetro do prato quando existe — e não publica volume útil nem níveis de potência em nenhum modelo.",
+        "consultadaEm": "2026-12-20"
       },
       {
         "id": "amazon-B079Y3MLSP",
