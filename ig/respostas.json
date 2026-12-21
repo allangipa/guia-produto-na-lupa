@@ -12,6 +12,9 @@
    "texto": "Oi! O link está na bio: lá estão a ficha completa e o botão da loja. Comprando por ele, você paga o mesmo preço e o site recebe uma comissão."
   }
  ],
- "respondidos": [],
+ "respondidos": [
+  {"id": "18119096012169859", "post": "https://www.instagram.com/reel/Dg0wqdeBnXS/", "regra": "preco", "em": "2026-12-21T15:12:00Z"},
+  {"id": "18396549565163320", "post": "https://www.instagram.com/reel/DglT256T-QO/", "regra": "link", "em": "2026-12-21T15:12:00Z"}
+ ],
  "para_o_dono": []
 }
