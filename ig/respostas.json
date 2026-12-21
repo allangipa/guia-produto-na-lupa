@@ -1,0 +1,17 @@
+{
+ "aprovado_em": "2026-12-20",
+ "regras": [
+  {
+   "nome": "preco",
+   "palavras": ["valor", "preco", "quanto custa", "quanto ta", "quanto e", "quanto sai", "quanto fica", "qto", "qnt"],
+   "texto": "Oi! O preço muda todo dia nas lojas, então a gente não fixa valor aqui. O de hoje está no link da bio, na página deste produto."
+  },
+  {
+   "nome": "link",
+   "palavras": ["eu quero", "quero", "link", "onde compra", "onde comprar", "onde acho", "onde encontro"],
+   "texto": "Oi! O link está na bio: lá estão a ficha completa e o botão da loja. Comprando por ele, você paga o mesmo preço e o site recebe uma comissão."
+  }
+ ],
+ "respondidos": [],
+ "para_o_dono": []
+}
