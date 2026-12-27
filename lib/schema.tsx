@@ -13,6 +13,16 @@ const EDITORA = {
 };
 
 /**
+ * Caminhos de imagem do site em URL absoluta, sem repetição e sem vazio.
+ * Imagem que não existe não entra: melhor nenhuma que uma URL com 404.
+ */
+function urlsDeImagem(srcs: (string | undefined)[]): string[] {
+  return [...new Set(srcs.filter((x): x is string => !!x))].map((x) =>
+    x.startsWith("http") ? x : `${site.url}${x}`,
+  );
+}
+
+/**
  * Análise: `Article`, desde 15/12/2026. Até ali era `Product` + `Review` com
  * `reviewRating` (a nota editorial de 0 a 10), que o Google podia mostrar como
  * estrelas no resultado.
@@ -31,7 +41,8 @@ const EDITORA = {
  * das páginas de categoria e de comparativo: todo Product declarado é
  * validado e cobrado de preço ou nota. Nada de `aggregateRating`.
  */
-export function schemaReview(r: Review) {
+export function schemaReview(r: Review, imagens: (string | undefined)[] = []) {
+  const image = urlsDeImagem([r.produto.imagem?.src, ...imagens]);
   return {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -40,9 +51,9 @@ export function schemaReview(r: Review) {
     datePublished: r.publicadoEm,
     dateModified: r.atualizadoEm,
     mainEntityOfPage: `${site.url}/reviews/${r.slug}/`,
-    ...(r.produto.imagem
-      ? { image: `${site.url}${r.produto.imagem.src}` }
-      : {}),
+    // A foto vem do frontmatter ou, na falta (as 51 análises até 27/12/2026),
+    // do cartão de compartilhamento e da foto da base, passados pela página.
+    ...(image.length ? { image } : {}),
     // Autoria é da publicação, não de uma pessoa: ninguém aqui teve o produto
     // na mão, e assinar com nome próprio sugeriria experiência que não houve.
     author: { "@type": "Organization", name: site.editor.nome, url: site.url },
@@ -81,7 +92,10 @@ export function schemaComparativo(c: {
   atualizadoEm: string;
   concorrentes: { nome: string; marca: string; linhaResumo: string; imagem?: { src: string } }[];
   fontes?: { titulo: string; url: string }[];
-}) {
+}, imagens: (string | undefined)[] = []) {
+  // Desde 27/12/2026: a foto dos produtos comparados (da base), que é a mesma
+  // da tela. Só imagem; continua sem Product, Review ou nota.
+  const image = urlsDeImagem(imagens);
   return {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -90,6 +104,8 @@ export function schemaComparativo(c: {
     datePublished: c.publicadoEm,
     dateModified: c.atualizadoEm,
     mainEntityOfPage: `${site.url}/comparativos/${c.slug}/`,
+    ...(image.length ? { image } : {}),
+    inLanguage: "pt-BR",
     // Autoria da publicação, não de pessoa: ninguém aqui teve o produto na mão.
     author: { "@type": "Organization", name: site.editor.nome, url: site.url },
     publisher: EDITORA,

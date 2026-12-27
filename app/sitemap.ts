@@ -38,6 +38,14 @@ const imgs = (...fotos: ({ src: string } | undefined)[]) => {
   return srcs.length ? { images: srcs } : {};
 };
 
+/*
+ * `lastModified` só onde existe uma data real de mudança (`atualizadoEm` de
+ * ficha, guia, análise e comparativo). Até 27/12/2026 as páginas fixas, as
+ * categorias e as listas levavam `new Date()`: a data do build, que mudava a
+ * cada push sem a página mudar. O Google deixa de confiar no lastmod de um
+ * site que faz isso, inclusive nas páginas em que ele é verdadeiro. Sem data
+ * confiável, melhor nenhuma.
+ */
 export default function sitemap(): MetadataRoute.Sitemap {
   const fixas = [
     "",
@@ -55,12 +63,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/sobre",
     "/contato",
     "/privacidade",
-  ].map(
-    (rota) => ({
-      url: u(rota),
-      lastModified: new Date(),
-    }),
-  );
+  ].map((rota) => ({ url: u(rota) }));
 
   const cats = categorias
     .filter((c) => {
@@ -72,7 +75,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         produtosDaCategoria(c.slug).length
       );
     })
-    .map((c) => ({ url: u(`/categorias/${c.slug}`), lastModified: new Date() }));
+    .map((c) => ({ url: u(`/categorias/${c.slug}`) }));
 
   // Uma página de comparação por categoria com base preenchida. As combinações
   // ficam na query string, que o Google não indexa como páginas separadas.
@@ -107,10 +110,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
-  const listas = recortes.map((r) => ({
-    url: u(`/listas/${r.slug}`),
-    lastModified: new Date(),
-  }));
+  const listas = recortes.map((r) => ({ url: u(`/listas/${r.slug}`) }));
 
   return [...fixas, ...cats, ...fichas, ...conteudo, ...listas];
 }

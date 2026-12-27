@@ -208,6 +208,14 @@ Console: quase toda busca que traz o site é "modelo + ficha técnica"):
   ventiladores. Os outros 18 ficaram como estavam e são o controle. **Medir no
   início de dezembro junto com o das análises.**
 
+  **Ano tirado dos títulos em 27/12/2026, por manutenção, não como troca de
+  teste.** Sete `tituloCurto` diziam "2026" e iam parecer velhos no Google
+  em 01/01: airfryers, lavaloucas, microondas, sanduicheiras, smartwatches e
+  torradeiras (controle) e qual-iphone-2026 (teste; ali saiu também da
+  `descricao`, e o H1 continua "a linha de 2026", que é fato). Não virou
+  2027 porque os guias não foram relidos para 2027. A URL do iPhone ficou.
+  Na leitura de janeiro, separar antes e depois de 27/12 nesses sete.
+
   **URL sem barra no JSON-LD, corrigido em 07/11/2026.** O BreadcrumbList de
   toda página e o WebPage do simulador declaravam a URL sem a barra final, e
   o Search Console mostrava 92 páginas nos dois endereços, dividindo

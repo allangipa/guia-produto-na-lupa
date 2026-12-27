@@ -91,7 +91,12 @@ export default async function PaginaReview({ params }: Params) {
 
   return (
     <article className="mx-auto max-w-[var(--largura-prosa)] px-5 py-12">
-      <JsonLd data={schemaReview(r)} />
+      <JsonLd
+        data={schemaReview(r, [
+          cartaoOg(r.slug),
+          fotoDaBase([r.produto.lojas], [r.produto.nome])?.src,
+        ])}
+      />
       {perguntasDaAnalise(r).length ? <JsonLd data={schemaPerguntas(perguntasDaAnalise(r))} /> : null}
       <JsonLd
         data={schemaBreadcrumb([

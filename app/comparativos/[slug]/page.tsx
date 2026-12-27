@@ -125,7 +125,12 @@ export default async function PaginaComparativo({ params }: Params) {
 
   return (
     <article className="mx-auto max-w-[var(--largura-prosa)] px-5 py-12">
-      <JsonLd data={schemaComparativo(c)} />
+      <JsonLd
+        data={schemaComparativo(c, [
+          c.imagem?.src,
+          ...c.concorrentes.map((p) => (p.imagem ?? fotoDaBase([p.lojas], [p.nome]))?.src),
+        ])}
+      />
       {c.perguntas?.length ? <JsonLd data={schemaPerguntas(c.perguntas)} /> : null}
       <JsonLd
         data={schemaBreadcrumb([
