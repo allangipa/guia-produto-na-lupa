@@ -533,5 +533,121 @@
       "credito": "Imagem: Electrolux",
       "origem": "https://loja.electrolux.com.br/geladeira-refrigerador-degelo-pratico-240l-cycle-defrost-branco-re31-electrolux/p"
     }
+  },
+  {
+    "slug": "electrolux-if41s",
+    "nome": "Electrolux IF41S AutoSense",
+    "marca": "Electrolux",
+    "modelo": "IF41S",
+    "categoria": "geladeiras",
+    "resumo": "Duplex Frost Free inverter de 380 litros em inox look: 286 no refrigerador e 94 no freezer, 24,9 kWh por mês e faixa A. O campo de ruído publica 461 dB, que não existe.",
+    "atualizadoEm": "2026-12-27",
+    "specs": {
+      "tipo": "Duplex (2 portas)",
+      "portas": 2,
+      "degelo": "Frost Free",
+      "capacidadeTotalL": 380,
+      "capacidadeGeladeiraL": 286,
+      "capacidadeFreezerL": 94,
+      "consumoKwhMes": 24.9,
+      "classificacaoEnergetica": "A",
+      "niveisTemperatura": null,
+      "painel": "Sem painel digital",
+      "alarmePortaAberta": true,
+      "nivelRuidoDb": null,
+      "tensao": "127 V ou 220 V",
+      "pesoKg": 52,
+      "dimensoesMm": "604 × 1769 × 712",
+      "garantiaMeses": 12
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0GYB5D8FQ"
+    },
+    "fontes": [
+      {
+        "id": "electrolux-if41s-oficial",
+        "titulo": "Electrolux IF41S — página oficial da Electrolux",
+        "url": "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-380l-autosense-inverter-duplex-inox-look--if41s-/p",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Duplex de 2 portas, Frost Free, compressor inverter, capacidade líquida total de 380 L com 286 L de refrigerador e 94 L de freezer (brutas de 291 e 108 L), consumo de 24,9 kWh/mês, classificação energética A, faixa do freezer de -15 a -23 °C e do refrigerador de 2 a 8 °C, alarme de porta aberta e de temperatura, função turbo freezer, sem painel digital, gás R600a, porta inox look com gabinete branco, 60,4 × 176,9 × 71,2 cm (L × A × P), 52 kg sem embalagem, 127 V ou 220 V, 60 Hz e garantia de 12 meses. O nível de ruído publicado não entrou: ver a divergência. A economia de até 35% de energia do texto é comparação interna da Electrolux com o DFN41, sem inverter.",
+        "consultadaEm": "2026-12-27"
+      },
+      {
+        "id": "amazon-B0GYB5D8FQ",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0GYB5D8FQ",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma o modelo pelo código, na lista de mais vendidos da Amazon Brasil consultada em 27/12/2026. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-27"
+      }
+    ],
+    "divergencias": [
+      {
+        "campo": "nivelRuidoDb",
+        "fonteAdotada": "Electrolux",
+        "valorDivergente": "461 dB",
+        "fonteDivergente": "Electrolux",
+        "observacao": "A página publica \"Nível de ruído (dB): 461 dB\". Uma geladeira de 461 dB não existe. É o mesmo erro do IF44 e do IF44S, que publicam 463 dB; provavelmente falta uma vírgula. O campo ficou em branco."
+      }
+    ]
+  },
+  {
+    "slug": "electrolux-if44s",
+    "nome": "Electrolux IF44S AutoSense",
+    "marca": "Electrolux",
+    "modelo": "IF44S",
+    "categoria": "geladeiras",
+    "resumo": "Duplex Frost Free inverter de 400 litros em inox look, com 114 no freezer, 25,9 kWh por mês e faixa A. A página não diz quantos litros ficam no refrigerador.",
+    "atualizadoEm": "2026-12-27",
+    "specs": {
+      "tipo": "Duplex (2 portas)",
+      "portas": 2,
+      "degelo": "Frost Free",
+      "capacidadeTotalL": 400,
+      "capacidadeGeladeiraL": null,
+      "capacidadeFreezerL": 114,
+      "consumoKwhMes": 25.9,
+      "classificacaoEnergetica": "A",
+      "niveisTemperatura": null,
+      "painel": "Sem painel digital",
+      "alarmePortaAberta": true,
+      "nivelRuidoDb": null,
+      "tensao": "127 V ou 220 V",
+      "pesoKg": 53,
+      "dimensoesMm": "604 × 1835 × 712",
+      "garantiaMeses": 12
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0GXX6MXLL"
+    },
+    "fontes": [
+      {
+        "id": "electrolux-if44s-oficial",
+        "titulo": "Electrolux IF44S — página oficial da Electrolux",
+        "url": "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-400l-autosense-inverter-duplex-inox-look--if44s-/p",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Duplex de 2 portas, Frost Free, compressor inverter, capacidade líquida total de 400 L e 114 L de freezer (bruta de 128 L), consumo de 25,9 kWh/mês, classificação energética A, faixa do freezer de -15 a -23 °C e do refrigerador de 2 a 8 °C, alarme de porta aberta, função turbo freezer, sem painel digital, porta inox look com gabinete branco, 60,4 × 183,5 × 71,2 cm (L × A × P), 53 kg sem embalagem, 127 V ou 220 V, 60 Hz e garantia de 12 meses. **Não publica a capacidade do refrigerador**, bruta nem líquida, que a página do IF41S traz. O nível de ruído publicado não entrou: ver a divergência.",
+        "consultadaEm": "2026-12-27"
+      },
+      {
+        "id": "amazon-B0GXX6MXLL",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0GXX6MXLL",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma o modelo pelo código, na lista de mais vendidos da Amazon Brasil consultada em 27/12/2026. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-27"
+      }
+    ],
+    "divergencias": [
+      {
+        "campo": "nivelRuidoDb",
+        "fonteAdotada": "Electrolux",
+        "valorDivergente": "463 dB",
+        "fonteDivergente": "Electrolux",
+        "observacao": "A página publica \"Nível de ruído (dB): 463 dB\", o mesmo número da página do IF44 branco. Uma geladeira de 463 dB não existe; provavelmente falta uma vírgula. O campo ficou em branco."
+      }
+    ]
   }
 ]

@@ -606,5 +606,61 @@
       "credito": "Imagem: Philco",
       "origem": "https://www.philco.com.br/lava-loucas-pll10-127v-056151017/p"
     }
+  },
+  {
+    "slug": "electrolux-ls08e",
+    "nome": "Electrolux LS08E",
+    "marca": "Electrolux",
+    "modelo": "LS08E",
+    "categoria": "lavaloucas",
+    "resumo": "Oito serviços em inox, com cesto de talheres, água a 70 °C e programa Lava & Seca de 50 minutos. O campo diz 12 litros por ciclo; o texto da mesma página, 12,4.",
+    "atualizadoEm": "2026-12-27",
+    "specs": {
+      "servicos": 8,
+      "tipoInstalacao": "Bancada",
+      "consumoAguaL": 12,
+      "consumoEnergiaKwh": null,
+      "classificacaoEnergetica": null,
+      "programas": 5,
+      "temperaturaMaxC": 70,
+      "cestoTalheres": true,
+      "travaPainel": true,
+      "painel": "Display digital",
+      "tensao": "127 V ou 220 V",
+      "pesoKg": 21.8,
+      "dimensoesMm": "550 × 609 × 500",
+      "garantiaMeses": 12
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0FH5VGDQC"
+    },
+    "fontes": [
+      {
+        "id": "electrolux-ls08e-oficial",
+        "titulo": "Electrolux LS08E — página oficial da Electrolux",
+        "url": "https://loja.electrolux.com.br/lava-louca-electrolux-8-servicos-inox-com-programa-lava-e-seca-50---ls08e-/p",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Capacidade de 8 serviços, consumo de água de 12 L por ciclo no campo da ficha (o texto da página diz 12,4 L), cinco itens no campo Programas (Lava & Seca 50', Eco, Adiar início, Delicado e Express 30'), funções Higienizar louça a 70 °C e Pré-lavar no texto, cesto para talheres, trava do painel, display digital com o tempo restante (no texto), adiar início em até 24 horas, 2 pulverizadores, 55 × 60,9 × 50 cm (L × A × P), 21,8 kg sem embalagem e 25,8 kg com ela, potência de 780 W em 127 V e 1.400 W em 220 V, versões de 127 V e de 220 V e garantia de 1 ano. O texto diz que ela é compacta e \"tem o tamanho certo para ficar sobre a bancada\"; não há campo de tipo de instalação. **Não publica consumo de energia nem classificação energética.**",
+        "consultadaEm": "2026-12-27"
+      },
+      {
+        "id": "amazon-B0FH5VGDQC",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0FH5VGDQC",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma o modelo pelo código, na lista de mais vendidos da Amazon Brasil consultada em 27/12/2026. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-27"
+      }
+    ],
+    "divergencias": [
+      {
+        "campo": "consumoAguaL",
+        "fonteAdotada": "electrolux-ls08e-oficial",
+        "valorDivergente": "12,4 L",
+        "fonteDivergente": "electrolux-ls08e-oficial",
+        "observacao": "O campo \"Consumo de água (L/ciclo)\" traz **12**. O texto da mesma página diz que, \"em um ciclo de lavagem, o produto consome apenas 12,4L de água\". A ficha usa o campo e registra o texto aqui."
+      }
+    ]
   }
 ]
