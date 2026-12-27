@@ -16,6 +16,13 @@ Quem pergunta preço ou pede o link recebe o texto aprovado da regra (`regras`),
 por comentário; o id vai para `respondidos`. Os outros comentários vão para `para_o_dono`,
 para o Allan ler. Os textos só mudam com o ok do Allan. Nunca se escreve valor em R$.
 
+Mensagem direta (aprovada em 27/12/2026): quem casa com uma das regras de
+`mensagem_direta.regras` (preço, link ou a palavra FICHA) recebe também, uma vez só, o texto
+de `mensagem_direta.texto` no direct, com `{link}` trocado pela página do produto: o permalink
+do post leva à `pasta` em `agenda.json` e daí ao `href` em `destinos.json`. A regra `ficha`
+não tem resposta pública (texto vazio): só a mensagem direta. O Instagram aceita uma mensagem
+por comentário, até 7 dias depois dele; o id vai para `dm_enviadas`.
+
 ## destinos.json: o "link da bio"
 
 A bio do Instagram aponta para https://guiaprodutonalupa.com.br/links/. Essa página lista os
