@@ -217,7 +217,30 @@
         "credito": "Imagem: Apple",
         "origem": "https://www.apple.com/br/shop/buy-iphone/iphone-17"
       }
-    ]
+    ],
+    "perguntas": [
+      {
+        "pergunta": "Quantos mAh tem a bateria do iPhone 17?",
+        "resposta": "A Apple não informa a capacidade em mAh. Declara até **30 horas de reprodução de vídeo** e 50% de carga em 20 minutos com adaptador de 40 W."
+      },
+      {
+        "pergunta": "Quantos centímetros tem o iPhone 17?",
+        "resposta": "O corpo mede **14,96 × 7,15 × 0,795 cm** (149,6 × 71,5 × 7,95 mm) e pesa 177 g, segundo a página da Apple."
+      },
+      {
+        "pergunta": "Quantos MP tem a câmera do iPhone 17?",
+        "resposta": "As câmeras traseiras têm **48 MP**, com zoom de 2x por recorte do sensor. A frontal tem 18 MP."
+      },
+      {
+        "pergunta": "Qual o tamanho da tela do iPhone 17?",
+        "resposta": "**6,3 polegadas**, 2622 × 1206, com até 120 Hz (ProMotion) e pico de 3.000 nits."
+      },
+      {
+        "pergunta": "Qual o chip e quantos GB tem o iPhone 17?",
+        "resposta": "Chip **A19**, com CPU de 6 núcleos e GPU de 5, em versões de 256 GB ou 512 GB. A Apple não informa a RAM."
+      }
+    ],
+    "perguntasDaBusca": true
   },
   {
     "slug": "iphone-air",
@@ -415,7 +438,7 @@
         "titulo": "Galaxy A17 (SM-A175F), 128 GB: página oficial na Samsung Shop Brasil",
         "url": "https://shop.samsung.com/br/galaxy-a17/p",
         "tipo": "fabricante",
-        "oQueSaiuDaqui": "Modelo SM-A175F/DS, rede 4G, tela Super AMOLED de 6,7\" 1080 × 2340, octa-core até 2,4 GHz, 4 GB de RAM e 128 GB, microSD até 2 TB, câmeras de 50 + 5 + 2 MP com estabilização óptica, frontal de 13 MP, 5.000 mAh, carga rápida de 25 W, sem carga sem fio, nano SIM com dois chips, NFC, Bluetooth 5.3, IP54, Android 15 com One UI 7.0, 164,4 × 77,9 × 7,5 mm, 192 g na tabela (o texto da mesma página diz 190 g, ver a divergência), homologação Anatel 030872500953 e 12 meses de garantia. O texto da página declara até 6 atualizações do Android e até 6 anos de atualizações de segurança. O processador não fecha: a tabela diz Samsung Exynos 1330 e o texto da mesma página diz Helio G99 Octa-Core de 6 nm (ver a divergência). A tabela não declara taxa de atualização, brilho nem versão do USB. Releitura de 15/12/2026; na consulta de 14/09 a página não trazia a rede, a RAM, o NFC nem as atualizações, e o texto não citava o Helio G99. Na releitura de 20/12/2026 a tabela continua com 192 g e o texto passou a dizer \"apenas 190g\"; a taxa de atualização segue fora da tabela e do texto, e \"90Hz\" aparece só nas palavras-chave da página.",
+        "oQueSaiuDaqui": "Modelo SM-A175F/DS, rede 4G, tela Super AMOLED de 6,7\" 1080 × 2340, octa-core até 2,4 GHz, 4 GB de RAM e 128 GB, microSD até 2 TB, câmeras de 50 + 5 + 2 MP com estabilização óptica, frontal de 13 MP, 5.000 mAh, carga rápida de 25 W, sem carga sem fio, nano SIM com dois chips, NFC, Bluetooth 5.3, IP54, Android 15 com One UI 7.0, 164,4 × 77,9 × 7,5 mm, 192 g na tabela (o texto da mesma página diz 190 g, ver a divergência), homologação Anatel 030872500953 e 12 meses de garantia. O texto da página declara até 6 atualizações do Android e até 6 anos de atualizações de segurança. O processador não fecha: a tabela diz Samsung Exynos 1330 e o texto da mesma página diz Helio G99 Octa-Core de 6 nm (ver a divergência). A tabela não declara taxa de atualização, brilho nem versão do USB. Releitura de 15/12/2026; na consulta de 14/09 a página não trazia a rede, a RAM, o NFC nem as atualizações, e o texto não citava o Helio G99. Na releitura de 20/12/2026 a tabela continua com 192 g e o texto passou a dizer \"apenas 190g\"; a taxa de atualização segue fora da tabela e do texto, e \"90Hz\" aparece só nas palavras-chave da página. Releitura de 27/12/2026, para as perguntas da ficha: a tabela declara leitor de impressão digital \"Sim\", reconhecimento facial \"Não\" e carregamento sem fio \"Não\", e a loja vende as cores azul, cinza e preto.",
         "consultadaEm": "2026-12-20"
       },
       {
@@ -450,7 +473,30 @@
         "fonteDivergente": "samsung-a17-oficial",
         "observacao": "Na releitura de 20/12/2026 a página da Samsung dá dois pesos: a tabela de especificações diz **192 g** e o texto de divulgação da mesma página diz **apenas 190g**. A ficha mantém os 192 g da tabela, que é o campo de especificação, e deixa os 190 g do texto à vista aqui."
       }
-    ]
+    ],
+    "perguntas": [
+      {
+        "pergunta": "Qual a câmera do Galaxy A17?",
+        "resposta": "Atrás são três: **50 MP** principal com estabilização óptica, 5 MP ultra-angular e 2 MP macro. A câmera frontal tem 13 MP."
+      },
+      {
+        "pergunta": "O Galaxy A17 carrega por indução?",
+        "resposta": "Não. A tabela da Samsung marca carregamento sem fio como **Não**; a carga é por cabo, com carregamento rápido de 25 W."
+      },
+      {
+        "pergunta": "Qual o tamanho da tela do Galaxy A17?",
+        "resposta": "**6,7 polegadas**, Super AMOLED em Full HD+ (2340 × 1080). O corpo mede 164,4 × 77,9 × 7,5 mm."
+      },
+      {
+        "pergunta": "Quais as cores do Galaxy A17?",
+        "resposta": "A loja oficial da Samsung vende o Galaxy A17 em **azul, cinza e preto**, na consulta de 27/12/2026."
+      },
+      {
+        "pergunta": "O Galaxy A17 tem leitor de digital?",
+        "resposta": "Sim. A Samsung declara **leitor de impressão digital**; na mesma tabela, o campo de reconhecimento facial aparece como \"Não\"."
+      }
+    ],
+    "perguntasDaBusca": true
   },
   {
     "slug": "samsung-galaxy-a57",
@@ -1447,7 +1493,7 @@
         "titulo": "Motorola Moto g17 128 GB — página oficial na loja da Motorola Brasil",
         "url": "https://www.motorola.com.br/smartphone-moto-g17-128-gb/p",
         "tipo": "fabricante",
-        "oQueSaiuDaqui": "Android 15, Helio G81 Extreme octa-core de 2,0 GHz, 4 GB de RAM, 128 GB com microSD até 1 TB, tela de 6,7\" FHD+ de 60 Hz com 1050 nits e HDR, som Dolby Atmos, câmera Sony LYTIA 600 de 50 MP f/1,8 e ultra-angular de 5 MP, frontal de 32 MP f/2,2, 5200 mAh, TurboPower 20 W na caixa, rede até 4G, dual nano SIM com entrada de microSD, Bluetooth 5.4, rádio FM, NFC, IP64, Gorilla Glass 3, 165,67 × 75,98 × 8,17 mm, 189,9 g, homologação Anatel 06783-25-00330 e 12 meses. Não declara o código XT do modelo.",
+        "oQueSaiuDaqui": "Android 15, Helio G81 Extreme octa-core de 2,0 GHz, 4 GB de RAM, 128 GB com microSD até 1 TB, tela de 6,7\" FHD+ de 60 Hz com 1050 nits e HDR, som Dolby Atmos, câmera Sony LYTIA 600 de 50 MP f/1,8 e ultra-angular de 5 MP, frontal de 32 MP f/2,2, 5200 mAh, TurboPower 20 W na caixa, rede até 4G, dual nano SIM com entrada de microSD, Bluetooth 5.4, rádio FM, NFC, IP64, Gorilla Glass 3, 165,67 × 75,98 × 8,17 mm, 189,9 g, homologação Anatel 06783-25-00330 e 12 meses. Não declara o código XT do modelo. Releitura de 27/12/2026, para as perguntas da ficha: o campo Cartão SIM descreve duas entradas de nano SIM e uma de microSD, sem menção a eSIM; o texto cita leitor digital lateral; cores roxo, rosa e azul claro.",
         "consultadaEm": "2026-09-18"
       },
       {
@@ -1464,6 +1510,21 @@
       "alt": "Motorola Moto g17 visto de frente e de costas",
       "credito": "Imagem: Motorola",
       "origem": "https://www.motorola.com.br/smartphone-moto-g17-128-gb/p"
-    }
+    },
+    "perguntas": [
+      {
+        "pergunta": "O Moto g17 tem eSIM?",
+        "resposta": "A Motorola não declara eSIM. A página descreve **duas entradas de nano SIM** e uma de cartão microSD."
+      },
+      {
+        "pergunta": "Qual a bateria do Moto g17?",
+        "resposta": "**5.200 mAh**, com carregador TurboPower de 20 W na caixa e conexão USB-C, segundo a Motorola."
+      },
+      {
+        "pergunta": "O Moto g17 é 5G?",
+        "resposta": "Não. A Motorola declara rede **até 4G** no Moto g17, que tem NFC e Bluetooth 5.4."
+      }
+    ],
+    "perguntasDaBusca": true
   }
 ]

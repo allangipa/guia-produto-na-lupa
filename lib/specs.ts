@@ -150,6 +150,13 @@ export type Produto = {
    */
   perguntasDaBusca?: boolean;
   /**
+   * As perguntas não vieram nem das buscas nem das lojas: são as dúvidas
+   * básicas de quem compara o produto, escritas para a ficha (27/12/2026).
+   * Muda só a frase de introdução, para a página não dizer que vieram das
+   * lojas. Se `perguntasDaBusca` também estiver marcado, vale a busca.
+   */
+  perguntasDaFicha?: boolean;
+  /**
    * Campos que não se aplicam a este produto, pela natureza dele — não que o
    * fabricante tenha deixado de informar.
    *

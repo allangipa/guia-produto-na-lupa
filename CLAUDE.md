@@ -885,6 +885,34 @@ build quebra acima disso, e `npx tsc` e `npm run afiliados` **não** pegam: roda
 - **Description de celular** traz o processador sem o parêntese: "tela 6,7 pol,
   bateria 5.000 mAh e processador MediaTek Helio G99".
 
+### Perguntas em 20 fichas, 27/12/2026 (P-0035)
+
+- **Por quê:** as 20 fichas que mais apareciam no Google com poucos cliques,
+  de 28/11 a 25/12/2026 (impressões / cliques / posição): lenovo-tab-10
+  171/0/9,7 · samsung-galaxy-a17 161/0/30,8 · xiaomi-redmi-pad-2 136/0/15,1 ·
+  electrolux-led17 116/0/7,3 · electrolux-maxcomfort-12000 115/1/6,6 ·
+  apple-ipad-a16 115/0/9,4 · lenovo-tab-m9 112/0/9,3 · iphone-17 104/0/44,1 ·
+  samsung-odyssey-g5-27 101/0/9,2 · samsung-galaxy-tab-a11 99/0/24,8 ·
+  philco-pfr2200p 97/0/15,6 · motorola-moto-g17 97/0/24,6 · electrolux-dc35a
+  92/0/6,9 · wap-wl-2660-turbo 82/0/7,1 · samsung-s3-24-100hz 73/0/9,0 ·
+  philco-pll10 69/1/9,3 · basike-ba-2w 65/0/13,1 · intelbras-mhdx-1308
+  64/0/20,4 · tplink-tapo-c320ws 59/1/8,6 · philips-walita-na230 57/0/9,0.
+- **`perguntasDaBusca: true`** só nas cinco fichas em que todas as perguntas
+  vieram de buscas reais do Search Console: Galaxy A17, Moto g17, iPhone 17,
+  Galaxy Tab A11 e Redmi Pad 2 (o Galaxy A07 já tinha desde 05/12).
+- **`perguntasDaFicha: true`** (campo novo) nas outras quinze: dúvidas básicas
+  escritas para a ficha. A frase de introdução diz isso, em vez de dizer que
+  vieram das lojas.
+- **Buscas sem resposta oficial, deixadas de fora:** quando o A17 e o g17
+  foram lançados, o manual da PFR2200P, o processador do A17 (a página da
+  Samsung se contradiz, ver a divergência) e a lista de câmeras da linha
+  MHDX 1008, que não tem ficha.
+- **Dado novo nas fontes** (releitura de 27/12): A17 com leitor de digital,
+  sem carga sem fio e nas cores azul, cinza e preto; g17 com duas entradas de
+  nano SIM e uma de microSD, sem menção a eSIM.
+- **Título, tituloBusca, descricaoBusca e description não mudaram:** estão em
+  medição até janeiro. Conferir em janeiro se os cliques dessas 20 subiram.
+
 ### Links internos para comparativos e listas, 05/12/2026
 
 - **Medido no build:** dos 136 comparativos, 134 não recebiam link de guia e

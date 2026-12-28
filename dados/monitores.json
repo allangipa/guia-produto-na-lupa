@@ -754,7 +754,30 @@
       "alt": "Monitor gamer Samsung Odyssey G5 de 27 polegadas visto de frente",
       "credito": "Imagem: Samsung",
       "origem": "https://shop.samsung.com/br/monitor-gamer-samsung-odyssey-g5-27-polegadas/p"
-    }
+    },
+    "perguntas": [
+      {
+        "pergunta": "Qual a resolução e a taxa do Odyssey G5 27?",
+        "resposta": "**QHD de 2560 × 1440** a até 165 Hz, em painel VA com contraste de 2.500:1 e 300 nits."
+      },
+      {
+        "pergunta": "O 1 ms do Odyssey G5 27 é GtG?",
+        "resposta": "Não. A Samsung declara **1 ms em MPRT**, uma medida diferente, e não publica o tempo em GtG."
+      },
+      {
+        "pergunta": "Quais entradas tem o Odyssey G5 27?",
+        "resposta": "Uma **DisplayPort** e uma **HDMI 2.0**. A página não declara alto-falantes nem outras portas."
+      },
+      {
+        "pergunta": "O Odyssey G5 27 tem FreeSync?",
+        "resposta": "Sim, a Samsung declara **AMD FreeSync**. HDR e cobertura sRGB não aparecem na ficha oficial."
+      },
+      {
+        "pergunta": "O Odyssey G5 27 regula a altura?",
+        "resposta": "A Samsung não declara ajuste de altura nem padrão VESA. Com a base, ele mede 616,6 × 477,4 × 272,6 mm e pesa 4,1 kg."
+      }
+    ],
+    "perguntasDaFicha": true
   },
   {
     "slug": "samsung-odyssey-g5-34",
@@ -1053,7 +1076,26 @@
       "alt": "Monitor Samsung Essential S3 de 24 polegadas visto de frente",
       "credito": "Imagem: Samsung",
       "origem": "https://shop.samsung.com/br/monitor-samsung-essential-s3-24-polegadas/p"
-    }
+    },
+    "perguntas": [
+      {
+        "pergunta": "O Samsung Essential S3 24 tem HDMI?",
+        "resposta": "Tem **uma HDMI 1.4** e uma VGA. Não tem DisplayPort, segundo a tabela da Samsung."
+      },
+      {
+        "pergunta": "Qual a taxa de atualização do Samsung Essential S3 24?",
+        "resposta": "**Até 100 Hz**, em painel IPS Full HD (1920 × 1080) com 5 ms GtG e 250 nits típicos."
+      },
+      {
+        "pergunta": "O Samsung Essential S3 24 tem alto-falante?",
+        "resposta": "Não. A Samsung declara que o monitor **não tem alto-falante**; o som sai pelo computador ou por caixa externa."
+      },
+      {
+        "pergunta": "Dá para pendurar o Samsung Essential S3 24 na parede?",
+        "resposta": "Sim, ele segue o padrão **VESA 100 × 100 mm**. O suporte que vem com ele não ajusta a altura."
+      }
+    ],
+    "perguntasDaFicha": true
   },
   {
     "slug": "samsung-s4-24",

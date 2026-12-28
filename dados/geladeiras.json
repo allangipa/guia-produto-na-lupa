@@ -476,7 +476,30 @@
       "alt": "Geladeira Electrolux DC35A branca de duas portas, vista de frente",
       "credito": "Imagem: Electrolux",
       "origem": "https://loja.electrolux.com.br/geladeira-refrigerador-cycle-defrost-260l-branco-dc35a-electrolux/p"
-    }
+    },
+    "perguntas": [
+      {
+        "pergunta": "A geladeira Electrolux DC35A é frost free?",
+        "resposta": "Não. A Electrolux declara degelo **Cycle Defrost** na DC35A, que também não tem painel eletrônico nem alarme de porta."
+      },
+      {
+        "pergunta": "Quantos litros tem a Electrolux DC35A?",
+        "resposta": "**260 litros** no total: 207 L líquidos de refrigerador (211 L brutos) e 53 L de freezer."
+      },
+      {
+        "pergunta": "Quanto a Electrolux DC35A gasta de energia?",
+        "resposta": "A Electrolux declara **28,5 kWh por mês**. A classificação de eficiência não aparece na página."
+      },
+      {
+        "pergunta": "A Electrolux DC35A é bivolt?",
+        "resposta": "A página escreve **127 V/220 V** sem dizer se é bivolt ou se são versões separadas. Confira no anúncio."
+      },
+      {
+        "pergunta": "Qual o tamanho da Electrolux DC35A?",
+        "resposta": "**54,8 × 161,9 × 61,3 cm** e 49 kg, segundo a Electrolux, que publica à parte o peso com embalagem."
+      }
+    ],
+    "perguntasDaFicha": true
   },
   {
     "slug": "electrolux-re31",

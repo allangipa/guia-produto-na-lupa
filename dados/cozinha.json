@@ -275,7 +275,26 @@
         "oQueSaiuDaqui": "Versão 127 V, painel digital com 9 funções predefinidas, 37 × 32,7 × 37,6 cm, 7,05 kg, peças que não vão na lava-louças, 12 meses de garantia e itens inclusos: cesto, duas assadeiras perfuradas e bandeja coletora.",
         "consultadaEm": "2026-09-14"
       }
-    ]
+    ],
+    "perguntas": [
+      {
+        "pergunta": "O que é a Philco Air Fryer Oven PFR2200P?",
+        "resposta": "Uma fritadeira sem óleo em formato de **forno, com porta frontal**, de 12 litros e 1800 W, com 9 funções predefinidas no painel de toque."
+      },
+      {
+        "pergunta": "Qual a temperatura da Philco PFR2200P?",
+        "resposta": "De **80 a 200 graus**, regulada no controle digital de toque, com timer e cesto antiaderente removível."
+      },
+      {
+        "pergunta": "A Philco PFR2200P é 127 V ou 220 V?",
+        "resposta": "A Philco vende **uma versão de 127 V e outra de 220 V**. Esta ficha é a de 127 V; confira a tensão antes de comprar."
+      },
+      {
+        "pergunta": "Qual o tamanho da Philco PFR2200P?",
+        "resposta": "**37 × 32,7 × 37,6 cm** (profundidade, largura e altura) e 7,05 kg, de acordo com a Philco."
+      }
+    ],
+    "perguntasDaFicha": true
   },
   {
     "slug": "philco-paf40a",
@@ -439,7 +458,30 @@
         "credito": "Imagem: Philips Walita",
         "origem": "https://www.walita.com.br/fritadeira-airfryer-digital-serie-2000-xl-philips-walita-preta-1700w-na230-na230_00/p"
       }
-    ]
+    ],
+    "perguntas": [
+      {
+        "pergunta": "Qual a capacidade da Airfryer Walita NA230?",
+        "resposta": "**6,2 litros**, e a Walita indica para 1 a 6 pessoas. Batata frita, no máximo 0,8 kg por vez."
+      },
+      {
+        "pergunta": "A Walita NA230 é 110 V ou 220 V?",
+        "resposta": "Esta ficha é a versão de **110 V**, que pede tomada de 20 A, segundo a Walita. O cabo de força tem 80 cm."
+      },
+      {
+        "pergunta": "As peças da Walita NA230 vão na lava-louças?",
+        "resposta": "Sim, a Walita declara que as **peças removíveis** podem ir na lava-louças, e a cuba tem visor para acompanhar o preparo."
+      },
+      {
+        "pergunta": "Quantas funções tem a Airfryer Walita NA230?",
+        "resposta": "**8 predefinições** e a função manter aquecido, no display de toque. Os 13 modos de alguns anúncios não aparecem na página da Walita."
+      },
+      {
+        "pergunta": "Qual a garantia da Walita NA230?",
+        "resposta": "A Walita declara **2 anos** de garantia na página oficial da Airfryer Série 2000 NA230/00."
+      }
+    ],
+    "perguntasDaFicha": true
   },
   {
     "slug": "oster-ofrt520",

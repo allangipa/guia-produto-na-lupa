@@ -542,7 +542,30 @@
    "alt": "Gravador DVR Intelbras MHDX 1308, gabinete preto de mesa",
    "credito": "Imagem: Intelbras",
    "origem": "https://www.intelbras.com/pt-br/gravador-de-video-multi-hd-com-8-canais-mhdx-1308"
-  }
+  },
+  "perguntas": [
+   {
+    "pergunta": "Quais câmeras são compatíveis com o Intelbras MHDX 1308?",
+    "resposta": "O gravador aceita câmeras **HDCVI, AHD, HDTVI, analógicas e IP**: 8 canais por cabo coaxial mais 2 canais IP."
+   },
+   {
+    "pergunta": "O MHDX 1308 grava em Full HD nos 8 canais?",
+    "resposta": "Sim, a **15 quadros por segundo**, no modo Full HD, que desliga a detecção de pessoas e os 2 canais IP a mais."
+   },
+   {
+    "pergunta": "Qual o tamanho máximo de HD do MHDX 1308?",
+    "resposta": "A Intelbras declara **uma baia para HD de até 14 TB**, na tabela comparativa de gravadores publicada em 2025."
+   },
+   {
+    "pergunta": "O MHDX 1308 detecta pessoas?",
+    "resposta": "Sim, a detecção inteligente funciona nos 8 canais quando o gravador não está no modo Full HD."
+   },
+   {
+    "pergunta": "Qual a garantia do MHDX 1308?",
+    "resposta": "**1 ano**: 90 dias de garantia legal e 9 meses contratuais. Vendido com HD, o manual dá 3 anos ao HD."
+   }
+  ],
+  "perguntasDaFicha": true
  },
  {
   "slug": "intelbras-mhdx-1316",

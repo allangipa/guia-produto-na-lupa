@@ -179,7 +179,30 @@
       "alt": "Máquina de lavar Electrolux LED17 branca, de carga superior",
       "credito": "Imagem: Electrolux",
       "origem": "https://loja.electrolux.com.br/maquina-de-lavar-17kg-electrolux-essential-care-com-cesto-inox-jet-clean-e-ultra-filter--led17-/p"
-    }
+    },
+    "perguntas": [
+      {
+        "pergunta": "Qual a capacidade da Electrolux LED17?",
+        "resposta": "**17 kg** de roupa seca por lavagem, em carga superior, com cesto de inox e 11 programas."
+      },
+      {
+        "pergunta": "Quanta água a Electrolux LED17 gasta por lavagem?",
+        "resposta": "A Electrolux declara **180 litros por ciclo**. O ciclo rápido leva 25 minutos e a centrifugação chega a 630 rpm."
+      },
+      {
+        "pergunta": "A Electrolux LED17 reaproveita a água?",
+        "resposta": "Sim. A página oficial declara a função de reaproveitamento de água e o filtro que elimina fiapos."
+      },
+      {
+        "pergunta": "Qual a classificação energética da Electrolux LED17?",
+        "resposta": "A Electrolux não informa: a página não publica a classificação do Inmetro, só o consumo de **0,52 kWh por ciclo**."
+      },
+      {
+        "pergunta": "Qual o tamanho da Electrolux LED17?",
+        "resposta": "**66,2 × 105,2 × 72,4 cm** e 46 kg, as mesmas medidas e o mesmo peso da LED15, de 15 kg."
+      }
+    ],
+    "perguntasDaFicha": true
   },
   {
     "slug": "electrolux-led13",

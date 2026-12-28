@@ -262,7 +262,22 @@
         "credito": "Imagem: Xiaomi",
         "origem": "https://www.mi.com/global/product/redmi-pad-2/specs/"
       }
-    ]
+    ],
+    "perguntas": [
+      {
+        "pergunta": "Quantas polegadas tem o Redmi Pad 2?",
+        "resposta": "**11 polegadas**, com resolução 2560 × 1600 (2,5K), até 90 Hz e 500 nits, segundo a página global da Xiaomi."
+      },
+      {
+        "pergunta": "Quais as especificações do Redmi Pad 2?",
+        "resposta": "Processador **MediaTek Helio G100-Ultra**, bateria de 9.000 mAh com carga de 18 W, quatro alto-falantes, câmeras de 8 e 5 MP e 510 g."
+      },
+      {
+        "pergunta": "O Redmi Pad 2 de 8 GB e 256 GB aceita chip?",
+        "resposta": "A versão desta ficha, de 8 GB e 256 GB, é **só Wi-Fi**. A Xiaomi vende à parte uma versão 4G, que esta ficha não cobre."
+      }
+    ],
+    "perguntasDaBusca": true
   },
   {
     "slug": "samsung-galaxy-tab-a11",
@@ -333,7 +348,22 @@
         "credito": "Imagem: Samsung",
         "origem": "https://shop.samsung.com/br/galaxy-tab-a11-wifi/p"
       }
-    ]
+    ],
+    "perguntas": [
+      {
+        "pergunta": "Qual a ficha técnica do Galaxy Tab A11?",
+        "resposta": "Tela TFT de **8,7 polegadas** (1340 × 800), MediaTek Helio G99, 4 GB de RAM, 64 GB, câmeras de 8 e 5 MP, Android 15 e 335 g."
+      },
+      {
+        "pergunta": "Qual a bateria do Galaxy Tab A11?",
+        "resposta": "**5.100 mAh**, com carregador na caixa. A Samsung marca carregamento rápido como \"não\" e não informa a potência."
+      },
+      {
+        "pergunta": "O Galaxy Tab A11 pega chip?",
+        "resposta": "A versão desta ficha é a **Wi-Fi**, sem chip. A página consultada não traz dados de versão com rede móvel."
+      }
+    ],
+    "perguntasDaBusca": true
   },
   {
     "slug": "lenovo-idea-tab",
@@ -643,7 +673,30 @@
         "credito": "Imagem: Apple",
         "origem": "https://www.apple.com/br/ipad-11/specs/"
       }
-    ]
+    ],
+    "perguntas": [
+      {
+        "pergunta": "Quantos mAh tem a bateria do iPad A16?",
+        "resposta": "A Apple não informa em mAh. Declara bateria de **28,93 Wh**, com até 10 horas de vídeo."
+      },
+      {
+        "pergunta": "O iPad A16 aceita chip?",
+        "resposta": "A versão desta ficha é **só Wi-Fi** (Wi-Fi 6). A Apple vende à parte o modelo Wi-Fi + Cellular."
+      },
+      {
+        "pergunta": "Qual o tamanho do iPad A16?",
+        "resposta": "Tela Liquid Retina de **11 polegadas**, corpo de 248,6 × 179,5 × 7 mm e 477 g na versão Wi-Fi."
+      },
+      {
+        "pergunta": "O iPad A16 funciona com Apple Pencil?",
+        "resposta": "Sim, com a **Apple Pencil (USB-C)** e a de 1ª geração, segundo a Apple. A caneta não vem na caixa."
+      },
+      {
+        "pergunta": "Quanta memória tem o iPad A16?",
+        "resposta": "Armazenamento de **128, 256 ou 512 GB**, sem cartão microSD. A Apple não publica a memória RAM."
+      }
+    ],
+    "perguntasDaFicha": true
   },
   {
     "slug": "lenovo-idea-tab-plus",
@@ -1223,7 +1276,26 @@
       "alt": "Tablet Lenovo Tab de 10,1 polegadas visto de frente",
       "credito": "Imagem: Lenovo",
       "origem": "https://www.lenovo.com/br/pt/p/tablets/android-tablets/lenovo-tab-series/lenovo-tab/zaeh0151br"
-    }
+    },
+    "perguntas": [
+      {
+        "pergunta": "Qual o tamanho da tela do Lenovo Tab 10.1?",
+        "resposta": "A tela tem **10,1 polegadas**, com resolução 1920 × 1200 (WUXGA) em painel WVA e 400 nits de brilho, segundo a Lenovo."
+      },
+      {
+        "pergunta": "O Lenovo Tab 10.1 aceita chip de celular?",
+        "resposta": "Não nesta versão. A Lenovo declara conexão **só por Wi-Fi** (Wi-Fi 5) e Bluetooth 5.3, sem rede móvel."
+      },
+      {
+        "pergunta": "Qual o processador e a memória do Lenovo Tab 10.1?",
+        "resposta": "**MediaTek Helio G85** de 2,00 GHz, com 4 GB de RAM soldados e 64 GB de armazenamento eMMC 5.1."
+      },
+      {
+        "pergunta": "Qual a bateria do Lenovo Tab 10.1?",
+        "resposta": "A Lenovo declara **5.100 mAh** e alimentação de 20 W, mas não informa quantas horas de uso a bateria rende."
+      }
+    ],
+    "perguntasDaFicha": true
   },
   {
     "slug": "lenovo-tab-m9",
@@ -1286,7 +1358,26 @@
       "alt": "Tablet Lenovo Tab M9 visto de frente e de costas",
       "credito": "Imagem: Lenovo",
       "origem": "https://www.lenovo.com/br/pt/p/tablets/android-tablets/lenovo-tab-series/lenovo-tab-m9-9-inch-mtk/zac30198br"
-    }
+    },
+    "perguntas": [
+      {
+        "pergunta": "Qual o tamanho da tela do Lenovo Tab M9?",
+        "resposta": "**9 polegadas**, HD de 1340 × 800 em painel WVA, com 400 nits. Peso e medidas, a Lenovo não publica."
+      },
+      {
+        "pergunta": "O Lenovo Tab M9 tem entrada para chip?",
+        "resposta": "Não. A versão desta ficha conecta **só por Wi-Fi** (802.11 a/b/g/n/ac), com Bluetooth 5.1."
+      },
+      {
+        "pergunta": "Qual a bateria do Lenovo Tab M9?",
+        "resposta": "**5.100 mAh** de polímero de lítio, com alimentação de 10 W. A autonomia em horas não aparece na página."
+      },
+      {
+        "pergunta": "Qual o processador do Lenovo Tab M9?",
+        "resposta": "**MediaTek Helio G80** de 2,00 GHz, com 4 GB de RAM e 64 GB de armazenamento eMMC."
+      }
+    ],
+    "perguntasDaFicha": true
   },
   {
     "slug": "tcl-tab-11-fe",

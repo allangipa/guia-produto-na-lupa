@@ -385,7 +385,30 @@
       "alt": "Lavadora de alta pressão WAP WL 2660 Turbo cinza e amarela, com carrinho e mangueira",
       "credito": "Imagem: WAP",
       "origem": "https://loja.wap.ind.br/lavadora-de-alta-pressao-1800w-2000psi-wap-wl-2660-turbo/p"
-    }
+    },
+    "perguntas": [
+      {
+        "pergunta": "Qual a pressão da WAP WL 2660 Turbo?",
+        "resposta": "**2000 PSI** de pressão máxima e vazão de 420 litros por hora, segundo a ficha do fabricante."
+      },
+      {
+        "pergunta": "Qual a potência da WAP WL 2660 Turbo?",
+        "resposta": "**1800 W**, com motor universal e bomba axial. O conjunto pesa 8,2 kg e mede 32,9 × 26,2 × 70 cm."
+      },
+      {
+        "pergunta": "A WAP WL 2660 Turbo é bivolt?",
+        "resposta": "Não. A WAP tem dois códigos: FW009595 para **127 V** e FW009596 para 220 V, escolhidos na compra."
+      },
+      {
+        "pergunta": "Qual o tamanho da mangueira da WAP WL 2660 Turbo?",
+        "resposta": "A mangueira de alta pressão tem **5 metros**, e o cabo de força, outros 5 metros."
+      },
+      {
+        "pergunta": "A WAP WL 2660 Turbo faz muito barulho?",
+        "resposta": "A WAP declara **90 dB** de ruído na ficha oficial, sem dizer a que distância o número foi medido."
+      }
+    ],
+    "perguntasDaFicha": true
   },
   {
     "slug": "wap-wl-4000",

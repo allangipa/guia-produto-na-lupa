@@ -5723,7 +5723,30 @@
         "fonteDivergente": "Título do anúncio na Amazon",
         "observacao": "O fabricante declara 30 m para o infravermelho (preto e branco); o anúncio pendura o número na visão colorida, que a página não quantifica."
       }
-    ]
+    ],
+    "perguntas": [
+      {
+        "pergunta": "A Tapo C320WS é à prova d'água?",
+        "resposta": "A TP-Link declara proteção **IP66** e vende a C320WS como câmera externa, ligada por Wi-Fi de 2,4 GHz ou por cabo de rede."
+      },
+      {
+        "pergunta": "A Tapo C320WS grava em cartão de memória?",
+        "resposta": "Sim, em **microSD de até 512 GB**, depois de atualizar o firmware. Também grava na nuvem Tapo Care, por assinatura, ou em NVR via ONVIF."
+      },
+      {
+        "pergunta": "Qual o alcance da visão noturna da Tapo C320WS?",
+        "resposta": "**30 metros** no infravermelho, em preto e branco. A visão colorida, com 2 LEDs de luz branca, não tem alcance declarado."
+      },
+      {
+        "pergunta": "A Tapo C320WS funciona com Alexa?",
+        "resposta": "Sim, a TP-Link declara compatibilidade com **Amazon Alexa e Google Assistant**, pelo app Tapo."
+      },
+      {
+        "pergunta": "Qual a resolução da Tapo C320WS?",
+        "resposta": "**4 MP (2560 × 1440)** a 15 quadros por segundo, com lente de 3,18 mm. A câmera é fixa e não gira."
+      }
+    ],
+    "perguntasDaFicha": true
   },
   {
     "slug": "tplink-tapo-c510w",

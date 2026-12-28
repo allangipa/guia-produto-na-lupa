@@ -605,7 +605,30 @@
       "alt": "Lava-louças Philco PLL10 preto espelhado, vista de frente",
       "credito": "Imagem: Philco",
       "origem": "https://www.philco.com.br/lava-loucas-pll10-127v-056151017/p"
-    }
+    },
+    "perguntas": [
+      {
+        "pergunta": "Quantos serviços tem a lava-louças Philco PLL10?",
+        "resposta": "**10 serviços**, com 6 programas, segundo a Philco. São os dois únicos números técnicos da página."
+      },
+      {
+        "pergunta": "Quanta água a Philco PLL10 gasta?",
+        "resposta": "A Philco não informa. A página não publica consumo de água, consumo de energia nem selo do Inmetro."
+      },
+      {
+        "pergunta": "Qual o tamanho da Philco PLL10?",
+        "resposta": "A Philco não informa: a página indica a unidade, centímetros, mas não traz o valor de nenhuma medida."
+      },
+      {
+        "pergunta": "A Philco PLL10 é de embutir?",
+        "resposta": "A Philco não informa: a página não diz se a PLL10 é de piso, de bancada ou de embutir."
+      },
+      {
+        "pergunta": "Qual a garantia da Philco PLL10?",
+        "resposta": "**360 dias**, de acordo com a página oficial da Philco, que não traz nenhum outro prazo."
+      }
+    ],
+    "perguntasDaFicha": true
   },
   {
     "slug": "electrolux-ls08e",

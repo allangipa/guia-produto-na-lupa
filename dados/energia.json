@@ -130,7 +130,30 @@
       "alt": "Power bank Basike de 20.000 mAh, preto, visto de frente e de costas com os cabos presos ao corpo",
       "credito": "Imagem: Basike",
       "origem": "https://basikebrasil.com.br/products/ba-pow-079"
-    }
+    },
+    "perguntas": [
+      {
+        "pergunta": "Quantas cargas o power bank Basike de 20.000 mAh dá?",
+        "resposta": "A Basike declara **até 4 cargas** num iPhone 15, até 3,5 num Galaxy S23 e até 2 num tablet."
+      },
+      {
+        "pergunta": "Posso levar o power bank Basike no avião?",
+        "resposta": "Ele tem **74 Wh**, abaixo do limite de 100 Wh da ANAC. A regra manda levá-lo na bagagem de mão e não recarregá-lo a bordo."
+      },
+      {
+        "pergunta": "O power bank Basike carrega iPhone?",
+        "resposta": "Sim. Ele tem **cabo Lightning** de 10 W preso ao corpo, além de cabo USB-C de 22,5 W e saídas USB-A e USB-C."
+      },
+      {
+        "pergunta": "Quanto tempo o power bank Basike leva para recarregar?",
+        "resposta": "Cerca de **6 horas** pela entrada USB-C PD de 20 W, segundo a Basike. A tela digital mostra a carga."
+      },
+      {
+        "pergunta": "Quanto pesa o power bank Basike de 20.000 mAh?",
+        "resposta": "A Basike declara **400 g** e 15 × 7 × 3 cm. A Amazon fala em 380 g; a ficha adota o fabricante."
+      }
+    ],
+    "perguntasDaFicha": true
   },
   {
     "slug": "basike-ba-3w",

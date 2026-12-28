@@ -143,7 +143,30 @@
         "fonteAdotada": "electrolux-maxcomfort-12000-oficial",
         "fonteDivergente": "electrolux-maxcomfort-12000-oficial"
       }
-    ]
+    ],
+    "perguntas": [
+      {
+        "pergunta": "O Electrolux MaxComfort 12.000 é inverter?",
+        "resposta": "Sim. A Electrolux declara compressor **rotativo de velocidade variável (inverter)** no NI12F/NE12F, que é só frio."
+      },
+      {
+        "pergunta": "Para quantos metros quadrados serve o MaxComfort 12.000?",
+        "resposta": "A Electrolux recomenda o aparelho para ambientes **entre 16 e 23 m²**, com vazão de até 650 m³/h na velocidade turbo."
+      },
+      {
+        "pergunta": "Quanto o Electrolux MaxComfort 12.000 consome?",
+        "resposta": "A etiqueta declara **541 kWh por ano**, classe C, medidos em regime padronizado do Inmetro, que não é a conta de luz de uma casa."
+      },
+      {
+        "pergunta": "Qual a tensão do MaxComfort 12.000?",
+        "resposta": "A Electrolux declara **220 V**, sem versão de 127 V na página. O gás refrigerante é o R32."
+      },
+      {
+        "pergunta": "Qual a garantia do Electrolux MaxComfort 12.000?",
+        "resposta": "**5 anos** para o produto e **10 anos** para o compressor, em campos separados na página oficial."
+      }
+    ],
+    "perguntasDaFicha": true
   },
   {
     "slug": "electrolux-maxcomfort-18000",
