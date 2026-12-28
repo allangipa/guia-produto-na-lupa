@@ -68,7 +68,7 @@
       "diametroDeclaradoCm": 50,
       "diametroHeliceCm": 40,
       "pas": 6,
-      "vazaoM3s": 1.0,
+      "vazaoM3s": 1,
       "potenciaW": 126,
       "consumoKwhMes": 3.33,
       "velocidades": 3,
@@ -578,5 +578,107 @@
       "credito": "Imagem: Britânia",
       "origem": "https://www.britania.com.br/ventilador-bvt301-127v-033011170/p"
     }
+  },
+  {
+    "slug": "britania-bvt400",
+    "nome": "Britânia Maxx Force Turbo BVT400",
+    "marca": "Britânia",
+    "modelo": "BVT400",
+    "categoria": "ventiladores",
+    "resumo": "Ventilador 2 em 1 de mesa e parede, com 40 cm, 6 pás, 150 W e 3 velocidades. A Britânia não publica peso, medidas, vazão nem consumo.",
+    "atualizadoEm": "2026-12-27",
+    "specs": {
+      "tipo": "Mesa e parede (2 em 1)",
+      "diametroDeclaradoCm": 40,
+      "diametroHeliceCm": null,
+      "pas": 6,
+      "vazaoM3s": null,
+      "potenciaW": 150,
+      "consumoKwhMes": null,
+      "velocidades": 3,
+      "oscilante": true,
+      "controleRemoto": false,
+      "alturaAjustavel": null,
+      "comprimentoCaboM": null,
+      "tensao": "127 V ou 220 V",
+      "pesoKg": null,
+      "dimensoesMm": null,
+      "garantiaMeses": 12
+    },
+    "naoSeAplica": [
+      "alturaAjustavel"
+    ],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0CH45G658"
+    },
+    "fontes": [
+      {
+        "id": "britania-bvt400-oficial",
+        "titulo": "Britânia BVT400 — página oficial da Britânia",
+        "url": "https://www.britania.com.br/ventilador-2-em-1-britania-maxx-force-turbo-150w-bvt400/p",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Campo Tipo \"De mesa\" e texto que diz que ele vai na mesa, sob bancadas ou na parede (2 em 1), diâmetro de 40 cm, 6 pás de plástico, 150 W, 3 velocidades (suave, moderado e intenso), oscilação horizontal automática acionada por botão, 3 opções de inclinação vertical, sem controle remoto, sem função repelente, motor com fusível térmico, trava entre as grades, alça e porta-fio, versões de 127 V e de 220 V e garantia de 360 dias. O texto fala em \"hélice de 6 pás com 40 cm\", sem dizer se a medida é da hélice ou da grade. **Não publica peso, medidas, vazão de ar, consumo nem ruído.**",
+        "consultadaEm": "2026-12-27"
+      },
+      {
+        "id": "amazon-B0CH45G658",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0CH45G658",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma o modelo pelo código BVT400, quarto da lista de mais vendidos de ventiladores da Amazon Brasil em 27/12/2026. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "slug": "mondial-vtx-40-8p",
+    "nome": "Mondial Super Turbo VTX-40-8P",
+    "marca": "Mondial",
+    "modelo": "VTX-40-8P",
+    "categoria": "ventiladores",
+    "resumo": "Ventilador de mesa de 40 cm com 8 pás, 140 W e 3 velocidades, com peso e medidas publicados: 3,15 kg. Vazão e consumo, a Mondial não informa.",
+    "atualizadoEm": "2026-12-27",
+    "specs": {
+      "tipo": "Mesa",
+      "diametroDeclaradoCm": 40,
+      "diametroHeliceCm": null,
+      "pas": 8,
+      "vazaoM3s": null,
+      "potenciaW": 140,
+      "consumoKwhMes": null,
+      "velocidades": 3,
+      "oscilante": true,
+      "controleRemoto": null,
+      "alturaAjustavel": null,
+      "comprimentoCaboM": null,
+      "tensao": "127 V ou 220 V",
+      "pesoKg": 3.15,
+      "dimensoesMm": "510 × 500 × 310",
+      "garantiaMeses": 12
+    },
+    "naoSeAplica": [
+      "alturaAjustavel"
+    ],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B07YL7P5XY"
+    },
+    "fontes": [
+      {
+        "id": "mondial-vtx-40-8p-oficial",
+        "titulo": "Mondial VTX-40-8P — página oficial da Mondial",
+        "url": "https://www.mondial.com.br/ventilador-40cm-super-turbo-8-pas-mondial-preto-prata-140w-vtx-40-8p-1/p",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Ventilador de mesa (campo Tipo de ventilador), 40 cm de diâmetro no texto, 8 pás, 140 W, 3 velocidades (máxima turbo, média conforto e mínima silencioso), oscilação contínua, inclinação regulável, coluna não ajustável, grade frontal removível, alça e porta-fio, 127 V ou 220 V, 50 × 51 × 31 cm (A × L × P), 3,15 kg e garantia de 1 ano. O texto fala em \"baixo nível de ruído\" sem número. **Não publica vazão de ar, consumo, ruído em decibéis nem se tem controle remoto.** A página linka um manual em PDF, que não foi usado nesta ficha.",
+        "consultadaEm": "2026-12-27"
+      },
+      {
+        "id": "amazon-B07YL7P5XY",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B07YL7P5XY",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Confirma o modelo pelo código VTX-40-8P, décimo da lista de mais vendidos de ventiladores da Amazon Brasil em 27/12/2026. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-27"
+      }
+    ]
   }
 ]
