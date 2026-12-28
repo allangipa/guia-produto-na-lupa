@@ -748,7 +748,13 @@
         "fonteDivergente": "Electrolux",
         "observacao": "O campo Consumo da página traz \"32,6 Kw\", unidade que não mede consumo de energia. As outras geladeiras Electrolux da mesma loja escrevem o campo em kWh por mês (o IM7S traz \"39,1 kWh/mês\"), e a ficha lê o número como 32,6 kWh por mês. A unidade escrita pela Electrolux fica registrada aqui."
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/electrolux-im8s.webp",
+      "alt": "Geladeira Electrolux IM8S inox look de três portas, fechada",
+      "credito": "Imagem: Electrolux",
+      "origem": "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-596l-efficient-com-autosense-3-portas-cor-inox-look--im8s-/p"
+    }
   },
   {
     "slug": "electrolux-it70s",
@@ -797,7 +803,13 @@
         "oQueSaiuDaqui": "Título \"Geladeira Electrolux Frost Free Inverter 480L Efficient com AutoSense SmartBivolt Duplex (IT70S) - Bivolt (inox)\": confirma o código IT70S, a cor inox e a tensão bivolt. A capacidade do título (480 L) não é a da página oficial. Nenhum número da ficha saiu daqui.",
         "consultadaEm": "2026-12-27"
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/electrolux-it70s.webp",
+      "alt": "Geladeira Electrolux IT70S inox look duplex, fechada",
+      "credito": "Imagem: Electrolux",
+      "origem": "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-inverter-481l-efficient-com-autosense-smartbivolt-duplex-cor-inox-look--it70s-/p"
+    }
   },
   {
     "slug": "electrolux-im7s",
@@ -855,7 +867,13 @@
         "fonteDivergente": "Electrolux (Capacidade total)",
         "observacao": "A mesma página traz 484 L em \"Capacidade total de armazenamento\" e \"Capacidade líquida total\", e 480 L em \"Capacidade total\". A ficha adota 484 L, que é a soma dos 316 L do refrigerador com os 168 L do freezer."
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/electrolux-im7s.webp",
+      "alt": "Geladeira Electrolux IM7S inox look de três portas, fechada",
+      "credito": "Imagem: Electrolux",
+      "origem": "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-inverter-484l-efficient-autosense-3-portas-inox-look--im7s-/p"
+    }
   },
   {
     "slug": "philco-prf45a",
@@ -904,7 +922,13 @@
         "oQueSaiuDaqui": "Título \"Geladeira 458L Philco Inverter Duplex Inverse Titanium PRF45A 220V\": confirma o código PRF45A, a cor Titanium e a tensão de 220 V. O campo de cor da tabela diz \"Inox\", como o fim do texto da própria página da Philco. O anúncio B0GX6YJ16J é o de 127 V. Nenhum número da ficha saiu daqui.",
         "consultadaEm": "2026-12-27"
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/philco-prf45a.webp",
+      "alt": "Geladeira Philco PRF45A Titanium duplex inverse, fechada",
+      "credito": "Imagem: Philco",
+      "origem": "https://www.philco.com.br/geladeira-458l-inverter-190w-prf45a/p"
+    }
   },
   {
     "slug": "philco-prf535id",
@@ -962,6 +986,12 @@
         "fonteDivergente": "Philco (texto da página)",
         "observacao": "O campo da página traz A+++, e o texto da mesma página fala duas vezes em classificação \"A\". A ficha adota o campo. O número do registro no INMETRO, que resolveria a dúvida, não está na página deste modelo."
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/philco-prf535id.webp",
+      "alt": "Geladeira Philco PRF535ID inox side by side com água na porta, fechada",
+      "credito": "Imagem: Philco",
+      "origem": "https://www.philco.com.br/geladeira-prf535id-side-by-side-inverter-127v-056551035/p"
+    }
   }
 ]

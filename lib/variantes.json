@@ -823,7 +823,21 @@
     ],
     "original": 1200
   },
+  "/produtos/britania-bvc41a.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1200
+  },
   "/produtos/britania-bvt301.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1200
+  },
+  "/produtos/britania-bvt400.webp": {
     "larguras": [
       240,
       480
@@ -1299,6 +1313,13 @@
     ],
     "original": 1000
   },
+  "/produtos/electrolux-efd40.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1000
+  },
   "/produtos/electrolux-ekm30.webp": {
     "larguras": [
       240,
@@ -1419,6 +1440,27 @@
     "original": 1000
   },
   "/produtos/electrolux-if44s.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1000
+  },
+  "/produtos/electrolux-im7s.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1000
+  },
+  "/produtos/electrolux-im8s.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1000
+  },
+  "/produtos/electrolux-it70s.webp": {
     "larguras": [
       240,
       480
@@ -1678,6 +1720,13 @@
     "original": 1000
   },
   "/produtos/electrolux-sie70.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1000
+  },
+  "/produtos/electrolux-sp12f.webp": {
     "larguras": [
       240,
       480
@@ -2895,6 +2944,12 @@
     ],
     "original": 1200
   },
+  "/produtos/lg-s3-q09ja31e.webp": {
+    "larguras": [
+      240
+    ],
+    "original": 450
+  },
   "/produtos/logitech-g203.webp": {
     "larguras": [
       240,
@@ -3665,6 +3720,13 @@
     "original": 1000
   },
   "/produtos/mondial-vtr-01-b.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1000
+  },
+  "/produtos/mondial-vtx-40-8p.webp": {
     "larguras": [
       240,
       480
@@ -4455,6 +4517,20 @@
     ],
     "original": 1200
   },
+  "/produtos/philco-prf45a.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1200
+  },
+  "/produtos/philco-prf535id.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1200
+  },
   "/produtos/philco-psa3250.webp": {
     "larguras": [
       240,
@@ -5077,6 +5153,13 @@
     ],
     "original": 650
   },
+  "/produtos/samsung-windfree-ai-pro-12000.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1200
+  },
   "/produtos/sandisk-cruzer-blade-64gb.webp": {
     "larguras": [
       240,
@@ -5666,6 +5749,13 @@
     "original": 1000
   },
   "/produtos/wap-flow-turbo-coluna-50.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1000
+  },
+  "/produtos/wap-flow-turbo-mesa-parede-50.webp": {
     "larguras": [
       240,
       480

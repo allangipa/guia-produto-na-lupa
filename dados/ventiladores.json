@@ -628,7 +628,13 @@
         "oQueSaiuDaqui": "Confirma o modelo pelo código BVT400, quarto da lista de mais vendidos de ventiladores da Amazon Brasil em 27/12/2026. Nenhum número da ficha saiu daqui.",
         "consultadaEm": "2026-12-27"
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/britania-bvt400.webp",
+      "alt": "Ventilador Britânia BVT400 preto, de mesa e parede, de frente",
+      "credito": "Imagem: Britânia",
+      "origem": "https://www.britania.com.br/ventilador-2-em-1-britania-maxx-force-turbo-150w-bvt400/p"
+    }
   },
   {
     "slug": "mondial-vtx-40-8p",
@@ -679,7 +685,13 @@
         "oQueSaiuDaqui": "Confirma o modelo pelo código VTX-40-8P, décimo da lista de mais vendidos de ventiladores da Amazon Brasil em 27/12/2026. Nenhum número da ficha saiu daqui.",
         "consultadaEm": "2026-12-27"
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/mondial-vtx-40-8p.webp",
+      "alt": "Ventilador de mesa Mondial VTX-40-8P preto e prata, de frente",
+      "credito": "Imagem: Mondial",
+      "origem": "https://www.mondial.com.br/ventilador-40cm-super-turbo-8-pas-mondial-preto-prata-140w-vtx-40-8p-1/p"
+    }
   },
   {
     "slug": "britania-bvc41a",
@@ -728,7 +740,13 @@
         "oQueSaiuDaqui": "Título \"Ventilador de Coluna Britânia 6 Pás de 40cm 160W BVC41A 127V\", cor preta e 127 V na tabela. Confirma modelo, cor e tensão. Nenhum número da ficha saiu daqui.",
         "consultadaEm": "2026-12-27"
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/britania-bvc41a.webp",
+      "alt": "Ventilador de coluna Britânia BVC41A preto, de frente",
+      "credito": "Imagem: Britânia",
+      "origem": "https://www.britania.com.br/ventilador-de-coluna-britania-6-pas-de-40cm-160w-bvc41a/p"
+    }
   },
   {
     "slug": "wap-flow-turbo-mesa-parede-50",
@@ -779,7 +797,13 @@
         "oQueSaiuDaqui": "Título \"WAP Ventilador de Mesa e Parede 50cm FLOW TURBO [...] 8 Pás e 3 Velocidades, 180W 127V\", cor preto e cinza e o código FW009218 na página. Confirma modelo, cor e tensão. O anúncio B0HHQ1ZNK1, também FW009218, mostra a cor como \"Preto\" e não foi usado. Nenhum número da ficha saiu daqui.",
         "consultadaEm": "2026-12-27"
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/wap-flow-turbo-mesa-parede-50.webp",
+      "alt": "Ventilador WAP Flow Turbo de mesa e parede preto e cinza, de frente",
+      "credito": "Imagem: WAP",
+      "origem": "https://loja.wap.ind.br/ventilador-50-cm-8-pas-wap-flow-turbo-mesa-e-parede/p"
+    }
   },
   {
     "slug": "electrolux-efd40",
@@ -838,6 +862,12 @@
         "oQueSaiuDaqui": "Título \"Electrolux Ventilador de Mesa Electrolux 40cm 6 Pás Efficient DuoForce Air+ Cinza (EFD40) 127V\", cor grafite. Confirma modelo, cor e tensão. Nenhum número da ficha saiu daqui.",
         "consultadaEm": "2026-12-27"
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/electrolux-efd40.webp",
+      "alt": "Ventilador de mesa Electrolux EFD40 grafite, de frente",
+      "credito": "Imagem: Electrolux",
+      "origem": "https://loja.electrolux.com.br/ventilador-de-mesa-electrolux-40cm-6-pas-efficient-duoforce-air--cinza--efd40-/p"
+    }
   }
 ]

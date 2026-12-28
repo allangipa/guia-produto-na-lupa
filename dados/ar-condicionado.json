@@ -1216,7 +1216,13 @@
         "oQueSaiuDaqui": "Título \"Ar-condicionado Split Inverter 12000 Btus Samsung Windfree Ai Pro Wi-fi High Wall Só Frio Ar60h12d1awnaz/ar60h12d1awxaz 220v\". Confirma o modelo e a tensão; o anúncio não tem campo de cor, e a Samsung vende o modelo só em branco. Nenhum número da ficha saiu daqui.",
         "consultadaEm": "2026-12-27"
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/samsung-windfree-ai-pro-12000.webp",
+      "alt": "Evaporadora do ar-condicionado Samsung WindFree AI Pro branca, de frente",
+      "credito": "Imagem: Samsung",
+      "origem": "https://www.samsung.com/br/air-conditioners/wall-mount/air-conditioner-split-inverter-windfree-ai-pro-12000-btus-f-ar60h12d1aw/"
+    }
   },
   {
     "slug": "lg-s3-q09ja31e",
@@ -1274,7 +1280,13 @@
         "oQueSaiuDaqui": "Título \"Ar Condicionado Split LG AI Smart Inverter Voice 9000 BTUs Frio 220V S3-Q09JA31E\", com o código da condensadora S3UQ09JA31E na página. Confirma o modelo e a tensão; o anúncio não tem campo de cor, e a LG vende o modelo só em branco. Nenhum número da ficha saiu daqui.",
         "consultadaEm": "2026-12-27"
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/lg-s3-q09ja31e.webp",
+      "alt": "Evaporadora do ar-condicionado LG S3-Q09JA31E branca, de frente",
+      "credito": "Imagem: LG",
+      "origem": "https://www.lg.com/br/ar-condicionado-residencial/s3-q09ja31e/"
+    }
   },
   {
     "slug": "electrolux-sp12f",
@@ -1331,7 +1343,13 @@
         "fonteDivergente": "electrolux-sp12f-oficial",
         "observacao": "EER é uma razão entre frio entregue e energia consumida, um número perto de 3 em W/W ou perto de 10 em BTU/h por W. Um 102 sem unidade não fecha com nenhuma das duas, e EER também não é IDRS. O campo fica vazio."
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/electrolux-sp12f.webp",
+      "alt": "Ar-condicionado portátil Electrolux SP12F branco, de frente",
+      "credito": "Imagem: Electrolux",
+      "origem": "https://loja.electrolux.com.br/ar-condicionado-portatil-electrolux-12-000-btus-frio-branco-com-wi-fi--sp12f/p"
+    }
   },
   {
     "slug": "hisense-ap-12cwbrnps01",
