@@ -1404,7 +1404,21 @@
     ],
     "original": 1000
   },
+  "/produtos/electrolux-if41s.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1000
+  },
   "/produtos/electrolux-if44.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1000
+  },
+  "/produtos/electrolux-if44s.webp": {
     "larguras": [
       240,
       480
@@ -1487,6 +1501,13 @@
       480
     ],
     "original": 800
+  },
+  "/produtos/electrolux-ls08e.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1000
   },
   "/produtos/electrolux-ls10e.webp": {
     "larguras": [

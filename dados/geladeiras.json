@@ -386,7 +386,7 @@
     },
     "naoSeAplica": [],
     "lojas": {
-      "amazon": "https://www.amazon.com.br/dp/B0FVPLDKKG",
+      "amazon": "https://www.amazon.com.br/dp/B0GXX6L7TY",
       "mercadolivre": "https://meli.la/2eghNdt"
     },
     "fontes": [
@@ -399,12 +399,12 @@
         "consultadaEm": "2026-09-18"
       },
       {
-        "id": "amazon-B0FVPLDKKG",
+        "id": "amazon-B0GXX6L7TY",
         "titulo": "Página do produto na Amazon Brasil",
-        "url": "https://www.amazon.com.br/dp/B0FVPLDKKG",
+        "url": "https://www.amazon.com.br/dp/B0GXX6L7TY",
         "tipo": "varejo",
-        "oQueSaiuDaqui": "Confirma o modelo, a cor e a tensão vendida. Nenhum número da ficha saiu daqui.",
-        "consultadaEm": "2026-09-18"
+        "oQueSaiuDaqui": "Confirma o modelo (IF44), a cor branca e a tensão vendida (127 V; o mesmo anúncio em 220 V é o B0GXXB74SK), vendido pela loja da Electrolux. Nenhum número da ficha saiu daqui. Até 27/12/2026 a ficha apontava para o B0FVPLDKKG, que hoje é a Electrolux IB6B Inverse Black, outra geladeira; nenhum dado da ficha tinha saído daquele anúncio.",
+        "consultadaEm": "2026-12-27"
       }
     ],
     "divergencias": [
@@ -590,7 +590,13 @@
         "fonteDivergente": "Electrolux",
         "observacao": "A página publica \"Nível de ruído (dB): 461 dB\". Uma geladeira de 461 dB não existe. É o mesmo erro do IF44 e do IF44S, que publicam 463 dB; provavelmente falta uma vírgula. O campo ficou em branco."
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/electrolux-if41s.webp",
+      "alt": "Geladeira Electrolux IF41S inox look de duas portas, vista de frente",
+      "credito": "Imagem: Electrolux",
+      "origem": "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-380l-autosense-inverter-duplex-inox-look--if41s-/p"
+    }
   },
   {
     "slug": "electrolux-if44s",
@@ -648,6 +654,12 @@
         "fonteDivergente": "Electrolux",
         "observacao": "A página publica \"Nível de ruído (dB): 463 dB\", o mesmo número da página do IF44 branco. Uma geladeira de 463 dB não existe; provavelmente falta uma vírgula. O campo ficou em branco."
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/electrolux-if44s.webp",
+      "alt": "Geladeira Electrolux IF44S inox look de duas portas, vista de frente",
+      "credito": "Imagem: Electrolux",
+      "origem": "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-400l-autosense-inverter-duplex-inox-look--if44s-/p"
+    }
   }
 ]

@@ -661,6 +661,12 @@
         "fonteDivergente": "electrolux-ls08e-oficial",
         "observacao": "O campo \"Consumo de água (L/ciclo)\" traz **12**. O texto da mesma página diz que, \"em um ciclo de lavagem, o produto consome apenas 12,4L de água\". A ficha usa o campo e registra o texto aqui."
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/electrolux-ls08e.webp",
+      "alt": "Lava-louças Electrolux LS08E inox, compacta, vista de frente",
+      "credito": "Imagem: Electrolux",
+      "origem": "https://loja.electrolux.com.br/lava-louca-electrolux-8-servicos-inox-com-programa-lava-e-seca-50---ls08e-/p"
+    }
   }
 ]
