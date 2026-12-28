@@ -1101,5 +1101,361 @@
         "consultadaEm": "2026-09-26"
       }
     ]
+  },
+  {
+    "slug": "lg-s3-q12ja31j",
+    "nome": "Split LG Dual Inverter AI Voice 12.000 BTUs Frio (S3-Q12JA31J)",
+    "marca": "LG",
+    "modelo": "S3-Q12JA31J",
+    "categoria": "ar-condicionado",
+    "resumo": "Split inverter de 12.000 BTUs só frio, classe A, com Wi-Fi e ruído de 22 a 42 dB na evaporadora. A LG não publica o consumo anual nem o IDRS em campo.",
+    "atualizadoEm": "2026-12-27",
+    "specs": {
+      "tipo": "Split Hi Wall",
+      "capacidadeBtus": 12000,
+      "areaRecomendadaM2": null,
+      "ciclo": "Só Frio",
+      "classificacaoEnergetica": "A",
+      "consumoKwhAno": null,
+      "idrsWhWh": null,
+      "ruidoDb": 42,
+      "gasRefrigerante": "R32",
+      "vazaoM3h": null,
+      "tipoCompressor": "Inverter (Dual Inverter)",
+      "wifi": true,
+      "tensao": "220 V",
+      "pesoEvaporadoraKg": 7.4,
+      "dimensoesEvaporadoraMm": "308 × 837 × 189 mm (A × L × P)",
+      "garantiaMeses": null,
+      "garantiaCompressorMeses": null
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0HLTSNZDW"
+    },
+    "fontes": [
+      {
+        "id": "lg-s3-q12ja31j-oficial",
+        "titulo": "LG S3-Q12JA31J — página oficial da LG Brasil",
+        "url": "https://www.lg.com/br/ar-condicionado-residencial/dual-inverter-split/s3-q12ja31j/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Capacidade nominal de 12.000 BTU/h (13.500 máxima, 2.200 mínima), só frio, compressor inverter, classe de energia A, consumo de resfriamento de 1.085 W nominais e 200 W mínimos, gás R32, ThinQ (Wi-Fi) \"Sim\", comando de voz por Google Assistente e Alexa, 220 V e 60 Hz, ventilador de 6 velocidades, evaporadora de 837 × 308 × 189 mm (L × A × P) e 7,4 kg, condensadora S3UQ12JA31J de 717 × 495 × 230 mm e 19,4 kg, cor branca e mês de lançamento 2026-08. Ruído da evaporadora em frio: 42 dB(A) na velocidade alta, 28 na baixa e 22 na mais baixa, mais um campo \"Nível de ruído\" de 36 dB(A); a ficha adota os 42 da velocidade alta, como nas outras marcas. **Não publica consumo anual em kWh, IDRS, vazão de ar nem área recomendada.** A garantia do produto não aparece em campo: um banner diz \"Garantia de 2 anos nos ares-condicionados LG*\", sem a condição do asterisco na página, e não foi adotado. O compressor tem 10 anos \"válida mediante realização de manutenções preventivas anuais em assistência técnica autorizada LG\", com custo do dono; a ficha não adota prazo condicionado a serviço pago, como faz com a Midea.",
+        "consultadaEm": "2026-12-27"
+      },
+      {
+        "id": "inmetro-pbe-ar",
+        "titulo": "INMETRO — Programa Brasileiro de Etiquetagem, condicionadores de ar",
+        "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem",
+        "tipo": "regulador",
+        "oQueSaiuDaqui": "Consultada para saber o que cada campo da etiqueta significa, e não para tirar número de produto. A classificação de A a G e o consumo anual em kWh que aparecem nas fichas vêm da Etiqueta Nacional de Conservação de Energia, medidos em regime padronizado de uso — não são a conta de luz de ninguém. O índice de eficiência que o programa usa hoje para condicionadores de ar é o IDRS, Índice de Desempenho de Resfriamento Sazonal, expresso em Wh/Wh; ele substituiu o EER, que media um ponto único de operação. Por isso um valor no campo \"EER\" não é comparável a um valor de IDRS.",
+        "consultadaEm": "2026-09-26"
+      },
+      {
+        "id": "amazon-B0HLTSNZDW",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0HLTSNZDW",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Título \"Ar-Condicionado Split HW LG Dual Inverter +AI Voice 12.000 BTUs R-32 Só Frio 220V\", cor branca e o código da condensadora S3UQ12JA31J na página, que é o do S3-Q12JA31J (o JA31L e o JA31B têm outro código). Confirma modelo, cor e tensão. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "slug": "samsung-windfree-ai-pro-12000",
+    "nome": "Split Samsung WindFree AI Pro 12.000 BTUs Frio (AR60H12D1AWNAZ)",
+    "marca": "Samsung",
+    "modelo": "AR60H12D1AWNAZ",
+    "categoria": "ar-condicionado",
+    "resumo": "Split inverter de 12.000 BTUs só frio, classe A, com IDRS de 7,0 Wh/Wh, Wi-Fi e 40 dB na evaporadora. A Samsung não publica o consumo anual nem a garantia na página.",
+    "atualizadoEm": "2026-12-27",
+    "specs": {
+      "tipo": "Split Hi Wall",
+      "capacidadeBtus": 12000,
+      "areaRecomendadaM2": null,
+      "ciclo": "Só Frio",
+      "classificacaoEnergetica": "A",
+      "consumoKwhAno": null,
+      "idrsWhWh": 7,
+      "ruidoDb": 40,
+      "gasRefrigerante": "R32",
+      "vazaoM3h": 672,
+      "tipoCompressor": "Inverter (BLDC)",
+      "wifi": true,
+      "tensao": "220 V",
+      "pesoEvaporadoraKg": 8.9,
+      "dimensoesEvaporadoraMm": "299 × 820 × 215 mm (A × L × P)",
+      "garantiaMeses": null,
+      "garantiaCompressorMeses": null
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0HJ38H4CC"
+    },
+    "fontes": [
+      {
+        "id": "samsung-windfree-ai-pro-12000-oficial",
+        "titulo": "Samsung WindFree AI Pro 12.000 BTUs Frio — página oficial da Samsung Brasil",
+        "url": "https://www.samsung.com/br/air-conditioners/wall-mount/air-conditioner-split-inverter-windfree-ai-pro-12000-btus-f-ar60h12d1aw/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Tabela de especificações: 12.000 BTU/h (3.500 mínima, 14.000 máxima), IDRS de 7,0 Wh/Wh, EER de 3,06 W/W, índice do Inmetro A, pressão sonora da evaporadora de 40/21 dBA (alta/baixa) e da condensadora de 50 dBA, 220 V, consumo de 1.150 W em resfriamento, evaporadora de 820 × 299 × 215 mm (L × A × P) e 8,9 kg líquidos, condensadora de 710 × 540 × 220 mm e 20,4 kg, circulação de ar de 11,20 m³/min (672 m³/h, a conta é da ficha), gás R32, compressor BLDC na unidade externa, WindFree, Auto Clean, SmartThings e Wi-Fi incluso. **Não publica consumo anual em kWh, área recomendada nem garantia.** O consumo de 416 kWh/ano que circula em lojas não aparece na página da Samsung e não foi adotado.",
+        "consultadaEm": "2026-12-27"
+      },
+      {
+        "id": "inmetro-pbe-ar",
+        "titulo": "INMETRO — Programa Brasileiro de Etiquetagem, condicionadores de ar",
+        "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem",
+        "tipo": "regulador",
+        "oQueSaiuDaqui": "Consultada para saber o que cada campo da etiqueta significa, e não para tirar número de produto. A classificação de A a G e o consumo anual em kWh que aparecem nas fichas vêm da Etiqueta Nacional de Conservação de Energia, medidos em regime padronizado de uso — não são a conta de luz de ninguém. O índice de eficiência que o programa usa hoje para condicionadores de ar é o IDRS, Índice de Desempenho de Resfriamento Sazonal, expresso em Wh/Wh; ele substituiu o EER, que media um ponto único de operação. Por isso um valor no campo \"EER\" não é comparável a um valor de IDRS.",
+        "consultadaEm": "2026-09-26"
+      },
+      {
+        "id": "amazon-B0HJ38H4CC",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0HJ38H4CC",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Título \"Ar-condicionado Split Inverter 12000 Btus Samsung Windfree Ai Pro Wi-fi High Wall Só Frio Ar60h12d1awnaz/ar60h12d1awxaz 220v\". Confirma o modelo e a tensão; o anúncio não tem campo de cor, e a Samsung vende o modelo só em branco. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "slug": "lg-s3-q09ja31e",
+    "nome": "Split LG AI Dual Inverter Voice 9.000 BTUs Frio (S3-Q09JA31E)",
+    "marca": "LG",
+    "modelo": "S3-Q09JA31E",
+    "categoria": "ar-condicionado",
+    "resumo": "Split inverter de 9.000 BTUs só frio, classe B, com Wi-Fi e ruído de 22 a 42 dB na evaporadora. A LG não publica o consumo anual nem o IDRS em campo.",
+    "atualizadoEm": "2026-12-27",
+    "specs": {
+      "tipo": "Split Hi Wall",
+      "capacidadeBtus": 9000,
+      "areaRecomendadaM2": null,
+      "ciclo": "Só Frio",
+      "classificacaoEnergetica": "B",
+      "consumoKwhAno": null,
+      "idrsWhWh": null,
+      "ruidoDb": 42,
+      "gasRefrigerante": "R32",
+      "vazaoM3h": null,
+      "tipoCompressor": "Inverter (Dual Inverter)",
+      "wifi": true,
+      "tensao": "220 V",
+      "pesoEvaporadoraKg": 8,
+      "dimensoesEvaporadoraMm": "308 × 754 × 189 mm (A × L × P)",
+      "garantiaMeses": null,
+      "garantiaCompressorMeses": null
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0FY47ZRZF"
+    },
+    "fontes": [
+      {
+        "id": "lg-s3-q09ja31e-oficial",
+        "titulo": "LG S3-Q09JA31E — página oficial da LG Brasil",
+        "url": "https://www.lg.com/br/ar-condicionado-residencial/s3-q09ja31e/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Capacidade nominal de 9.000 BTU/h (12.800 máxima, 2.200 mínima), só frio, compressor inverter, classe de energia B, consumo de resfriamento de 805 W nominais e 200 W mínimos, gás R32, ThinQ (Wi-Fi) \"Sim\", comando de voz, 220 V e 60 Hz, ventilador de 6 velocidades, evaporadora de 754 × 308 × 189 mm (L × A × P) e 8,0 kg, condensadora S3UQ09JA31E de 717 × 495 × 230 mm e 20,7 kg, cor branca e mês de lançamento 2024-08. Ruído da evaporadora em frio: 42 dB(A) na velocidade alta, 28 na baixa e 22 na mais baixa; a ficha adota os 42. A página avisa que, até junho de 2027, o S3-Q09JA31E convive no mercado com classificação B \"mantendo mesmos índices de eficiência\", mas não publica os números desses índices. **Não publica consumo anual em kWh, IDRS, vazão de ar nem área recomendada.** A garantia do produto não aparece em campo: um banner diz \"Garantia de 2 anos nos ares-condicionados LG*\", sem a condição do asterisco na página, e não foi adotado. O compressor tem 10 anos \"válida mediante realização de manutenções preventivas anuais em assistência técnica autorizada LG\", com custo do dono; a ficha não adota prazo condicionado a serviço pago, como faz com a Midea.",
+        "consultadaEm": "2026-12-27"
+      },
+      {
+        "id": "inmetro-pbe-ar",
+        "titulo": "INMETRO — Programa Brasileiro de Etiquetagem, condicionadores de ar",
+        "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem",
+        "tipo": "regulador",
+        "oQueSaiuDaqui": "Consultada para saber o que cada campo da etiqueta significa, e não para tirar número de produto. A classificação de A a G e o consumo anual em kWh que aparecem nas fichas vêm da Etiqueta Nacional de Conservação de Energia, medidos em regime padronizado de uso — não são a conta de luz de ninguém. O índice de eficiência que o programa usa hoje para condicionadores de ar é o IDRS, Índice de Desempenho de Resfriamento Sazonal, expresso em Wh/Wh; ele substituiu o EER, que media um ponto único de operação. Por isso um valor no campo \"EER\" não é comparável a um valor de IDRS.",
+        "consultadaEm": "2026-09-26"
+      },
+      {
+        "id": "amazon-B0FY47ZRZF",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0FY47ZRZF",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Título \"Ar Condicionado Split LG AI Smart Inverter Voice 9000 BTUs Frio 220V S3-Q09JA31E\", com o código da condensadora S3UQ09JA31E na página. Confirma o modelo e a tensão; o anúncio não tem campo de cor, e a LG vende o modelo só em branco. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "slug": "electrolux-sp12f",
+    "nome": "Ar-Condicionado Portátil Electrolux 12.000 BTUs Frio com Wi-Fi (SP12F)",
+    "marca": "Electrolux",
+    "modelo": "SP12F",
+    "categoria": "ar-condicionado",
+    "resumo": "Portátil de 12.000 BTUs só frio, sem inverter, para até 20 m², classe A, com Wi-Fi e 30 kg. Vem em 127 V ou 220 V.",
+    "atualizadoEm": "2026-12-27",
+    "specs": {
+      "tipo": "Portátil",
+      "capacidadeBtus": 12000,
+      "areaRecomendadaM2": "Até 20 m²",
+      "ciclo": "Só Frio",
+      "classificacaoEnergetica": "A",
+      "consumoKwhAno": null,
+      "idrsWhWh": null,
+      "ruidoDb": 52,
+      "gasRefrigerante": "R32",
+      "vazaoM3h": null,
+      "tipoCompressor": "Convencional (sem inverter)",
+      "wifi": true,
+      "tensao": "127 V ou 220 V",
+      "pesoEvaporadoraKg": 30,
+      "dimensoesEvaporadoraMm": "709 × 421 × 351 mm (A × L × P)",
+      "garantiaMeses": null,
+      "garantiaCompressorMeses": null
+    },
+    "naoSeAplica": [],
+    "lojas": {},
+    "fontes": [
+      {
+        "id": "electrolux-sp12f-oficial",
+        "titulo": "Electrolux SP12F — página oficial da Electrolux",
+        "url": "https://loja.electrolux.com.br/ar-condicionado-portatil-electrolux-12-000-btus-frio-branco-com-wi-fi--sp12f/p",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Tipo portátil, 12.000 BTU/h, ciclo frio, área do ambiente recomendada até 20 m², classificação energética A, tecnologia inverter \"Não\", gás R32, Wi-Fi \"Sim\" com app Electrolux, Alexa e Google Assistant, controle remoto, 3 velocidades, modos refrigerar, ventilar e desumidificar, ionizador, timer de 24 horas, nível de ruído 52/51/49 dB (alto/médio/baixo), corrente de 12 A, versões de 127 V e de 220 V, 70,9 cm de altura, 42,1 de largura e 35,1 de profundidade, 30 kg sem embalagem e 34 kg com ela, kit de duto para janela ou porta e rodinhas. **Não publica consumo anual em kWh, IDRS, vazão de ar nem garantia.** O campo \"Eficiência EER\" diz 102, sem unidade, e não foi adotado: ver a divergência.",
+        "consultadaEm": "2026-12-27"
+      },
+      {
+        "id": "inmetro-pbe-ar",
+        "titulo": "INMETRO — Programa Brasileiro de Etiquetagem, condicionadores de ar",
+        "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem",
+        "tipo": "regulador",
+        "oQueSaiuDaqui": "Consultada para saber o que cada campo da etiqueta significa, e não para tirar número de produto. A classificação de A a G e o consumo anual em kWh que aparecem nas fichas vêm da Etiqueta Nacional de Conservação de Energia, medidos em regime padronizado de uso — não são a conta de luz de ninguém. O índice de eficiência que o programa usa hoje para condicionadores de ar é o IDRS, Índice de Desempenho de Resfriamento Sazonal, expresso em Wh/Wh; ele substituiu o EER, que media um ponto único de operação. Por isso um valor no campo \"EER\" não é comparável a um valor de IDRS.",
+        "consultadaEm": "2026-09-26"
+      }
+    ],
+    "divergencias": [
+      {
+        "campo": "idrsWhWh",
+        "fonteAdotada": "electrolux-sp12f-oficial",
+        "valorDivergente": "Campo \"Eficiência EER\" com o valor 102",
+        "fonteDivergente": "electrolux-sp12f-oficial",
+        "observacao": "EER é uma razão entre frio entregue e energia consumida, um número perto de 3 em W/W ou perto de 10 em BTU/h por W. Um 102 sem unidade não fecha com nenhuma das duas, e EER também não é IDRS. O campo fica vazio."
+      }
+    ]
+  },
+  {
+    "slug": "hisense-ap-12cwbrnps01",
+    "nome": "Ar-Condicionado Portátil Hisense 12.000 BTUs Frio com Wi-Fi (AP-12CWBRNPS01)",
+    "marca": "Hisense",
+    "modelo": "AP-12CWBRNPS01",
+    "categoria": "ar-condicionado",
+    "resumo": "Portátil de 12.000 BTUs sem inverter, com Wi-Fi, 25 kg e 56 dB, em 127 V. A Hisense não publica classificação energética, consumo nem área recomendada.",
+    "atualizadoEm": "2026-12-27",
+    "specs": {
+      "tipo": "Portátil",
+      "capacidadeBtus": 12000,
+      "areaRecomendadaM2": null,
+      "ciclo": "Só Frio",
+      "classificacaoEnergetica": null,
+      "consumoKwhAno": null,
+      "idrsWhWh": null,
+      "ruidoDb": 56,
+      "gasRefrigerante": "R32",
+      "vazaoM3h": null,
+      "tipoCompressor": "Convencional (on/off)",
+      "wifi": true,
+      "tensao": "127 V",
+      "pesoEvaporadoraKg": 25,
+      "dimensoesEvaporadoraMm": "430 × 694 × 320 mm (A × L × P)",
+      "garantiaMeses": null,
+      "garantiaCompressorMeses": null
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0CRSZRJ9B"
+    },
+    "fontes": [
+      {
+        "id": "hisense-ap-12cwbrnps01-oficial",
+        "titulo": "Hisense AP-12CWBRNPS01 — página oficial da Hisense Brasil",
+        "url": "https://www.hisense.com.br/ar-condicionado/portateis-portatil/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Ficha técnica: modelo AP-12CWBRNPS01, 12.000 BTU/h, display LED, 127 V e 60 Hz, tecnologia on/off, kit de duto de quatro peças sem recorte, 430 × 694 × 320 mm (A × L × P) sem embalagem, 25,0 kg líquidos e 30,0 kg brutos, nível de ruído de 56 dB(A) e gás R32. O texto declara Wi-Fi integrado com o app ConnectLife, 3 velocidades, timer de 24 horas, modo Smart, dreno seco e uso como ventilador, ar-condicionado e desumidificador, sem citar aquecimento; os \"19dB na função dormir\" do texto não entram na ficha, que usa o nível de ruído da tabela. **Não publica classificação energética, consumo, IDRS, vazão, área recomendada nem garantia.** A página também linka um manual em PDF, que não foi usado.",
+        "consultadaEm": "2026-12-27"
+      },
+      {
+        "id": "inmetro-pbe-ar",
+        "titulo": "INMETRO — Programa Brasileiro de Etiquetagem, condicionadores de ar",
+        "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem",
+        "tipo": "regulador",
+        "oQueSaiuDaqui": "Consultada para saber o que cada campo da etiqueta significa, e não para tirar número de produto. A classificação de A a G e o consumo anual em kWh que aparecem nas fichas vêm da Etiqueta Nacional de Conservação de Energia, medidos em regime padronizado de uso — não são a conta de luz de ninguém. O índice de eficiência que o programa usa hoje para condicionadores de ar é o IDRS, Índice de Desempenho de Resfriamento Sazonal, expresso em Wh/Wh; ele substituiu o EER, que media um ponto único de operação. Por isso um valor no campo \"EER\" não é comparável a um valor de IDRS.",
+        "consultadaEm": "2026-09-26"
+      },
+      {
+        "id": "amazon-B0CRSZRJ9B",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0CRSZRJ9B",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Título \"Ar Condicionado Portátil Hisense com Wi-Fi 12.000 BTUs Frio Evaporação Automática AP-12CWBRNPS01 – 127V\". Confirma o modelo e a tensão; o anúncio não tem campo de cor, e a Hisense vende o modelo numa cor só. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-27"
+      }
+    ],
+    "divergencias": [
+      {
+        "campo": "dimensoesEvaporadoraMm",
+        "fonteAdotada": "hisense-ap-12cwbrnps01-oficial",
+        "valorDivergente": "32 × 43 × 69,4 cm (P × L × A)",
+        "fonteDivergente": "amazon-B0CRSZRJ9B",
+        "observacao": "A Hisense escreve 430 × 694 × 320 mm como altura × largura × profundidade. A Amazon dá 69,4 cm de altura e 43 de largura, o que sugere altura e largura trocadas na página oficial. A ficha mantém a ordem do fabricante."
+      }
+    ]
+  },
+  {
+    "slug": "midea-ecomaster-12000-qf",
+    "nome": "Split 12000 BTUs Inverter AI Ecomaster Quente e Frio Midea (42EZVQA12M5/38EZVQA12M5)",
+    "marca": "Midea",
+    "modelo": "42EZVQA12M5 / 38EZVQA12M5",
+    "categoria": "ar-condicionado",
+    "resumo": "Split inverter de 12.000 BTUs quente e frio, classe A, com IDRS de 7,60 Wh/Wh, 382,5 kWh por ano e Wi-Fi. A Midea não publica ruído nem área.",
+    "atualizadoEm": "2026-12-27",
+    "specs": {
+      "tipo": "Split Hi Wall",
+      "capacidadeBtus": 12000,
+      "areaRecomendadaM2": null,
+      "ciclo": "Quente e Frio",
+      "classificacaoEnergetica": "A",
+      "consumoKwhAno": 382.5,
+      "idrsWhWh": 7.6,
+      "ruidoDb": null,
+      "gasRefrigerante": "R32",
+      "vazaoM3h": 824,
+      "tipoCompressor": "Inverter",
+      "wifi": true,
+      "tensao": "220 V",
+      "pesoEvaporadoraKg": 7.5,
+      "dimensoesEvaporadoraMm": "286 × 723 × 199 mm (A × L × P)",
+      "garantiaMeses": 12,
+      "garantiaCompressorMeses": null
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0FCSXLNJP"
+    },
+    "fontes": [
+      {
+        "id": "midea-ecomaster-12000-qf-oficial",
+        "titulo": "Split 12000 BTUs Inverter AI Ecomaster Quente/Frio Midea — ficha oficial da Midea Brasil",
+        "url": "https://www.midea.com.br/ar-condicionado-12000-btus-inverter-ai-ecomaster-quente-e-frio-midea/p",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Código 42EZVQA12M5x38EZVQA12M5, 12.000 BTU no frio e no quente, ciclo quente e frio, classificação energética A, consumo de 382,5 kWh/ano, IDRS de 7,60 Wh/Wh, vazão de ar de 824 m³/h, gás R32, compressor inverter, produto conectado \"Sim\" com Alexa, Google Assistant e Siri pelo app SmartHome, 220 V, evaporadora de 28,6 × 72,3 × 19,9 cm (A × L × P) e 7,5 kg, condensadora de 49,5 × 79,2 × 27 cm. A garantia aparece em dois campos: \"Garantia do Produto: 12 meses (1 ano)\" e \"Garantia Estendida ou Adicional: 12 meses de garantia podendo chegar a 36 meses com instalação realizada por técnico credenciado\"; a ficha adota os 12 meses, que valem sem condição. O peso da condensadora vem escrito \"20,5 cm\", com a unidade errada. **Não publica ruído nem área recomendada.**",
+        "consultadaEm": "2026-12-27"
+      },
+      {
+        "id": "inmetro-pbe-ar",
+        "titulo": "INMETRO — Programa Brasileiro de Etiquetagem, condicionadores de ar",
+        "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem",
+        "tipo": "regulador",
+        "oQueSaiuDaqui": "Consultada para saber o que cada campo da etiqueta significa, e não para tirar número de produto. A classificação de A a G e o consumo anual em kWh que aparecem nas fichas vêm da Etiqueta Nacional de Conservação de Energia, medidos em regime padronizado de uso — não são a conta de luz de ninguém. O índice de eficiência que o programa usa hoje para condicionadores de ar é o IDRS, Índice de Desempenho de Resfriamento Sazonal, expresso em Wh/Wh; ele substituiu o EER, que media um ponto único de operação. Por isso um valor no campo \"EER\" não é comparável a um valor de IDRS.",
+        "consultadaEm": "2026-09-26"
+      },
+      {
+        "id": "amazon-B0FCSXLNJP",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0FCSXLNJP",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Título \"Ar Condicionado 12000 Btus Split Hi Wall Inverter Midea Quente e Frio Ai Ecomaster 220v\", cor branca e os códigos 42EZVQA12M5 e 38EZVQA12M5 na página. Confirma modelo, cor e tensão. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-27"
+      }
+    ]
   }
 ]

@@ -98,7 +98,11 @@ const ehQuenteFrio = (p: Produto) => /quente/i.test(txt(p.specs.ciclo));
 export type ProjetoAr = { titulo: string; motivos: string[]; avisos: string[]; itens: Item[]; btu: number; passos: string[] };
 
 export function montarProjetoAr(r: RespostasAr, baseTodas: Record<string, Produto>): ProjetoAr {
-  const base = Object.values(baseTodas).filter((p) => p.categoria === "ar-condicionado");
+  // Só split: o simulador indica split e fala em instalação na parede. Os
+  // portáteis da base (desde 27/12/2026) ficam de fora da indicação.
+  const base = Object.values(baseTodas).filter(
+    (p) => p.categoria === "ar-condicionado" && !/port[aá]til/i.test(txt(p.specs.tipo)),
+  );
   const { total, passos } = calcularBtu(r);
   const avisos: string[] = [];
   const motivos: string[] = [
