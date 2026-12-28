@@ -684,5 +684,284 @@
       "credito": "Imagem: Electrolux",
       "origem": "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-400l-autosense-inverter-duplex-inox-look--if44s-/p"
     }
+  },
+  {
+    "slug": "electrolux-im8s",
+    "nome": "Electrolux IM8S Multidoor Efficient AutoSense",
+    "marca": "Electrolux",
+    "modelo": "IM8S",
+    "categoria": "geladeiras",
+    "resumo": "Três portas, Frost Free e inverter, com 394 litros de geladeira e 202 de freezer, faixa A e 98 kg. A página dá duas capacidades totais e escreve o consumo como \"32,6 Kw\".",
+    "atualizadoEm": "2026-12-27",
+    "specs": {
+      "tipo": "French Door (3 portas)",
+      "portas": 3,
+      "degelo": "Frost Free",
+      "capacidadeTotalL": 596,
+      "capacidadeGeladeiraL": 394,
+      "capacidadeFreezerL": 202,
+      "consumoKwhMes": 32.6,
+      "classificacaoEnergetica": "A",
+      "niveisTemperatura": null,
+      "painel": null,
+      "alarmePortaAberta": true,
+      "nivelRuidoDb": null,
+      "tensao": "127 V ou 220 V",
+      "pesoKg": 98,
+      "dimensoesMm": "835 × 1900 × 742",
+      "garantiaMeses": 12
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0B3NM92NN"
+    },
+    "fontes": [
+      {
+        "id": "electrolux-im8s-oficial",
+        "titulo": "Electrolux IM8S — página oficial da Electrolux",
+        "url": "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-596l-efficient-com-autosense-3-portas-cor-inox-look--im8s-/p",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Três portas (French door), Frost Free, tecnologia inverter, capacidade total de armazenamento de 596 L, refrigerador de 394 L e congelador de 202 L, campo Consumo com \"32,6 Kw\", classificação energética A, alarme de porta aberta, compartimento de congelamento rápido, trava do painel de controle, porta do freezer reversível, 83,5 × 190 × 74,2 cm (L × A × P; 63 cm de profundidade sem a porta), 98 kg sem embalagem, 127 V ou 220 V, 60 Hz, cor inox look com laterais em aço pintado de cinza e garantia de 1 ano. **Não publica o tipo de painel, os níveis de temperatura nem o ruído.** A capacidade total e o consumo têm divergência registrada.",
+        "consultadaEm": "2026-12-27"
+      },
+      {
+        "id": "amazon-B0B3NM92NN",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0B3NM92NN",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Título \"Geladeira Electrolux Frost Free Inverter 590L AutoSense 3 Portas Cor Inox Look (IM8S) - 127V\": confirma o código IM8S, a cor inox look e a tensão de 127 V. O campo de cor da tabela diz \"Platinum\", e a capacidade do título (590 L) não é a da página oficial. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-27"
+      }
+    ],
+    "divergencias": [
+      {
+        "campo": "capacidadeTotalL",
+        "fonteAdotada": "Electrolux (Capacidade total de armazenamento)",
+        "valorDivergente": "594 L",
+        "fonteDivergente": "Electrolux (Capacidade total)",
+        "observacao": "A mesma página traz dois campos de capacidade total: 596 L e 594 L. A ficha adota 596 L, que é a soma dos 394 L do refrigerador com os 202 L do congelador declarados na página. O título do anúncio na Amazon fala em 590 L."
+      },
+      {
+        "campo": "consumoKwhMes",
+        "fonteAdotada": "Electrolux",
+        "valorDivergente": "\"32,6 Kw\"",
+        "fonteDivergente": "Electrolux",
+        "observacao": "O campo Consumo da página traz \"32,6 Kw\", unidade que não mede consumo de energia. As outras geladeiras Electrolux da mesma loja escrevem o campo em kWh por mês (o IM7S traz \"39,1 kWh/mês\"), e a ficha lê o número como 32,6 kWh por mês. A unidade escrita pela Electrolux fica registrada aqui."
+      }
+    ]
+  },
+  {
+    "slug": "electrolux-it70s",
+    "nome": "Electrolux IT70S Efficient AutoSense SmartBivolt",
+    "marca": "Electrolux",
+    "modelo": "IT70S",
+    "categoria": "geladeiras",
+    "resumo": "Duplex Frost Free inverter de 481 litros, com 352 na geladeira e 129 no freezer, 25 kWh por mês, faixa A e bivolt.",
+    "atualizadoEm": "2026-12-27",
+    "specs": {
+      "tipo": "Duplex (2 portas)",
+      "portas": 2,
+      "degelo": "Frost Free",
+      "capacidadeTotalL": 481,
+      "capacidadeGeladeiraL": 352,
+      "capacidadeFreezerL": 129,
+      "consumoKwhMes": 25,
+      "classificacaoEnergetica": "A",
+      "niveisTemperatura": null,
+      "painel": null,
+      "alarmePortaAberta": true,
+      "nivelRuidoDb": null,
+      "tensao": "Bivolt (127 V e 220 V)",
+      "pesoKg": 67,
+      "dimensoesMm": "705 × 1890 × 760",
+      "garantiaMeses": 12
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0D1YP2X5W"
+    },
+    "fontes": [
+      {
+        "id": "electrolux-it70s-oficial",
+        "titulo": "Electrolux IT70S — página oficial da Electrolux",
+        "url": "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-inverter-481l-efficient-com-autosense-smartbivolt-duplex-cor-inox-look--it70s-/p",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Duplex de 2 portas, Frost Free, tecnologia inverter, capacidade líquida total de 481 L, refrigerador de 352 L e freezer de 129 L, consumo de 25 kWh/mês, classificação energética A, alarme de porta aberta, função turbo freezer, controle de temperatura automático, gás R600A, bivolt (SmartBivolt, que a Electrolux diz operar entre 90 V e 310 V), 70,5 × 189 × 76 cm (L × A × P), 67 kg sem embalagem, porta inox look com gabinete branco e garantia de 1 ano. **Não publica o tipo de painel, os níveis de temperatura nem o ruído.**",
+        "consultadaEm": "2026-12-27"
+      },
+      {
+        "id": "amazon-B0D1YP2X5W",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0D1YP2X5W",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Título \"Geladeira Electrolux Frost Free Inverter 480L Efficient com AutoSense SmartBivolt Duplex (IT70S) - Bivolt (inox)\": confirma o código IT70S, a cor inox e a tensão bivolt. A capacidade do título (480 L) não é a da página oficial. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "slug": "electrolux-im7s",
+    "nome": "Electrolux IM7S Efficient AutoSense 3 Portas",
+    "marca": "Electrolux",
+    "modelo": "IM7S",
+    "categoria": "geladeiras",
+    "resumo": "Três portas em 70 cm de largura, Frost Free e inverter, com 316 litros de geladeira e 168 de freezer. Gasta 39,1 kWh por mês e está na faixa C.",
+    "atualizadoEm": "2026-12-27",
+    "specs": {
+      "tipo": "French Door (3 portas)",
+      "portas": 3,
+      "degelo": "Frost Free",
+      "capacidadeTotalL": 484,
+      "capacidadeGeladeiraL": 316,
+      "capacidadeFreezerL": 168,
+      "consumoKwhMes": 39.1,
+      "classificacaoEnergetica": "C",
+      "niveisTemperatura": null,
+      "painel": "Painel digital",
+      "alarmePortaAberta": true,
+      "nivelRuidoDb": null,
+      "tensao": "127 V ou 220 V",
+      "pesoKg": 73.4,
+      "dimensoesMm": "699 × 1892 × 745,5",
+      "garantiaMeses": 12
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0D9P9V38B"
+    },
+    "fontes": [
+      {
+        "id": "electrolux-im7s-oficial",
+        "titulo": "Electrolux IM7S — página oficial da Electrolux",
+        "url": "https://loja.electrolux.com.br/geladeira-electrolux-frost-free-inverter-484l-efficient-autosense-3-portas-inox-look--im7s-/p",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Três portas (French door), Frost Free, compressor inverter, capacidade líquida total de 484 L, refrigerador de 316 L e freezer de 168 L, consumo de 39,1 kWh/mês, classificação energética C, painel digital, alarme de porta aberta, controle de temperatura automático, filtro desodorizador, rodízios, gás R600A, 69,9 × 189,2 × 74,55 cm (L × A × P), 73,4 kg sem embalagem, 127 V ou 220 V, 60 Hz e garantia de 1 ano. **Não publica os níveis de temperatura nem o ruído.** A capacidade total tem divergência registrada.",
+        "consultadaEm": "2026-12-27"
+      },
+      {
+        "id": "amazon-B0D9P9V38B",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0D9P9V38B",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Título \"Geladeira Electrolux Frost Free Inverter 480L Efficient AutoSense 3 Portas Inox Look (IM7S) 127V\": confirma o código IM7S, a cor inox look e a tensão de 127 V. O campo de cor da tabela diz \"Prata\". Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-27"
+      }
+    ],
+    "divergencias": [
+      {
+        "campo": "capacidadeTotalL",
+        "fonteAdotada": "Electrolux (Capacidade líquida total)",
+        "valorDivergente": "480 L",
+        "fonteDivergente": "Electrolux (Capacidade total)",
+        "observacao": "A mesma página traz 484 L em \"Capacidade total de armazenamento\" e \"Capacidade líquida total\", e 480 L em \"Capacidade total\". A ficha adota 484 L, que é a soma dos 316 L do refrigerador com os 168 L do freezer."
+      }
+    ]
+  },
+  {
+    "slug": "philco-prf45a",
+    "nome": "Philco PRF45A Inverter Duplex Inverse",
+    "marca": "Philco",
+    "modelo": "PRF45A",
+    "categoria": "geladeiras",
+    "resumo": "Duplex Inverse Frost Free com compressor inverter, 314 litros de geladeira e 144 de freezer, selo A+++ e display digital. A Philco não publica consumo, peso nem medidas.",
+    "atualizadoEm": "2026-12-27",
+    "specs": {
+      "tipo": "Duplex Inverse (2 portas)",
+      "portas": 2,
+      "degelo": "Frost Free",
+      "capacidadeTotalL": 458,
+      "capacidadeGeladeiraL": 314,
+      "capacidadeFreezerL": 144,
+      "consumoKwhMes": null,
+      "classificacaoEnergetica": "A+++",
+      "niveisTemperatura": null,
+      "painel": "Display digital",
+      "alarmePortaAberta": true,
+      "nivelRuidoDb": null,
+      "tensao": "127 V ou 220 V",
+      "pesoKg": null,
+      "dimensoesMm": null,
+      "garantiaMeses": 12
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0GX79QHWQ"
+    },
+    "fontes": [
+      {
+        "id": "philco-prf45a-oficial",
+        "titulo": "Philco PRF45A — página oficial da Philco",
+        "url": "https://www.philco.com.br/geladeira-458l-inverter-190w-prf45a/p",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Duplex Inverse, Frost Free, compressor Eco Inverter, 458 L (314 L no refrigerador e 144 L no freezer), classificação energética A+++, display digital, aviso sonoro de porta aberta, freezer de -15 a -24 °C e refrigerador de 2 a 8 °C, 4 prateleiras, 2 gavetas de legumes e 4 prateleiras na porta no refrigerador e 3 gavetas no freezer, registro no INMETRO 0185602024, cor Titanium, versões de 127 V e de 220 V e garantia de 360 dias. **Não publica consumo em kWh, peso, medidas do produto (só da embalagem) nem ruído.**",
+        "consultadaEm": "2026-12-27"
+      },
+      {
+        "id": "amazon-B0GX79QHWQ",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0GX79QHWQ",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Título \"Geladeira 458L Philco Inverter Duplex Inverse Titanium PRF45A 220V\": confirma o código PRF45A, a cor Titanium e a tensão de 220 V. O campo de cor da tabela diz \"Inox\", como o fim do texto da própria página da Philco. O anúncio B0GX6YJ16J é o de 127 V. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "slug": "philco-prf535id",
+    "nome": "Philco PRF535ID Side by Side Eco Inverter",
+    "marca": "Philco",
+    "modelo": "PRF535ID",
+    "categoria": "geladeiras",
+    "resumo": "Side by side Frost Free inverter de 434 litros, com 289 na geladeira e 145 no freezer, água na porta e painel touch. A Philco não publica consumo, peso nem medidas.",
+    "atualizadoEm": "2026-12-27",
+    "specs": {
+      "tipo": "Side by Side (2 portas)",
+      "portas": 2,
+      "degelo": "Frost Free",
+      "capacidadeTotalL": 434,
+      "capacidadeGeladeiraL": 289,
+      "capacidadeFreezerL": 145,
+      "consumoKwhMes": null,
+      "classificacaoEnergetica": "A+++",
+      "niveisTemperatura": null,
+      "painel": "Painel touch com display digital",
+      "alarmePortaAberta": true,
+      "nivelRuidoDb": null,
+      "tensao": "127 V ou 220 V",
+      "pesoKg": null,
+      "dimensoesMm": null,
+      "garantiaMeses": 12
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0C9KB44X1"
+    },
+    "fontes": [
+      {
+        "id": "philco-prf535id-oficial",
+        "titulo": "Philco PRF535ID — página oficial da Philco",
+        "url": "https://www.philco.com.br/geladeira-prf535id-side-by-side-inverter-127v-056551035/p",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Side by side de 2 portas (freezer à esquerda, refrigerador à direita), Frost Free, compressor Eco Inverter, 434 L (289 L no refrigerador e 145 L no freezer), campo de classificação energética com A+++, painel touch com display digital, funções Smart, Eco, turbo freezer e turbo refrigerador, alarme de porta aberta, dispenser de água na porta com reservatório manual de 2,5 L, freezer de -14 a -22 °C e refrigerador de 2 a 8 °C, cor inox, versões de 127 V e de 220 V e garantia de 360 dias. **Não publica consumo em kWh, peso, medidas nem ruído.** A classificação tem divergência registrada.",
+        "consultadaEm": "2026-12-27"
+      },
+      {
+        "id": "amazon-B0C9KB44X1",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0C9KB44X1",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Título \"Refrigerador Philco PRF535ID Side By Side 434 Litros 127V\", cor inox. Confirma modelo, cor e tensão. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-27"
+      }
+    ],
+    "divergencias": [
+      {
+        "campo": "classificacaoEnergetica",
+        "fonteAdotada": "Philco (campo Classificação Energética)",
+        "valorDivergente": "A",
+        "fonteDivergente": "Philco (texto da página)",
+        "observacao": "O campo da página traz A+++, e o texto da mesma página fala duas vezes em classificação \"A\". A ficha adota o campo. O número do registro no INMETRO, que resolveria a dúvida, não está na página deste modelo."
+      }
+    ]
   }
 ]
