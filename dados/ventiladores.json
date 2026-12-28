@@ -680,5 +680,164 @@
         "consultadaEm": "2026-12-27"
       }
     ]
+  },
+  {
+    "slug": "britania-bvc41a",
+    "nome": "Britânia Maxx Force BVC41A",
+    "marca": "Britânia",
+    "modelo": "BVC41A",
+    "categoria": "ventiladores",
+    "resumo": "Ventilador de coluna com grade de 48 cm e hélice de 40 cm, 6 pás, 160 W e 3 velocidades. A Britânia não publica peso, medidas nem altura da coluna.",
+    "atualizadoEm": "2026-12-27",
+    "specs": {
+      "tipo": "Coluna",
+      "diametroDeclaradoCm": 48,
+      "diametroHeliceCm": 40,
+      "pas": 6,
+      "vazaoM3s": null,
+      "potenciaW": 160,
+      "consumoKwhMes": null,
+      "velocidades": 3,
+      "oscilante": true,
+      "controleRemoto": false,
+      "alturaAjustavel": null,
+      "comprimentoCaboM": null,
+      "tensao": "127 V ou 220 V",
+      "pesoKg": null,
+      "dimensoesMm": null,
+      "garantiaMeses": 12
+    },
+    "naoSeAplica": [],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0GKQQ33PN"
+    },
+    "fontes": [
+      {
+        "id": "britania-bvc41a-oficial",
+        "titulo": "Britânia BVC41A — página oficial da Britânia",
+        "url": "https://www.britania.com.br/ventilador-de-coluna-britania-6-pas-de-40cm-160w-bvc41a/p",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Tipo \"De coluna\", 160 W, 6 pás de plástico, campo Diâmetro de 48 cm e texto que separa as duas medidas: \"hélice Maxx Force com 6 pás de 40cm\" e \"grade removível de 48cm\". Também: 3 velocidades (suave, moderada e intensa), 3 níveis de inclinação vertical, oscilação horizontal automática, sistema que desliga o motor se esquentar demais, trava entre as grades, sem controle remoto, sem função repelente, estrutura preta e pás cinza, versões de 127 V e de 220 V e garantia de 360 dias. **Não publica peso, medidas do produto (só da embalagem), altura nem regulagem da coluna, vazão, consumo nem ruído.**",
+        "consultadaEm": "2026-12-27"
+      },
+      {
+        "id": "amazon-B0GKQQ33PN",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0GKQQ33PN",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Título \"Ventilador de Coluna Britânia 6 Pás de 40cm 160W BVC41A 127V\", cor preta e 127 V na tabela. Confirma modelo, cor e tensão. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "slug": "wap-flow-turbo-mesa-parede-50",
+    "nome": "WAP Flow Turbo Mesa e Parede 50",
+    "marca": "WAP",
+    "modelo": "FW009218 / FW009219",
+    "categoria": "ventiladores",
+    "resumo": "Ventilador 2 em 1 de mesa e parede de 50 cm, 8 pás, 180 W e 3 velocidades, com oscilação de 90 graus e 3,2 kg. A WAP não diz o diâmetro da hélice.",
+    "atualizadoEm": "2026-12-27",
+    "specs": {
+      "tipo": "Mesa e parede (2 em 1)",
+      "diametroDeclaradoCm": 50,
+      "diametroHeliceCm": null,
+      "pas": 8,
+      "vazaoM3s": null,
+      "potenciaW": 180,
+      "consumoKwhMes": null,
+      "velocidades": 3,
+      "oscilante": true,
+      "controleRemoto": null,
+      "alturaAjustavel": null,
+      "comprimentoCaboM": null,
+      "tensao": "127 V ou 220 V",
+      "pesoKg": 3.2,
+      "dimensoesMm": "500 × 650 × 345",
+      "garantiaMeses": 12
+    },
+    "naoSeAplica": [
+      "alturaAjustavel"
+    ],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0BT4Z9LZB"
+    },
+    "fontes": [
+      {
+        "id": "wap-flow-turbo-mesa-parede-50-oficial",
+        "titulo": "WAP Flow Turbo Mesa e Parede — página oficial da WAP",
+        "url": "https://loja.wap.ind.br/ventilador-50-cm-8-pas-wap-flow-turbo-mesa-e-parede/p",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Códigos FW009218 (127 V) e FW009219 (220 V), 50 cm no nome, 8 pás, 180 W, 3 velocidades (silêncio, brisa e turbo), inclinação de até 45°, oscilação horizontal de até 90°, uso na mesa ou fixado na parede, selo Procel e \"Triplo A em eficiência energética\" no texto, cor preto e cinza, produto de 50 × 34,5 × 65 cm (C × L × A), 3,2 kg líquidos e 3,6 kg brutos, garantia de 1 ano (3 meses legais e 9 de garantia especial). As medidas na ficha estão na ordem largura × altura × profundidade, lendo o C da WAP como largura. **Não publica se os 50 cm são da grade ou da hélice** (a página do Flow Turbo Coluna, da mesma linha, separa 50 de grade e 40 de hélice), nem vazão, consumo, cabo ou ruído.",
+        "consultadaEm": "2026-12-27"
+      },
+      {
+        "id": "amazon-B0BT4Z9LZB",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0BT4Z9LZB",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Título \"WAP Ventilador de Mesa e Parede 50cm FLOW TURBO [...] 8 Pás e 3 Velocidades, 180W 127V\", cor preto e cinza e o código FW009218 na página. Confirma modelo, cor e tensão. O anúncio B0HHQ1ZNK1, também FW009218, mostra a cor como \"Preto\" e não foi usado. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "slug": "electrolux-efd40",
+    "nome": "Electrolux Efficient DuoForce Air+ EFD40",
+    "marca": "Electrolux",
+    "modelo": "EFD40",
+    "categoria": "ventiladores",
+    "resumo": "Ventilador de mesa com hélice de 40 cm, 6 pás, 126 W e 3 velocidades, com cabo de 1,3 m, 3,55 kg e 2 anos de garantia.",
+    "atualizadoEm": "2026-12-27",
+    "specs": {
+      "tipo": "Mesa",
+      "diametroDeclaradoCm": 40,
+      "diametroHeliceCm": 40,
+      "pas": 6,
+      "vazaoM3s": null,
+      "potenciaW": 126,
+      "consumoKwhMes": null,
+      "velocidades": 3,
+      "oscilante": true,
+      "controleRemoto": null,
+      "alturaAjustavel": null,
+      "comprimentoCaboM": 1.3,
+      "tensao": "127 V ou 220 V",
+      "pesoKg": 3.55,
+      "dimensoesMm": "479 × 654 × 340",
+      "garantiaMeses": 24
+    },
+    "naoSeAplica": [
+      "alturaAjustavel"
+    ],
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0FQWG6KX4"
+    },
+    "fontes": [
+      {
+        "id": "electrolux-efd40-oficial",
+        "titulo": "Electrolux EFD40 — página oficial da Electrolux",
+        "url": "https://loja.electrolux.com.br/ventilador-de-mesa-electrolux-40cm-6-pas-efficient-duoforce-air--cinza--efd40-/p",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Ventilador de mesa de 40 cm no nome, 6 pás, 3 velocidades (mínima, média e turbo), oscilação ativada por um botão, inclinação vertical em 3 posições, cabo de 1,3 m com suporte para enrolar, grades frontal e traseira removíveis, \"eficiência energética A em todas as velocidades\" e alcance de até 17 metros no texto, cor grafite, 127 V ou 220 V (códigos 3510AIBR404 e 3510AIBR504), 65,4 cm de altura, 47,9 de largura e 34 de profundidade, 3,55 kg e garantia de 2 anos. **A página não publica potência**; ela saiu do manual. Não publica vazão, consumo nem ruído em número.",
+        "consultadaEm": "2026-12-27"
+      },
+      {
+        "id": "electrolux-efd40-manual",
+        "titulo": "Electrolux EFD40/EFD41 — manual do produto",
+        "url": "https://api.electrolux-medialibrary.com/asset/d9f912b2-aa8a-4f98-81c2-8aa71896c1f5/E4RM3Q/250607NQG3/PDF/250607NQG3.pdf",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Tabela de especificação técnica dos modelos EFD40 e EFD41: 6 pás, diâmetro da hélice de 40 cm, 126 W, 127 ou 220 V, 60 Hz; EFD40 na cor grafite. O manual é o linkado na página oficial do produto.",
+        "consultadaEm": "2026-12-27"
+      },
+      {
+        "id": "amazon-B0FQWG6KX4",
+        "titulo": "Página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0FQWG6KX4",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Título \"Electrolux Ventilador de Mesa Electrolux 40cm 6 Pás Efficient DuoForce Air+ Cinza (EFD40) 127V\", cor grafite. Confirma modelo, cor e tensão. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-27"
+      }
+    ]
   }
 ]
