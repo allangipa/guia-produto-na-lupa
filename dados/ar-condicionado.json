@@ -1416,7 +1416,13 @@
         "fonteDivergente": "amazon-B0CRSZRJ9B",
         "observacao": "A Hisense escreve 430 × 694 × 320 mm como altura × largura × profundidade. A Amazon dá 69,4 cm de altura e 43 de largura, o que sugere altura e largura trocadas na página oficial. A ficha mantém a ordem do fabricante."
       }
-    ]
+    ],
+    "imagem": {
+      "src": "/produtos/hisense-ap-12cwbrnps01.webp",
+      "alt": "Ar-condicionado portátil Hisense AP-12CWBRNPS01 branco, em perspectiva",
+      "credito": "Imagem: Hisense",
+      "origem": "https://www.hisense.com.br/ar-condicionado/portateis-portatil/"
+    }
   },
   {
     "slug": "midea-ecomaster-12000-qf",
