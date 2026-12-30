@@ -1134,6 +1134,61 @@
     }
   },
   {
+    "slug": "iphone-16e",
+    "nome": "iPhone 16e",
+    "marca": "Apple",
+    "modelo": "A3409",
+    "categoria": "celular",
+    "resumo": "O mesmo chip A18 do iPhone 16, com uma câmera traseira só, sem MagSafe e tela de 800 nits típicos. Em troca, a Apple declara 26 horas de vídeo, quatro a mais que o 16.",
+    "atualizadoEm": "2026-12-29",
+    "specs": {
+      "formato": "Barra",
+      "telaPol": 6.1,
+      "resolucao": "2532 × 1170 (460 ppp), OLED Super Retina XDR",
+      "taxaHz": null,
+      "brilhoPicoNits": 1200,
+      "chip": "A18 (CPU 6 núcleos, GPU 4 núcleos)",
+      "memoriaRamGb": null,
+      "armazenamento": "128 GB, 256 GB, 512 GB",
+      "cameraPrincipalMp": 48,
+      "teleobjetiva": "Não tem; 2x de 12 MP por recorte do sensor (52 mm)",
+      "cameraFrontalMp": 12,
+      "bateriaMah": null,
+      "horasVideo": 26,
+      "cargaRapida": "50% em 30 min com adaptador de 20 W ou superior",
+      "cargaSemFioW": null,
+      "usb": "USB-C, USB 2 (até 480 Mb/s)",
+      "sim": "Dual SIM (eSIM e nano SIM)",
+      "protecaoAgua": "IP68 (6 m por 30 min)",
+      "material": "Alumínio; Ceramic Shield na frente, vidro atrás",
+      "pesoG": 167,
+      "espessuraMm": 7.8,
+      "dimensoesMm": "146,7 × 71,5 × 7,80",
+      "garantiaMeses": null
+    },
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0DXR7GNWJ"
+    },
+    "fontes": [
+      {
+        "id": "apple-16e-specs",
+        "titulo": "iPhone 16e: especificações técnicas (Suporte da Apple Brasil)",
+        "url": "https://support.apple.com/pt-br/122208",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Ano de lançamento 2025, modelo A3409, cores preto e branco, estrutura em alumínio com frente em Ceramic Shield e traseira em vidro, capacidades de 128, 256 e 512 GB, 146,7 × 71,5 × 7,80 mm e 167 g, tela Super Retina XDR OLED de 6,1\" com 2532 × 1170 a 460 ppp, contraste 2.000.000:1, brilho máximo de 800 nits típicos e pico de 1200 nits em HDR, IP68 a 6 m por até 30 min, chip A18 com CPU de 6 núcleos, GPU de 4 e Neural Engine de 16, sistema de câmera 2 em 1 com Fusion de 48 MP f/1.6 e teleobjetiva de 2x de 12 MP (52 mm), zoom digital até 10x, frontal TrueDepth de 12 MP f/1.9, modem C1 da Apple, Wi-Fi 6, Bluetooth 5.3, botão Ação, USB-C com USB 2 (até 480 Mb/s), até 26 h de reprodução de vídeo, 21 h de streaming e 90 h de áudio, recarga de 50% em 30 min com adaptador de 20 W ou superior, recarga sem fio com carregadores padrão Qi (sem potência declarada) e dual SIM com eSIM e nano SIM. **Não publica mAh, RAM, taxa de atualização, potência da recarga sem fio nem garantia.** A página de produto do 16e no site da Apple Brasil não existe mais (redireciona para a lista de iPhones); a página de especificações do Suporte da Apple continua no ar.",
+        "consultadaEm": "2026-12-29"
+      },
+      {
+        "id": "amazon-iphone16e",
+        "titulo": "Apple iPhone 16e 128 GB: página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0DXR7GNWJ",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Título \"Apple iPhone 16e de 128 GB\", chip A18, 128 GB e o modelo A3409 na página. Confirma o modelo e a capacidade. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2026-12-29"
+      }
+    ]
+  },
+  {
     "slug": "samsung-galaxy-s25-fe",
     "nome": "Samsung Galaxy S25 FE",
     "marca": "Samsung",
