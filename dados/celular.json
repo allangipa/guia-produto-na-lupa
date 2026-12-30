@@ -1141,6 +1141,12 @@
     "categoria": "celular",
     "resumo": "O mesmo chip A18 do iPhone 16, com uma câmera traseira só, sem MagSafe e tela de 800 nits típicos. Em troca, a Apple declara 26 horas de vídeo, quatro a mais que o 16.",
     "atualizadoEm": "2026-12-29",
+    "imagem": {
+      "src": "/produtos/iphone-16e.webp",
+      "alt": "Dois iPhone 16e de costas, preto e branco, com uma câmera traseira, e um terceiro de frente",
+      "credito": "Imagem: Apple",
+      "origem": "https://support.apple.com/pt-br/122208"
+    },
     "specs": {
       "formato": "Barra",
       "telaPol": 6.1,
