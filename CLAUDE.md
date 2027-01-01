@@ -1441,8 +1441,9 @@ TAH2209. Total do site depois disso: 130 de 136 com marca, 416 linhas.
   escreve só a compatibilidade que o fabricante publica; nenhuma das três
   declara aceitar cápsula de outro sistema. Potência segue a regra das
   chaleiras: a coluna é a da versão 110/127 V, a de 220 V fica na fonte.
-  Achados: a Nespresso responde 13 de 14 campos sem contradição (por isso a
-  análise é dela); a página da Arno dá duas alturas (11 e 27,2 cm), "2
+  Achados: a Nespresso responde 13 de 14 campos (por isso a análise é dela)
+  e, na lista "Especificações principais", que fica fora da tabela técnica,
+  declara **tomada de 20 A**, classe A+ sem kWh e "5–6 cápsulas"; a página da Arno dá duas alturas (11 e 27,2 cm), "2
   temperaturas" e "4 ajustes", função XL de "até 300 ml" e "+30ml", e o
   "consumo" de 43,5 kW/h*/mês é a potência × 30 h (campo vazio, divergência
   registrada); na Passione, o manual (0,7 L, 1260 W, 1 ano) e a Mercafé, loja

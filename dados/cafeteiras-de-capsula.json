@@ -5,7 +5,7 @@
     "marca": "Nespresso",
     "modelo": "C30-BR-BK-NE2",
     "categoria": "cafeteiras-de-capsula",
-    "resumo": "A ficha mais completa das três: a Nespresso publica pressão, reservatório, potência, tempo de aquecimento, cabo, peso, medidas e garantia na mesma página. O que falta é o consumo de energia.",
+    "resumo": "A ficha mais completa das três: a Nespresso publica pressão, reservatório, potência, tempo de aquecimento, cabo, peso, medidas e garantia na mesma página. A versão de 110 V pede tomada de 20 A. De consumo, só a classe A+, sem kWh.",
     "atualizadoEm": "2027-01-01",
     "specs": {
       "sistemaCapsula": "Nespresso Original",
@@ -18,7 +18,7 @@
       "desligamentoAutomatico": "Após 9 min sem uso",
       "aquecimentoS": 25,
       "ruido": null,
-      "tensao": "110 V (a versão 220 V tem outra referência, C30-BR3-BK-NE2)",
+      "tensao": "110 V, com tomada de 20 A (a versão 220 V tem outra referência, C30-BR3-BK-NE2)",
       "comprimentoCaboCm": 90,
       "pesoKg": 2.3,
       "dimensoesMm": "110 × 205 × 330 (L × A × P)",
@@ -33,7 +33,7 @@
         "titulo": "Nespresso Essenza Mini Preta 110V: página oficial do produto",
         "url": "https://www.nespresso.com/br/pt/order/machines/original/maquina-cafe-comprar-essenza-mini-preta-110v",
         "tipo": "fabricante",
-        "oQueSaiuDaqui": "Referência C30-BR-BK-NE2, versão 110 V preta. Na tabela de especificações técnicas: peso de 2,3 kg, dimensões de 11 × 20,5 × 33 cm (L × A × P), desligamento automático após 9 min, potência de 1260 W / 12 A, cabo de 90 cm, reservatório de 0,6 L, extração por pressão em 19 bar, container para 6 cápsulas do Sistema Original, aquecimento em 25 s, cafés Espresso (40 ml) e Lungo (110 ml) e garantia de 1 ano. No texto: duas opções programáveis e \"compatível com cápsulas Nespresso\". **Não publica consumo de energia nem ruído.** A versão 220 V tem página própria, com a referência C30-BR3-BK-NE2; a tabela dessa página, em 29/12/2026, trazia dados de outra máquina (reservatório de 1,1 L, 4 kg, conectividade) e não foi usada.",
+        "oQueSaiuDaqui": "Referência C30-BR-BK-NE2, versão 110 V preta. Na tabela de especificações técnicas: peso de 2,3 kg, dimensões de 11 × 20,5 × 33 cm (L × A × P), desligamento automático após 9 min, potência de 1260 W / 12 A, cabo de 90 cm, reservatório de 0,6 L, extração por pressão em 19 bar, container para 6 cápsulas do Sistema Original, aquecimento em 25 s, cafés Espresso (40 ml) e Lungo (110 ml) e garantia de 1 ano. Na lista \"Especificações principais\" da mesma página: **tipo de tomada 20A**, peso de 2,31 kg, recipiente para \"5–6 cápsulas\" e consumo de energia \"A+\", sem kWh. No texto: duas opções programáveis e \"compatível com cápsulas Nespresso\". **Não publica consumo em kWh nem ruído.** A versão 220 V tem página própria, com a referência C30-BR3-BK-NE2; a tabela dessa página, em 29/12/2026, trazia dados de outra máquina (reservatório de 1,1 L, 4 kg, conectividade) e não foi usada.",
         "consultadaEm": "2027-01-01"
       },
       {
@@ -43,6 +43,15 @@
         "tipo": "varejo",
         "oQueSaiuDaqui": "Título \"Cafeteira Espresso Nespresso Essenza Mini Preta 127V\", fabricante Nespresso, cor preta, 127 V e número do modelo C30-BR-BK-NE3. A Nespresso lista C30-BR-BK-NE2 e C30-BR-BK-NE3 entre as referências da mesma página; a página do produto mostra a NE2. Nenhum número da ficha saiu daqui.",
         "consultadaEm": "2027-01-01"
+      }
+    ],
+    "divergencias": [
+      {
+        "campo": "capsulasUsadas",
+        "fonteAdotada": "nespresso-essenza-mini-oficial",
+        "valorDivergente": "\"5–6 cápsulas\"",
+        "fonteDivergente": "nespresso-essenza-mini-oficial",
+        "observacao": "A tabela de especificações técnicas dá 6 cápsulas; a lista \"Especificações principais\", na mesma página, dá \"5–6\". A ficha usa o número da tabela."
       }
     ]
   },
@@ -80,7 +89,7 @@
         "titulo": "Nescafé Dolce Gusto Arno Genio S Basic Grafite DGS5: página oficial do produto",
         "url": "https://www.arno.com.br/nescafe-dolce-gusto-arno-genio-s-basic-multibebidas-digital-automatica-grafite-dgs5-1510002355/p",
         "tipo": "fabricante",
-        "oQueSaiuDaqui": "Cor grafite, versões 127 V (referência 1510002355) e 220 V (1510002356). Na tabela de especificações: potência de 1450 W em 127 V e 1340 W em 220 V, \"consumo\" de 43,5 kW/h*/mês em 127 V e 40,2 em 220 V, garantia de 1 ano, cabo de 50 cm, volume de 0,8 L, largura de 11 cm, altura de 11, profundidade de 27,1 cm e peso de 2 kg. Na descrição: \"pressão até 15 bars\", tanque de água removível de 0,8 L, desligamento automático após 1 minuto de inatividade, \"2 temperaturas Quente e Frio\", função XL \"até 300 ml\" e \"mais de 45 tipos de bebidas\". No conteúdo ilustrado da mesma página: altura de 27,2 cm, \"quatro configurações de temperaturas\", \"mais de 50 tipos de bebidas\" e classificação A+ no consumo de energia. No texto longo: \"mais de 30 tipos de bebidas\", \"4 ajustes\" de temperatura e função XL de \"+30ml\". **Não publica tempo de aquecimento, capacidade do compartimento de cápsulas nem ruído.** A página não escreve que a máquina aceita outra cápsula além das Nescafé Dolce Gusto.",
+        "oQueSaiuDaqui": "Cor grafite, versões 127 V (referência 1510002355) e 220 V (1510002356). Na tabela de especificações: potência de 1450 W em 127 V e 1340 W em 220 V, \"consumo\" de 43,5 kW/h*/mês em 127 V e 40,2 em 220 V, garantia de 1 ano, cabo de 50 cm, volume de 0,8 L, material plástico, largura de 11 cm, altura de 11, profundidade de 27,1 cm e peso de 2 kg. Na descrição: \"pressão até 15 bars\", tanque de água removível de 0,8 L, desligamento automático após 1 minuto de inatividade, \"2 temperaturas Quente e Frio\", função XL \"até 300 ml\" e \"mais de 45 tipos de bebidas\". No conteúdo ilustrado da mesma página: altura de 27,2 cm, \"quatro configurações de temperaturas\", \"mais de 50 tipos de bebidas\" e classificação A+ no consumo de energia. No texto longo: \"mais de 30 tipos de bebidas\", \"4 ajustes\" de temperatura, \"de ambiente até muito quente\", chá gelado entre as bebidas e função XL de \"+30ml\". **Não publica tempo de aquecimento, capacidade do compartimento de cápsulas nem ruído.** A página não escreve que a máquina aceita outra cápsula além das Nescafé Dolce Gusto.",
         "consultadaEm": "2027-01-01"
       },
       {

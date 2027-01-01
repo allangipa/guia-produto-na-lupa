@@ -33,15 +33,17 @@ linhas:
   - criterio: "Tempo de aquecimento"
     valores: ["**25 s**", "Não informa"]
   - criterio: "Cápsulas usadas no compartimento"
-    valores: ["**6**", "Não informa"]
+    valores: ["**6** na tabela, \"5–6\" em outra lista", "Não informa"]
   - criterio: "Potência (110/127 V)"
     valores: ["1260 W", "1450 W"]
   - criterio: "Consumo de energia"
-    valores: ["Não informa", "Não informa (o número publicado é a potência × 30 h)"]
+    valores: ["Só a classe A+, sem kWh", "Classe A+; o número publicado é a potência × 30 h"]
   - criterio: "Desligamento automático"
     valores: ["Após 9 min sem uso", "Após 1 min sem uso"]
   - criterio: "Tensão"
     valores: ["110 V; a de 220 V é outra referência", "127 V ou 220 V, versões separadas"]
+  - criterio: "Tipo de tomada"
+    valores: ["20 A", "Não informa"]
   - criterio: "Cabo"
     valores: ["**90 cm**", "50 cm"]
   - criterio: "Peso"
@@ -58,7 +60,7 @@ vencedores:
       amazon: "https://www.amazon.com.br/dp/B0BMW95J7F"
   - perfil: "Quem quer bebida gelada, pelo declarado"
     produto: "Nescafé Dolce Gusto Genio S Basic DGS5"
-    porque: "A página da Arno diz que a Genio S Basic prepara **bebidas quentes e frias**. A da Nespresso não fala em bebida fria na Essenza Mini."
+    porque: "A página da Arno diz que a Genio S Basic prepara **bebidas quentes e frias**. O ajuste mais baixo que ela descreve é \"ambiente\", e a página não diz que a máquina gela a água. A da Nespresso não fala em bebida fria na Essenza Mini."
     lojas:
       amazon: "https://www.amazon.com.br/dp/B0BMW95J7F"
   - perfil: "Quem quer saber quanto espera para o primeiro café"
@@ -66,15 +68,15 @@ vencedores:
     porque: "A Nespresso declara **25 segundos** de aquecimento. A Arno não publica esse tempo para a Genio S Basic."
     lojas:
       amazon: "https://www.amazon.com.br/dp/B099ZJQXMF"
-  - perfil: "Quem quer a ficha sem contradição"
+  - perfil: "Quem quer a ficha mais completa"
     produto: "Nespresso Essenza Mini C30"
-    porque: "A tabela da Nespresso responde 13 dos 14 campos que esta categoria confere, sem discordar do próprio texto. A página da Arno dá duas alturas, dois números de ajustes de temperatura e dois tamanhos para a função XL."
+    porque: "A tabela da Nespresso responde 13 dos 14 campos que esta categoria confere. A única diferença dentro da página é o compartimento, de 6 cápsulas num trecho e 5–6 em outro. A página da Arno dá duas alturas, dois números de ajustes de temperatura e dois tamanhos para a função XL."
     lojas:
       amazon: "https://www.amazon.com.br/dp/B099ZJQXMF"
 lacunas:
-  - "Nenhum dos dois fabricantes publica um consumo de energia medido. O \"43,5 kW/h*/mês\" da Arno é a potência de 1450 W vezes 30 horas, sem nota dizendo de onde vêm as horas."
+  - "Nenhum dos dois fabricantes publica um consumo medido em kWh; os dois escrevem só a classe A+. O \"43,5 kW/h*/mês\" da Arno é a potência de 1450 W vezes 30 horas, sem nota dizendo de onde vêm as horas."
   - "Nenhum dos dois declara compatibilidade com a cápsula do outro sistema, e este site não afirma o que o fabricante não escreve."
-  - "A Arno não publica o tempo de aquecimento nem quantas cápsulas usadas cabem na máquina."
+  - "A Arno não publica o tempo de aquecimento, o tipo de tomada nem quantas cápsulas usadas cabem na máquina."
   - "A Nespresso não diz se a Essenza Mini prepara bebida fria nem se tem ajuste de temperatura."
   - "Nenhum dos dois publica o ruído."
 perguntas:
@@ -83,14 +85,14 @@ perguntas:
   - pergunta: "A cápsula da Nespresso serve na Dolce Gusto?"
     resposta: "Nenhum dos dois fabricantes declara isso. A Nespresso cita cápsulas do **Sistema Original** para a Essenza Mini, e a Arno vende a Genio S Basic como máquina **Nescafé Dolce Gusto**, sem listar outra cápsula. Sem declaração do fabricante, este site não afirma que uma cápsula funciona na máquina do outro sistema."
   - pergunta: "Qual gasta menos energia, Nespresso ou Dolce Gusto?"
-    resposta: "As fichas não permitem responder. A Nespresso não publica consumo. A Arno publica 43,5 kWh por mês em 127 V, mas o número é a potência de 1450 W vezes 30 horas, não uma medição. O que as duas publicam é o desligamento automático: **após 9 minutos** sem uso na Essenza Mini e **após 1 minuto** na Genio S Basic."
+    resposta: "As fichas não permitem responder. As duas escrevem classe A+. A Nespresso não publica consumo em kWh. A Arno publica 43,5 kWh por mês em 127 V, mas o número é a potência de 1450 W vezes 30 horas, não uma medição. O que as duas publicam é o desligamento automático: **após 9 minutos** sem uso na Essenza Mini e **após 1 minuto** na Genio S Basic."
   - pergunta: "A Dolce Gusto Genio S Basic faz bebida gelada?"
-    resposta: "A página da Arno diz que sim: fala em **bebidas quentes e frias** e em \"2 temperaturas Quente e Frio\". A mesma página, em outros trechos, fala em quatro ajustes de temperatura, e não explica a diferença. A Nespresso não menciona bebida fria na Essenza Mini."
+    resposta: "A página da Arno diz que sim: fala em **bebidas quentes e frias** e em \"2 temperaturas Quente e Frio\". A mesma página, em outros trechos, fala em quatro ajustes de temperatura, de \"ambiente\" até \"muito quente\". Ou seja, o mínimo declarado é a temperatura ambiente, e a página não diz que a máquina gela a água. A Nespresso não menciona bebida fria na Essenza Mini."
 fontes:
   - titulo: "Nespresso Essenza Mini Preta 110V: página oficial do produto"
     url: "https://www.nespresso.com/br/pt/order/machines/original/maquina-cafe-comprar-essenza-mini-preta-110v"
     tipo: "fabricante"
-    oQueSaiuDaqui: "Referência C30-BR-BK-NE2. Peso de 2,3 kg, 11 × 20,5 × 33 cm, desligamento automático após 9 min, 1260 W / 12 A, cabo de 90 cm, reservatório de 0,6 L, 19 bar, container para 6 cápsulas do Sistema Original, aquecimento em 25 s, Espresso de 40 ml e Lungo de 110 ml programáveis e garantia de 1 ano. Não publica consumo nem ruído."
+    oQueSaiuDaqui: "Referência C30-BR-BK-NE2. Peso de 2,3 kg, 11 × 20,5 × 33 cm, desligamento automático após 9 min, 1260 W / 12 A, cabo de 90 cm, reservatório de 0,6 L, 19 bar, container para 6 cápsulas do Sistema Original, aquecimento em 25 s, Espresso de 40 ml e Lungo de 110 ml programáveis e garantia de 1 ano. Em outra lista da mesma página: tomada de 20 A, classe A+ e \"5–6 cápsulas\". Não publica consumo em kWh nem ruído."
     consultadaEm: "2027-01-01"
   - titulo: "Nescafé Dolce Gusto Arno Genio S Basic Grafite DGS5: página oficial do produto"
     url: "https://www.arno.com.br/nescafe-dolce-gusto-arno-genio-s-basic-multibebidas-digital-automatica-grafite-dgs5-1510002355/p"
@@ -113,7 +115,9 @@ fontes:
 
 **Vai de Essenza Mini** se você já escolheu as cápsulas do Sistema Original da Nespresso e quer uma máquina de dois botões: Espresso de 40 ml e Lungo de 110 ml, 19 bar declarados e 25 segundos de aquecimento.
 
-**Vai de Genio S Basic** se você quer as cápsulas Nescafé Dolce Gusto, um tanque maior e bebida gelada: a Arno declara 0,8 litro de água e bebidas quentes e frias.
+**Vai de Genio S Basic** se você quer as cápsulas Nescafé Dolce Gusto, um tanque maior e bebidas frias: a Arno declara 0,8 litro de água e bebidas quentes e frias.
+
+**Antes de comprar a Essenza Mini de 110 V, olhe a tomada.** A Nespresso declara tomada de **20 A**, a de furos mais largos. O plugue de 20 A não entra na tomada comum de 10 A.
 
 A escolha de verdade é a da cápsula. Cada fabricante declara só o próprio sistema, e a máquina não decide isso por você depois da compra.
 
@@ -141,24 +145,24 @@ Os tamanhos da Essenza Mini estão escritos: 40 ml no Espresso e 110 ml no Lungo
 
 ## Quente e frio
 
-A Arno declara que a Genio S Basic prepara bebidas quentes e frias. A mesma página fala em "2 temperaturas Quente e Frio" num trecho e em quatro ajustes de temperatura em outro. A Nespresso não fala em bebida fria nem em ajuste de temperatura na Essenza Mini.
+A Arno declara que a Genio S Basic prepara bebidas quentes e frias. A mesma página fala em "2 temperaturas Quente e Frio" num trecho e em quatro ajustes de temperatura em outro, de "ambiente" até "muito quente". O mínimo declarado é a temperatura ambiente: a página cita chá gelado, mas não diz que a máquina gela a água. A Nespresso não fala em bebida fria nem em ajuste de temperatura na Essenza Mini.
 
 ## Energia
 
 A Essenza Mini declara **1260 W** na versão de 110 V. A Genio S Basic, **1450 W** em 127 V e 1340 W em 220 V.
 
-A Arno publica um campo de consumo, "43,5 kW/h*/mês", e ele é exatamente 1450 W vezes 30 horas, como se a máquina ficasse uma hora por dia na potência máxima. A página não explica o asterisco. Não é consumo medido, e a [ficha da Genio S Basic](/produtos/dolce-gusto-genio-s-basic-dgs5/) deixa o campo vazio. A Nespresso não publica consumo nenhum.
+A Arno publica um campo de consumo, "43,5 kW/h*/mês", e ele é exatamente 1450 W vezes 30 horas, como se a máquina ficasse uma hora por dia na potência máxima. A página não explica o asterisco. Não é consumo medido, e a [ficha da Genio S Basic](/produtos/dolce-gusto-genio-s-basic-dgs5/) deixa o campo vazio. A Nespresso não publica consumo em kWh. As duas páginas escrevem classe A+ e param aí.
 
 O que as duas escrevem é o desligamento automático: **9 minutos** sem uso na Essenza Mini e **1 minuto** na Genio S Basic.
 
 ## Tamanho e instalação
 
-A Nespresso dá 11 × 20,5 × 33 cm, 2,3 kg e cabo de 90 cm. A Arno dá 11 cm de largura, 27,1 cm de profundidade, 2 kg e cabo de 50 cm. A altura aparece duas vezes na página da Arno, com 11 cm na tabela e 27,2 cm no conteúdo ilustrado; a ficha publica as duas.
+A Nespresso dá 11 × 20,5 × 33 cm, 2,3 kg, cabo de 90 cm e tomada de 20 A na versão de 110 V. A Arno não diz o tipo de tomada; dá 11 cm de largura, 27,1 cm de profundidade, 2 kg e cabo de 50 cm. A altura aparece duas vezes na página da Arno, com 11 cm na tabela e 27,2 cm no conteúdo ilustrado; a ficha publica as duas.
 
 As duas declaram garantia de 1 ano.
 
 ## O que nenhuma das duas responde
 
-Consumo de energia medido e ruído faltam nas duas. A Arno também não publica o tempo de aquecimento nem quantas cápsulas usadas cabem na máquina. A Nespresso não diz se a Essenza Mini tem ajuste de temperatura.
+Consumo medido em kWh e ruído faltam nas duas. A Arno também não publica o tempo de aquecimento nem quantas cápsulas usadas cabem na máquina. A Nespresso não diz se a Essenza Mini tem ajuste de temperatura.
 
 Para ver a terceira máquina da categoria, a TRES Passione, e as três lado a lado, leia o [guia de cafeteiras de cápsula](/guias/cafeteiras-de-capsula/). A Essenza Mini tem também uma [análise da ficha](/reviews/nespresso-essenza-mini-c30/).

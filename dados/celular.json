@@ -1139,7 +1139,7 @@
     "marca": "Apple",
     "modelo": "A3409",
     "categoria": "celular",
-    "resumo": "O mesmo chip A18 do iPhone 16, com uma câmera traseira só, sem MagSafe e tela de 800 nits típicos. Em troca, a Apple declara 26 horas de vídeo, quatro a mais que o 16.",
+    "resumo": "Chip A18 com um núcleo de GPU a menos que o do iPhone 16, uma câmera traseira só, sem MagSafe e tela de 800 nits típicos. Em troca, a Apple declara 26 horas de vídeo, quatro a mais que o 16.",
     "atualizadoEm": "2026-12-29",
     "imagem": {
       "src": "/produtos/iphone-16e.webp",
