@@ -1,0 +1,191 @@
+[
+  {
+    "slug": "nespresso-essenza-mini-c30",
+    "nome": "Nespresso Essenza Mini C30",
+    "marca": "Nespresso",
+    "modelo": "C30-BR-BK-NE2",
+    "categoria": "cafeteiras-de-capsula",
+    "resumo": "A ficha mais completa das três: a Nespresso publica pressão, reservatório, potência, tempo de aquecimento, cabo, peso, medidas e garantia na mesma página. O que falta é o consumo de energia.",
+    "atualizadoEm": "2027-01-01",
+    "specs": {
+      "sistemaCapsula": "Nespresso Original",
+      "pressaoBar": 19,
+      "tamanhosBebida": "Espresso 40 ml e Lungo 110 ml, programáveis",
+      "reservatorioL": 0.6,
+      "capsulasUsadas": 6,
+      "potenciaW": 1260,
+      "consumoKwhMes": null,
+      "desligamentoAutomatico": "Após 9 min sem uso",
+      "aquecimentoS": 25,
+      "ruido": null,
+      "tensao": "110 V (a versão 220 V tem outra referência, C30-BR3-BK-NE2)",
+      "comprimentoCaboCm": 90,
+      "pesoKg": 2.3,
+      "dimensoesMm": "110 × 205 × 330 (L × A × P)",
+      "garantia": "1 ano"
+    },
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B099ZJQXMF"
+    },
+    "fontes": [
+      {
+        "id": "nespresso-essenza-mini-oficial",
+        "titulo": "Nespresso Essenza Mini Preta 110V: página oficial do produto",
+        "url": "https://www.nespresso.com/br/pt/order/machines/original/maquina-cafe-comprar-essenza-mini-preta-110v",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Referência C30-BR-BK-NE2, versão 110 V preta. Na tabela de especificações técnicas: peso de 2,3 kg, dimensões de 11 × 20,5 × 33 cm (L × A × P), desligamento automático após 9 min, potência de 1260 W / 12 A, cabo de 90 cm, reservatório de 0,6 L, extração por pressão em 19 bar, container para 6 cápsulas do Sistema Original, aquecimento em 25 s, cafés Espresso (40 ml) e Lungo (110 ml) e garantia de 1 ano. No texto: duas opções programáveis e \"compatível com cápsulas Nespresso\". **Não publica consumo de energia nem ruído.** A versão 220 V tem página própria, com a referência C30-BR3-BK-NE2; a tabela dessa página, em 29/12/2026, trazia dados de outra máquina (reservatório de 1,1 L, 4 kg, conectividade) e não foi usada.",
+        "consultadaEm": "2027-01-01"
+      },
+      {
+        "id": "amazon-essenza-mini",
+        "titulo": "Cafeteira Espresso Nespresso Essenza Mini Preta 127V: página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B099ZJQXMF",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Título \"Cafeteira Espresso Nespresso Essenza Mini Preta 127V\", fabricante Nespresso, cor preta, 127 V e número do modelo C30-BR-BK-NE3. A Nespresso lista C30-BR-BK-NE2 e C30-BR-BK-NE3 entre as referências da mesma página; a página do produto mostra a NE2. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "slug": "dolce-gusto-genio-s-basic-dgs5",
+    "nome": "Nescafé Dolce Gusto Genio S Basic DGS5",
+    "marca": "Arno",
+    "modelo": "DGS5",
+    "categoria": "cafeteiras-de-capsula",
+    "resumo": "A Arno publica 0,8 litro de reservatório e desligamento após 1 minuto sem uso, mas a própria página se contradiz na altura (11 ou 27,2 cm), nos ajustes de temperatura (2 ou 4) e no tamanho da função XL.",
+    "atualizadoEm": "2027-01-01",
+    "specs": {
+      "sistemaCapsula": "Nescafé Dolce Gusto",
+      "pressaoBar": 15,
+      "tamanhosBebida": "Função XL: até 300 ml num trecho da página, \"+30 ml\" em outro",
+      "reservatorioL": 0.8,
+      "capsulasUsadas": null,
+      "potenciaW": 1450,
+      "consumoKwhMes": null,
+      "desligamentoAutomatico": "Após 1 min sem uso",
+      "aquecimentoS": null,
+      "ruido": null,
+      "tensao": "127 V ou 220 V, versões separadas",
+      "comprimentoCaboCm": 50,
+      "pesoKg": 2,
+      "dimensoesMm": "Largura 110 e profundidade 271; altura de 110 ou 272, a página traz os dois",
+      "garantia": "1 ano"
+    },
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B0BMW95J7F"
+    },
+    "fontes": [
+      {
+        "id": "arno-dgs5-oficial",
+        "titulo": "Nescafé Dolce Gusto Arno Genio S Basic Grafite DGS5: página oficial do produto",
+        "url": "https://www.arno.com.br/nescafe-dolce-gusto-arno-genio-s-basic-multibebidas-digital-automatica-grafite-dgs5-1510002355/p",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Cor grafite, versões 127 V (referência 1510002355) e 220 V (1510002356). Na tabela de especificações: potência de 1450 W em 127 V e 1340 W em 220 V, \"consumo\" de 43,5 kW/h*/mês em 127 V e 40,2 em 220 V, garantia de 1 ano, cabo de 50 cm, volume de 0,8 L, largura de 11 cm, altura de 11, profundidade de 27,1 cm e peso de 2 kg. Na descrição: \"pressão até 15 bars\", tanque de água removível de 0,8 L, desligamento automático após 1 minuto de inatividade, \"2 temperaturas Quente e Frio\", função XL \"até 300 ml\" e \"mais de 45 tipos de bebidas\". No conteúdo ilustrado da mesma página: altura de 27,2 cm, \"quatro configurações de temperaturas\", \"mais de 50 tipos de bebidas\" e classificação A+ no consumo de energia. No texto longo: \"mais de 30 tipos de bebidas\", \"4 ajustes\" de temperatura e função XL de \"+30ml\". **Não publica tempo de aquecimento, capacidade do compartimento de cápsulas nem ruído.** A página não escreve que a máquina aceita outra cápsula além das Nescafé Dolce Gusto.",
+        "consultadaEm": "2027-01-01"
+      },
+      {
+        "id": "amazon-dgs5",
+        "titulo": "Cafeteira Arno Nescafé Dolce Gusto Genio S Basic Grafite DGS5: página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B0BMW95J7F",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Título com \"Genio S Basic Grafite DGS5\" e 110 V, fabricante Arno, cor grafite e número do modelo 1510002267, que não é nenhuma das duas referências que a Arno mostra na página dela (1510002355 e 1510002356). Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2027-01-01"
+      }
+    ],
+    "divergencias": [
+      {
+        "campo": "consumoKwhMes",
+        "fonteAdotada": "arno-dgs5-oficial",
+        "valorDivergente": "\"43,5 kW/h*/mês\" em 127 V e \"40,2\" em 220 V",
+        "fonteDivergente": "arno-dgs5-oficial",
+        "observacao": "Os dois números são a potência declarada vezes 30 horas: 1450 W × 30 h = 43,5 kWh, e 1340 W × 30 h = 40,2 kWh. Ou seja, a máquina ligada na potência máxima uma hora por dia, todos os dias, uma hipótese que a página não escreve; o asterisco do campo não tem nota explicando. Não é medição de consumo, e o campo ficou vazio. A página da versão branca (DGS1) traz 40,2 para as duas tensões."
+      },
+      {
+        "campo": "dimensoesMm",
+        "fonteAdotada": "arno-dgs5-oficial",
+        "valorDivergente": "Altura de 11 cm na tabela, 27,2 cm no conteúdo ilustrado",
+        "fonteDivergente": "arno-dgs5-oficial",
+        "observacao": "A tabela de especificações dá 11 cm de altura, o mesmo número da largura; o conteúdo ilustrado da mesma página dá 27,2 cm. A ficha publica as duas e não escolhe. A página da versão branca (DGS1) traz 27,2 cm na tabela."
+      }
+    ]
+  },
+  {
+    "slug": "tres-passione",
+    "nome": "TRES Passione",
+    "marca": "3 Corações",
+    "modelo": "20038999",
+    "categoria": "cafeteiras-de-capsula",
+    "resumo": "Três botões, cada um com a sua pressão, e volumes programáveis de 30 a 250 ml, pelo manual. O manual e a loja oficial do grupo discordam no reservatório (0,7 L ou 650 ml), na potência e na garantia.",
+    "atualizadoEm": "2027-01-01",
+    "specs": {
+      "sistemaCapsula": "TRES",
+      "pressaoBar": 15,
+      "tamanhosBebida": "Espresso 50 ml, cremosas 80 ml, filtrados e chás 100 ml; programáveis de 30 a 250 ml",
+      "reservatorioL": null,
+      "capsulasUsadas": 4,
+      "potenciaW": null,
+      "consumoKwhMes": null,
+      "desligamentoAutomatico": "Configurável: 5, 9 ou 30 min, ou desativado",
+      "aquecimentoS": null,
+      "ruido": "Menos de 70 dB(A)",
+      "tensao": "127 V (vendida como 110 V) ou 220 V, versões separadas",
+      "comprimentoCaboCm": null,
+      "pesoKg": 3.7,
+      "dimensoesMm": "120 × 237 × 321 (o manual não diz qual é cada eixo)",
+      "garantia": "1 ano no certificado do manual; a Mercafé, loja do grupo, anuncia 5 anos (incluindo os 90 dias legais) na página dela, sem dizer se vale para compra em outra loja"
+    },
+    "lojas": {
+      "amazon": "https://www.amazon.com.br/dp/B08S1HB8G9"
+    },
+    "fontes": [
+      {
+        "id": "tres-passione-manual",
+        "titulo": "TRES Passione: manual de instruções (Escolha TRES, 3 Corações)",
+        "url": "https://www.escolhatres.com.br/wp-content/uploads/2021/05/220207_TRES_169_Manual_PASSIONE_210x150_v8.pdf",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Dados técnicos: máx. 15 bar, 0.7L, 3,7 kg, menos de 70 dB A, 127V/60Hz: 1260W e 220V/60Hz: 1150W, dimensões de 120, 237 e 321 mm. Tecla laranja para espressos (exemplo de 50 mL), azul para cappuccinos e bebidas cremosas (80 mL), verde para filtrados e chás (100 mL), cada uma com a pressão do seu tipo de bebida; volume programável de 30 mL a 250 mL. Economia de energia configurável: desligada, 30, 9 ou 5 min; o manual não diz claramente qual vem de fábrica. Certificado de garantia de 1 ano da Três Corações Alimentos S/A. **Não publica tempo de aquecimento, comprimento do cabo nem consumo.**",
+        "consultadaEm": "2027-01-01"
+      },
+      {
+        "id": "tres-passione-oficial",
+        "titulo": "TRES Passione: página oficial da máquina (Escolha TRES)",
+        "url": "https://www.escolhatres.com.br/produto/maquinas/passione/",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Cores preto brilhante e vermelho brilhante, \"a máquina mais compacta da linha TRES\", compartimento interno para até 4 cápsulas usadas e sistema multipressão para espressos, bebidas cremosas, cafés filtrados e chás. Liga para o manual e o guia rápido. Não traz tabela de especificações nem código do modelo.",
+        "consultadaEm": "2027-01-01"
+      },
+      {
+        "id": "mercafe-passione",
+        "titulo": "Cafeteira Espresso Passione Preta: Mercafé, loja oficial do Grupo 3corações",
+        "url": "https://www.mercafe.com.br/cafeteira-espresso-passione-preta-tres-3-coracoes/p",
+        "tipo": "fabricante",
+        "oQueSaiuDaqui": "Loja da Três Corações Alimentos S.A. Versão 110 V preta com referência 20038999 e EAN 7896045101498; versão 220 V com referência 20039016. Especificação elétrica de 127V | 60Hz | 1250W e 220V | 60Hz | 1200W, \"multipressão 2 e 15 bar\", reservatório de 650 ml, compartimento para até 4 cápsulas usadas, \"compatível exclusivamente com cápsulas TRES\", livre de BPA e \"garantia de 5 anos (incluindo 90 dias do prazo legal)\".",
+        "consultadaEm": "2027-01-01"
+      },
+      {
+        "id": "amazon-passione",
+        "titulo": "3 Corações TRES Cafeteira Espresso e Multibebida Passione Preta 127V: página do produto na Amazon Brasil",
+        "url": "https://www.amazon.com.br/dp/B08S1HB8G9",
+        "tipo": "varejo",
+        "oQueSaiuDaqui": "Título \"Passione Preta - 127V\", marca TRES, 127 V e número do modelo 20038998, um dígito diferente da referência 20038999 que a Mercafé dá para a preta de 110 V; a 3 Corações não publica 20038998 para nenhuma versão. Nenhum número da ficha saiu daqui.",
+        "consultadaEm": "2027-01-01"
+      }
+    ],
+    "divergencias": [
+      {
+        "campo": "reservatorioL",
+        "fonteAdotada": "tres-passione-manual",
+        "valorDivergente": "650 ml",
+        "fonteDivergente": "mercafe-passione",
+        "observacao": "O manual dá 0,7 L nos dados técnicos; a loja oficial do grupo escreve 650 ml. As duas fontes são da 3 Corações, e a ficha não escolhe entre elas: o campo ficou vazio."
+      },
+      {
+        "campo": "potenciaW",
+        "fonteAdotada": "tres-passione-manual",
+        "valorDivergente": "1250 W em 127 V e 1200 W em 220 V",
+        "fonteDivergente": "mercafe-passione",
+        "observacao": "O manual dá 1260 W em 127 V e 1150 W em 220 V; a loja oficial do grupo dá 1250 W e 1200 W. Campo vazio pelo mesmo motivo do reservatório."
+      }
+    ]
+  }
+]

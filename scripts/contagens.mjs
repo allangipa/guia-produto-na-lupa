@@ -59,7 +59,7 @@ function valor(s) {
 // Nome da categoria como aparece no texto, para a forma "Quarenta e cinco secadores".
 const NOMES = {
   cozinha: "air fryers?", audio: "fones?", celular: "celulares", tablets: "tablets",
-  monitores: "monitores", tvs: "TVs", inversores: "inversores", "paineis-solares": "painéis solares", "baterias-estacionarias": "baterias", liquidificadores: "liquidificadores", cafeteiras: "cafeteiras",
+  monitores: "monitores", tvs: "TVs", inversores: "inversores", "paineis-solares": "painéis solares", "baterias-estacionarias": "baterias", liquidificadores: "liquidificadores", cafeteiras: "cafeteiras", "cafeteiras-de-capsula": "cafeteiras de cápsula",
   aspiradores: "aspiradores", secadores: "secadores", batedeiras: "batedeiras",
   "escovas-secadoras": "escovas", ferros: "ferros", sanduicheiras: "sanduicheiras",
   torradeiras: "torradeiras", mixers: "mixers", processadores: "processadores",

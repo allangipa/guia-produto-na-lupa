@@ -1429,6 +1429,29 @@ TAH2209. Total do site depois disso: 130 de 136 com marca, 416 linhas.
   preenchido com "Não se aplica"; a Electrolux não publica potência do ECM30.
   Site da Black+Decker Brasil está fora do ar — os dois modelos deles ficaram
   de fora por falta de foto oficial.
+- **Cafeteiras de cápsula** (`dados/cafeteiras-de-capsula.json`, esquema
+  `camposCafeteiraCapsula`) abriu em 01/01/2027 (P-0037), separada das de
+  filtro como a nota acima previa, com três fichas, uma por sistema, saídas do
+  ranking de cafeteiras da Amazon de 27/12/2026: Nespresso Essenza Mini C30
+  preta 110 V (ref. C30-BR-BK-NE2), Arno Nescafé Dolce Gusto Genio S Basic
+  DGS5 grafite 127 V e TRES Passione preta 110 V (ref. 20038999). Nasceu com as
+  três peças: guia `cafeteiras-de-capsula`, comparativo
+  `nespresso-essenza-mini-vs-dolce-gusto-genio-s-basic` e análise
+  `nespresso-essenza-mini-c30`. O eixo é o **sistema de cápsula**, e o campo
+  escreve só a compatibilidade que o fabricante publica; nenhuma das três
+  declara aceitar cápsula de outro sistema. Potência segue a regra das
+  chaleiras: a coluna é a da versão 110/127 V, a de 220 V fica na fonte.
+  Achados: a Nespresso responde 13 de 14 campos sem contradição (por isso a
+  análise é dela); a página da Arno dá duas alturas (11 e 27,2 cm), "2
+  temperaturas" e "4 ajustes", função XL de "até 300 ml" e "+30ml", e o
+  "consumo" de 43,5 kW/h*/mês é a potência × 30 h (campo vazio, divergência
+  registrada); na Passione, o manual (0,7 L, 1260 W, 1 ano) e a Mercafé, loja
+  oficial do grupo (650 ml, 1250 W, 5 anos "incluindo 90 dias do prazo
+  legal"), discordam, e reservatório e potência ficaram vazios. A página da
+  Essenza Mini 220 V (C30-BR3-BK-NE2) mostrava em 29/12/2026 a tabela de outra
+  máquina e não foi usada. Os códigos de modelo das listagens da Amazon não
+  batem com os do fabricante em duas fichas (Arno 1510002267, TRES 20038998):
+  título, cor e tensão batem, e a nota está na fonte de varejo de cada uma.
 - **Aspiradores** (`dados/aspiradores.json`, esquema `camposAspirador`) tem
   **TRÊS campos de capacidade**, e não um: `capacidadeTotalL` (o balde),
   `capacidadeUtilL` (o que cabe de sólido) e `capacidadeUtilLiquidosL`. São

@@ -180,6 +180,13 @@ export const categorias: Categoria[] = [
     dorPrincipal: "A xícara do anúncio tem 40 ml — quantas canecas de verdade isso dá?",
   },
   {
+    slug: "cafeteiras-de-capsula",
+    nome: "Cafeteiras de cápsula",
+    descricao:
+      "Cafeteiras de espresso em cápsula, com o sistema que cada fabricante declara, a pressão da bomba e o reservatório em litros.",
+    dorPrincipal: "Nespresso, Dolce Gusto ou TRES: cada máquina só declara a cápsula do próprio sistema.",
+  },
+  {
     slug: "lavadoras",
     nome: "Máquinas de lavar",
     descricao:
@@ -436,6 +443,7 @@ export const ORDEM_NA_HOME: string[] = [
   "batedeiras",
   "mixers",
   "processadores",
+  "cafeteiras-de-capsula",
 ];
 
 /** A posicao de uma categoria na home. Quem nao esta na lista vai para o fim. */

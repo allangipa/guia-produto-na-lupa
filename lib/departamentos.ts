@@ -52,7 +52,7 @@ export const departamentos: Departamento[] = [
     slug: "cozinha",
     nome: "Cozinha",
     descricao: "Eletroportátil de bancada, com a medida do anúncio convertida.",
-    categorias: ["cozinha", "sanduicheiras", "cafeteiras", "liquidificadores",
+    categorias: ["cozinha", "sanduicheiras", "cafeteiras", "cafeteiras-de-capsula", "liquidificadores",
       "torradeiras", "chaleiras", "espremedores", "batedeiras",
       "mixers", "processadores", "purificadores", "cooktops"],
   },

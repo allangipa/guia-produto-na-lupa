@@ -1471,6 +1471,154 @@ export const camposLiquidificador: Campo[] = [
 ];
 
 /**
+ * Cafeteiras de espresso em cápsula. Categoria separada das de filtro porque a
+ * ficha é de outro tipo: o que decide a compra é o sistema de cápsula, a
+ * pressão da bomba e o reservatório, e não as "xícaras" de 40 ml.
+ *
+ * O sistema de cápsula vem primeiro porque é a escolha que prende: cada
+ * fabricante só declara compatibilidade com o próprio sistema, e o campo
+ * escreve o que ele declara, nada além disso. A potência segue a regra das
+ * chaleiras: a coluna traz a da versão de 110/127 V, e a de 220 V fica na
+ * fonte de cada ficha.
+ */
+export const camposCafeteiraCapsula: Campo[] = [
+  {
+    chave: "sistemaCapsula",
+    rotulo: "Sistema de cápsula",
+    grupo: "Sistema",
+    tipo: "texto",
+    filtro: "opcoes",
+    ajuda:
+      "A cápsula que o fabricante declara para a máquina. Este site escreve só a compatibilidade que ele publica.",
+    contaTransparencia: true,
+  },
+  {
+    chave: "pressaoBar",
+    rotulo: "Pressão declarada",
+    grupo: "Sistema",
+    tipo: "numero",
+    unidade: "bar",
+    filtro: "faixa",
+    ajuda:
+      "A pressão máxima da bomba, como o fabricante escreve. Não é medida na xícara, e nenhuma página diz a pressão de cada bebida.",
+    contaTransparencia: true,
+  },
+  {
+    chave: "tamanhosBebida",
+    rotulo: "Tamanhos de bebida",
+    grupo: "Sistema",
+    tipo: "texto",
+    ajuda: "Os volumes que os botões servem, em mililitros, quando o fabricante publica.",
+    contaTransparencia: true,
+  },
+  {
+    chave: "reservatorioL",
+    rotulo: "Reservatório de água",
+    grupo: "Água e cápsulas",
+    tipo: "numero",
+    unidade: "L",
+    melhor: "maior",
+    filtro: "faixa",
+    contaTransparencia: true,
+  },
+  {
+    chave: "capsulasUsadas",
+    rotulo: "Compartimento de cápsulas usadas",
+    grupo: "Água e cápsulas",
+    tipo: "numero",
+    unidade: "cápsulas",
+    melhor: "maior",
+    ajuda: "Quantas cápsulas usadas cabem antes de esvaziar, quando o fabricante publica.",
+    contaTransparencia: true,
+  },
+  {
+    chave: "potenciaW",
+    rotulo: "Potência na versão 110/127 V",
+    grupo: "Energia",
+    tipo: "numero",
+    unidade: "W",
+    filtro: "faixa",
+    ajuda:
+      "A mesma máquina costuma ter uma potência por tensão. Esta coluna traz a da versão de 110/127 V; a de 220 V está na fonte de cada ficha.",
+    contaTransparencia: true,
+  },
+  {
+    chave: "consumoKwhMes",
+    rotulo: "Consumo declarado",
+    grupo: "Energia",
+    tipo: "numero",
+    unidade: "kWh/mês",
+    melhor: "menor",
+    ajuda:
+      "Só entra quando é consumo de verdade. Potência multiplicada por um número de horas, sem dizer quais, fica de fora e vai para as divergências.",
+    contaTransparencia: true,
+  },
+  {
+    chave: "desligamentoAutomatico",
+    rotulo: "Desligamento automático",
+    grupo: "Energia",
+    tipo: "texto",
+    contaTransparencia: true,
+  },
+  {
+    chave: "aquecimentoS",
+    rotulo: "Tempo de aquecimento",
+    grupo: "Energia",
+    tipo: "numero",
+    unidade: "s",
+    melhor: "menor",
+    contaTransparencia: true,
+  },
+  {
+    chave: "ruido",
+    rotulo: "Ruído declarado",
+    grupo: "Energia",
+    tipo: "texto",
+  },
+  {
+    chave: "tensao",
+    rotulo: "Tensão",
+    grupo: "Instalação",
+    tipo: "texto",
+    filtro: "opcoes",
+    contaTransparencia: true,
+  },
+  {
+    chave: "comprimentoCaboCm",
+    rotulo: "Comprimento do cabo",
+    grupo: "Instalação",
+    tipo: "numero",
+    unidade: "cm",
+    melhor: "maior",
+    contaTransparencia: true,
+  },
+  {
+    chave: "pesoKg",
+    rotulo: "Peso",
+    grupo: "Instalação",
+    tipo: "numero",
+    unidade: "kg",
+    melhor: "menor",
+    contaTransparencia: true,
+  },
+  {
+    chave: "dimensoesMm",
+    rotulo: "Dimensões",
+    grupo: "Instalação",
+    tipo: "texto",
+    contaTransparencia: true,
+  },
+  {
+    chave: "garantia",
+    rotulo: "Garantia",
+    grupo: "Garantia",
+    tipo: "texto",
+    ajuda: "Com a condição escrita junto, quando a garantia depende de onde se compra.",
+    contaTransparencia: true,
+  },
+];
+
+/**
  * Cafeteiras elétricas de filtro. A unidade da categoria é a "xícara", e ela
  * tem 40 ml — não os 200 ml da caneca que a pessoa usa. Por isso o campo de
  * litros anda junto com o de xícaras: é a única forma de comparar "38 xícaras"
@@ -6534,6 +6682,7 @@ export const camposPorCategoria: Record<string, Campo[]> = {
   monitores: camposMonitor,
   liquidificadores: camposLiquidificador,
   cafeteiras: camposCafeteira,
+  "cafeteiras-de-capsula": camposCafeteiraCapsula,
 };
 
 export function camposDa(categoria: string): Campo[] {
@@ -6831,6 +6980,7 @@ const ICONE_POR_CATEGORIA: Record<string, string> = {
   cozinha: "panela",
   liquidificadores: "panela",
   cafeteiras: "panela",
+  "cafeteiras-de-capsula": "panela",
   tablets: "display",
   sanduicheiras: "panela",
   microondas: "panela",
@@ -7087,6 +7237,7 @@ const DESTAQUES_POR_CATEGORIA: Record<string, string[]> = {
   "baterias-estacionarias": ["capacidadeC20Ah", "tensaoNominalV", "garantiaMeses"],
   liquidificadores: ["capacidadeUtilL", "potenciaW", "velocidades"],
   cafeteiras: ["capacidadeL", "xicaras", "materialJarra"],
+  "cafeteiras-de-capsula": ["sistemaCapsula", "pressaoBar", "reservatorioL"],
   sanduicheiras: ["sanduichesPorVez", "potenciaW", "abertura180"],
   microondas: ["capacidadeTotalL", "capacidadeUtilL", "potenciaW"],
   geladeiras: ["capacidadeTotalL", "capacidadeGeladeiraL", "consumoKwhMes"],
