@@ -1131,6 +1131,13 @@
     ],
     "original": 1000
   },
+  "/produtos/dolce-gusto-genio-s-basic-dgs5.webp": {
+    "larguras": [
+      240,
+      480
+    ],
+    "original": 1000
+  },
   "/produtos/ekaza-ekac-t217.webp": {
     "larguras": [
       240,
@@ -3830,6 +3837,12 @@
       480
     ],
     "original": 1000
+  },
+  "/produtos/nespresso-essenza-mini-c30.webp": {
+    "larguras": [
+      240
+    ],
+    "original": 444
   },
   "/produtos/nhs-mini-4-600.webp": {
     "larguras": [

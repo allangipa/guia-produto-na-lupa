@@ -7,6 +7,12 @@
     "categoria": "cafeteiras-de-capsula",
     "resumo": "A ficha mais completa das três: a Nespresso publica pressão, reservatório, potência, tempo de aquecimento, cabo, peso, medidas e garantia na mesma página. A versão de 110 V pede tomada de 20 A. De consumo, só a classe A+, sem kWh.",
     "atualizadoEm": "2027-01-01",
+    "imagem": {
+      "src": "/produtos/nespresso-essenza-mini-c30.webp",
+      "alt": "Cafeteira Nespresso Essenza Mini preta vista de lado, com uma xícara de vidro com café sobre a bandeja",
+      "credito": "Imagem: Nespresso",
+      "origem": "https://www.nespresso.com/br/pt/order/machines/original/maquina-cafe-comprar-essenza-mini-preta-110v"
+    },
     "specs": {
       "sistemaCapsula": "Nespresso Original",
       "pressaoBar": 19,
@@ -63,6 +69,12 @@
     "categoria": "cafeteiras-de-capsula",
     "resumo": "A Arno publica 0,8 litro de reservatório e desligamento após 1 minuto sem uso, mas a própria página se contradiz na altura (11 ou 27,2 cm), nos ajustes de temperatura (2 ou 4) e no tamanho da função XL.",
     "atualizadoEm": "2027-01-01",
+    "imagem": {
+      "src": "/produtos/dolce-gusto-genio-s-basic-dgs5.webp",
+      "alt": "Cafeteira Nescafé Dolce Gusto Genio S Basic grafite vista de lado, com o painel de controle no topo e a bandeja de gotejamento à frente",
+      "credito": "Imagem: Arno",
+      "origem": "https://www.arno.com.br/nescafe-dolce-gusto-arno-genio-s-basic-multibebidas-digital-automatica-grafite-dgs5-1510002355/p"
+    },
     "specs": {
       "sistemaCapsula": "Nescafé Dolce Gusto",
       "pressaoBar": 15,
