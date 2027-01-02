@@ -138,6 +138,12 @@
     "categoria": "cafeteiras-de-capsula",
     "resumo": "Três botões, cada um com a sua pressão, e volumes programáveis de 30 a 250 ml, pelo manual. O manual e a loja oficial do grupo discordam no reservatório (0,7 L ou 650 ml), na potência e na garantia.",
     "atualizadoEm": "2027-01-01",
+    "imagem": {
+      "src": "/produtos/tres-passione.webp",
+      "alt": "Cafeteira TRES Passione preta vista de frente, com uma xícara de vidro com café sobre a bandeja",
+      "credito": "Imagem: 3 Corações",
+      "origem": "https://www.mercafe.com.br/cafeteira-espresso-passione-preta-tres-3-coracoes/p"
+    },
     "specs": {
       "sistemaCapsula": "TRES",
       "pressaoBar": 15,
